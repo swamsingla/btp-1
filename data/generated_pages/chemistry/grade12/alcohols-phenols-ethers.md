@@ -142,7 +142,7 @@
 
 # Alcohols, Phenols and Ethers
 
-Alcohols, phenols, and ethers are fundamental classes of organic compounds that contain a hydroxyl (-OH) group bonded to an alkyl or aryl carbon atom. They are essential building blocks in the chemical industry, serving as solvents, antiseptics, and precursors to polymers like plastics and synthetic fibers. Understanding how to prepare them in the laboratory, predict their physical properties like boiling points and solubility, and manipulate their chemical reactivity is a cornerstone of organic chemistry.
+Alcohols, phenols, and ethers are fundamental classes of organic compounds containing carbon-oxygen single bonds. Alcohols and phenols have a hydroxyl (-OH) group bonded to an alkyl or aryl carbon atom, and ethers have an oxygen atom between two alkyl or aryl groups. They are essential building blocks in the chemical industry, serving as solvents, antiseptics, and precursors to polymers like plastics and synthetic fibers. Understanding how to prepare them in the laboratory, predict their physical properties like boiling points and solubility, and manipulate their chemical reactivity is a cornerstone of organic chemistry.
 
 ## Preparation of Alcohols
 
@@ -197,6 +197,18 @@ Phenols exhibit a distinct chemical property compared to alcohols: they are sign
 
 This enhanced acidity arises from the ability of the phenoxide ion to stabilize the negative charge through resonance. The lone pair of electrons on the oxygen atom is delocalized into the aromatic benzene ring. This resonance stabilization makes it energetically favorable for the phenol to lose a proton. In contrast, the alkoxide ion formed from an alcohol lacks this extensive resonance stabilization, making alcohols far less acidic.
 
+## Oxidation of Alcohols
+
+The product of oxidation depends on the type of alcohol. A primary alcohol is oxidised first to an aldehyde and then to a carboxylic acid. A mild reagent such as pyridinium chlorochromate (PCC) stops at the aldehyde, while strong oxidising agents such as acidified potassium permanganate or potassium dichromate give the carboxylic acid. A secondary alcohol is oxidised to a ketone. A tertiary alcohol has no hydrogen on the carbon bearing the -OH group, so it resists oxidation under mild conditions.
+
+## Ethers
+
+Ethers have the general formula R-O-R' and are formed by replacing the hydrogen of the hydroxyl group of an alcohol, or of a phenol, by an alkyl or aryl group.
+
+Ethers can be prepared in two main ways. In the first, alcohols are dehydrated with protic acids. Ethanol heated with concentrated sulphuric acid at 413 K gives ethoxyethane, but at 443 K the same reactants give ethene instead. In the second, the Williamson synthesis, an alkyl halide reacts with a sodium alkoxide: $R-X + R'O^-Na^+ \rightarrow R-O-R' + NaX$. The reaction involves $S_N2$ attack of the alkoxide ion on the alkyl halide, so it works best with primary alkyl halides. With secondary and tertiary alkyl halides, elimination competes and alkenes are formed.
+
+Ethers have much lower boiling points than alcohols of comparable molecular mass, because ether molecules cannot form hydrogen bonds with each other. The C-O bond in ethers is cleaved by hydrogen halides. The order of reactivity of the hydrogen halides is HI > HBr > HCl. The reaction of an ether with one equivalent of HX gives an alkyl halide and an alcohol: $R-O-R' + HX \rightarrow R-X + R'OH$.
+
 ## Worked example
 
 To illustrate the preparation of alcohols from alkenes, consider the acid-catalyzed hydration of propene. If propene, $\mathrm{CH_3-CH=CH_2}$, is reacted with water in the presence of a dilute sulphuric acid catalyst, the addition of water will follow Markovnikov's rule. The hydroxyl group will attach to the central carbon atom, yielding propan-2-ol.
@@ -207,4 +219,6 @@ To illustrate the preparation of alcohols from alkenes, consider the acid-cataly
 * Acid-catalyzed hydration of unsymmetrical alkenes follows Markovnikov's rule, whereas hydroboration-oxidation follows anti-Markovnikov addition.
 * Grignard reagents react with methanal to yield primary alcohols, with other aldehydes to yield secondary alcohols, and with ketones to yield tertiary alcohols.
 * Phenols are prepared from haloarenes, benzenesulphonic acid, diazonium salts, or industrially from cumene.
+* Ethers are prepared by dehydration of alcohols (413 K for ethoxyethane) or by the Williamson synthesis, which works best with primary alkyl halides; they boil lower than alcohols because they cannot hydrogen-bond to each other.
+* Primary alcohols oxidise to aldehydes and then carboxylic acids, secondary alcohols to ketones, and tertiary alcohols resist oxidation.
 * The acidity of phenols is greater than that of alcohols due to resonance stabilization of the resulting phenoxide ion.

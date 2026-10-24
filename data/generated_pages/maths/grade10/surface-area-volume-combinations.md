@@ -89,7 +89,7 @@
 
 # Surface Area and Volume of Combined Solids
 
-In our daily lives, we encounter many objects that are not simple cubes or spheres but are made by joining two or more basic solids together. These are called combined solids. To find the surface area or volume of such objects, we use a simple strategy: we break the object down into the basic solids we already know, solve for each part, and then combine the results. The exact way we combine them depends on whether we are calculating the total surface area or the volume, because surface areas can hide inside the object when the parts join, while volumes always add up.
+In our daily lives, we encounter many objects that are not simple cubes or spheres but are made by joining two or more basic solids together. These are called combined solids. To find the surface area or volume of such objects, we use a simple strategy: we break the object down into basic solids, solve for each part, and then combine the results. The exact way we combine them depends on whether we are calculating the total surface area or the volume, because surface areas can hide inside the object when the parts join, while volumes always add up.
 
 ## Combining Surface Areas of Combined Solids
 

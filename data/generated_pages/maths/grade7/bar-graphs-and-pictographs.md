@@ -72,7 +72,7 @@
 
 # Bar Graphs, Pictographs and Pie Charts
 
-You may already know how a pictograph and a bar graph turn a list of numbers into a picture. This page goes one step further: putting two or more sets of data on the same graph so that they can be compared directly, and reading such a graph in an orderly way. Presenting data as a picture so that it can be understood more clearly is called data visualisation.
+A pictograph and a bar graph turn a list of numbers into a picture. This page goes one step further: putting two or more sets of data on the same graph so that they can be compared directly, and reading such a graph in an orderly way. Presenting data as a picture so that it can be understood more clearly is called data visualisation.
 
 ## Clustered Column Graphs
 

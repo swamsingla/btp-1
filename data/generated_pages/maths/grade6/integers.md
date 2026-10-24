@@ -96,11 +96,11 @@
 
 # Integers
 
-You already know how to count using whole numbers like 1, 2, 3, and 4. You also know about zero, which represents nothing, but did you know there are numbers that are less than zero? These are called negative numbers, and together with the positive numbers and zero, they make up a special group of numbers called integers. Understanding integers is very useful. For example, we use them to describe temperatures below freezing, to track money in a bank account, and to count floors in a building that are below ground level.
+We count using whole numbers like 1, 2, 3, and 4. Zero represents nothing, but did you know there are numbers that are less than zero? These are called negative numbers, and together with the positive numbers and zero, they make up a special group of numbers called integers. Understanding integers is very useful. For example, we use them to describe temperatures below freezing, to track money in a bank account, and to count floors in a building that are below ground level.
 
 ## The Number Line
 
-You may have already seen a number line. Usually, it starts at zero and goes to the right with the counting numbers 1, 2, 3, and so on. But integers include numbers to the left of zero as well. These numbers are negative. The full list of integers looks like this: ..., -4, -3, -2, -1, 0, 1, 2, 3, 4, .... Zero is special because it is neither a positive nor a negative number. We do not put a plus or minus sign in front of it.
+Consider a number line. Usually, it starts at zero and goes to the right with the counting numbers 1, 2, 3, and so on. But integers include numbers to the left of zero as well. These numbers are negative. The full list of integers looks like this: ..., -4, -3, -2, -1, 0, 1, 2, 3, 4, .... Zero is special because it is neither a positive nor a negative number. We do not put a plus or minus sign in front of it.
 
 ## Positive and Negative Numbers
 

@@ -1,6 +1,6 @@
 # Divisibility Rules
 
-You may already know how to find the factors of small numbers, which helps you determine if a number is prime or not, or if a pair of numbers is co-prime or not. But what happens when you face a large number like $8560$? Doing long division every single time to check if a number is a factor is slow and tedious. Divisibility rules are quick tests that let you check whether one number divides another without actually doing the division. They are based on simple patterns in the digits of a number, saving you time and effort.
+Finding the factors of small numbers helps you determine if a number is prime or not, or if a pair of numbers is co-prime or not. But what happens when you face a large number like $8560$? Doing long division every single time to check if a number is a factor is slow and tedious. Divisibility rules are quick tests that let you check whether one number divides another without actually doing the division. They are based on simple patterns in the digits of a number, saving you time and effort.
 
 ## Divisibility by 10
 
@@ -33,3 +33,5 @@ Let us apply these rules to a large number like $4560$. To check if $4560$ is di
 *   A number is divisible by $2$ if it ends with an even digit ($0, 2, 4, 6$, or $8$).
 *   A number is divisible by $4$ if the number formed by its last two digits is divisible by $4$.
 *   A number is divisible by $8$ if the number formed by its last three digits is divisible by $8$.
+
+<!-- TERMS: divisibility, factor, multiple, prime, co-prime, long division, last digit, last two digits, last three digits -->

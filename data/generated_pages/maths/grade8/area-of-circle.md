@@ -88,7 +88,7 @@
 
 # Area of a Circle
 
-You already know how to find the area of a rectangle and a square. The area of a rectangle is its length multiplied by its width. For a square, you simply multiply the side by itself. A circle is round, so you might wonder how to measure its area. We use a special formula to find the area of the space enclosed by a circle.
+The area of a rectangle is length times width, and the area of a square is side times side. The area of a rectangle is its length multiplied by its width. For a square, you simply multiply the side by itself. A circle is round, so you might wonder how to measure its area. We use a special formula to find the area of the space enclosed by a circle.
 
 ## The Formula and the Value of Pi
 

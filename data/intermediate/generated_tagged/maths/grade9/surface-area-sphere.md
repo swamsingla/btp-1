@@ -8,7 +8,7 @@ A sphere is a solid figure. It is like the surface of a ball. To picture a spher
 
 ## Finding the Surface Area
 
-You may already know how to find the area of a circle. The formula for the area of a circle is $\pi r^2$. The surface area of a sphere is directly related to the area of a circle. You can imagine covering the surface of a rubber ball with a piece of string. If you wind the string around the ball until the entire surface is covered, and then unwind the string, you can use that string to fill exactly four circles. Each of these circles has the exact same radius as the ball. This means the string used to cover the sphere is exactly equal to four times the area of a circle.
+The area of a circle of radius $r$ is $\pi r^{2}$. The formula for the area of a circle is $\pi r^2$. The surface area of a sphere is directly related to the area of a circle. You can imagine covering the surface of a rubber ball with a piece of string. If you wind the string around the ball until the entire surface is covered, and then unwind the string, you can use that string to fill exactly four circles. Each of these circles has the exact same radius as the ball. This means the string used to cover the sphere is exactly equal to four times the area of a circle.
 
 The surface area of a sphere of radius $r$ is $4$ times the area of a circle of radius $r = 4 \times (\pi r^2)$. Therefore, the formula for the surface area of a sphere is $4\pi r^2$, where $r$ is the radius of the sphere.
 
@@ -16,9 +16,17 @@ The surface area of a sphere of radius $r$ is $4$ times the area of a circle of 
 
 A sphere can be divided into two equal parts. This happens when you slice the solid sphere exactly through the middle with a plane that passes through its centre. Each half is called a hemisphere. The word 'hemi' means half. A hemisphere has two faces. There is a curved face and a flat face, which is called the base. The curved surface area of a hemisphere is exactly half the surface area of the sphere. The total surface area of a hemisphere includes both the curved part and the flat base.
 
+Let us work out both areas. The curved surface area is half of $4\pi r^2$, which is $2\pi r^2$. The flat base is a circle of radius $r$, so its area is $\pi r^2$. Adding the two, the total surface area of a hemisphere is $2\pi r^2 + \pi r^2 = 3\pi r^2$. Notice that this is not half of $4\pi r^2$. Cutting a sphere in half creates a new flat face, and that face has to be counted when you want the total surface of the hemisphere.
+
 ## Worked Example
 
 Here is how to use the formula to find the surface area of a sphere. Let us find the surface area of a sphere with a radius of $5$ cm. We use the formula $4\pi r^2$. First, we square the radius, which is $5$. Squaring $5$ gives $25$. Next, we multiply $4$ by $\pi$. We can use $3.14$ for $\pi$ to get a simple number. Multiplying $4$ by $3.14$ gives $12.56$. Finally, we multiply $12.56$ by $25$. This calculation gives $314$. So, the surface area of the sphere is $314$ square cm.
+
+Now let us try a hemisphere. Suppose a hemispherical bowl has a radius of $7$ cm, and we use $\pi = \frac{22}{7}$. The curved surface area is $2\pi r^2 = 2 \times \frac{22}{7} \times 7 \times 7 = 2 \times 22 \times 7 = 308$ square cm. This is the area of the outside of the bowl.
+
+If we also want to count the flat circular top, we add the base area $\pi r^2 = \frac{22}{7} \times 7 \times 7 = 154$ square cm. The total surface area is $308 + 154 = 462$ square cm. You get the same answer from $3\pi r^2 = 3 \times 154 = 462$ square cm.
+
+Finally, a check on the first example: a sphere of radius $5$ cm has $4 \times$ the area of a circle of radius $5$ cm. That circle has area $3.14 \times 25 = 78.5$ square cm, and $4 \times 78.5 = 314$ square cm, which matches.
 
 ## Key points
 

@@ -96,7 +96,7 @@ Now consider the number 156. The prime factorisation of 156 is $2 \times 2 \time
 
 ## Finding Square Roots by Estimation
 
-For larger numbers, prime factorisation can be difficult. We can estimate the square root by looking at the closest perfect squares we are familiar with. For example, to find $\sqrt{1936}$, we can reason as follows. First, 1936 is between 1600 ($40^{2}$) and 2500 ($50^{2}$). So, 40 is less than $\sqrt{1936}$ which is less than 50.
+For larger numbers, prime factorisation can be difficult. We can estimate the square root by looking at the closest perfect squares. For example, to find $\sqrt{1936}$, we can reason as follows. First, 1936 is between 1600 ($40^{2}$) and 2500 ($50^{2}$). So, 40 is less than $\sqrt{1936}$ which is less than 50.
 
 Second, the last digit of 1936 is 6. So, the last digit of the square root must either be 4 or 6. It can be 44 or 46.
 
@@ -121,4 +121,4 @@ We can pair up these factors. This gives $1156 = (2 \times 17) \times (2 \times 
 * The square root of a number is denoted by the symbol $\sqrt{}$.
 * A perfect square is a number whose prime factors can be grouped into two equal groups.
 * If a number ends with 2, 3, 7, or 8, then we can definitely say that it is not a square.
-* We can estimate the square root of a larger perfect square by looking at the closest perfect squares we are familiar with.
+* We can estimate the square root of a larger perfect square by looking at the closest perfect squares.

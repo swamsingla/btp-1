@@ -86,13 +86,23 @@
 
 # Inverse Trigonometric Functions
 
-You have already studied trigonometric functions like sine, cosine, and tangent, and you know that these functions are not one-to-one. This means that if you are given a value like $\frac{1}{2}$, there are actually infinitely many angles whose sine is $\frac{1}{2}$. To make these functions invertible, we need to restrict their domains to specific intervals called principal value branches. This concept is crucial because it allows us to define unique inverse functions, which are widely used in calculus for finding derivatives and integrals, and in physics for determining angles from given ratios.
+Trigonometric functions like sine, cosine, and tangent are not one-to-one. This means that if you are given a value like $\frac{1}{2}$, there are actually infinitely many angles whose sine is $\frac{1}{2}$. To make these functions invertible, we need to restrict their domains to specific intervals called principal value branches. This concept is crucial because it allows us to define unique inverse functions, which are widely used in calculus for finding derivatives and integrals, and in physics for determining angles from given ratios.
 
 ## The Core Idea and Principal Value Branches
 
 An inverse trigonometric function takes a ratio of sides and returns the angle itself. For instance, if $y = \sin^{-1}x$, it means that $x = \sin y$. However, because sine is periodic and not one-to-one over its entire domain, we must restrict the range of the inverse function to a specific interval. This restricted range is known as the principal value branch. 
 
 When we write $\sin^{-1}(\sin x) = x$, this equality only holds true if $x$ is within the principal value branch of the inverse sine function, specifically $x \in \left[ \frac {-\pi}{2}, \frac {\pi}{2} \right]$. Similarly, the identity $\sin \left(\sin^{-1} x\right) = x$ is valid only for $x \in [-1, 1]$, which is the domain of the inverse sine function. These restrictions are essential because without them, the inverse functions would not be well-defined, and many mathematical properties and identities would break down.
+
+The standard principal value branches are:
+
+| Function | Domain | Range (principal value branch) |
+| --- | --- | --- |
+| $\sin^{-1}x$ | $[-1, 1]$ | $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ |
+| $\cos^{-1}x$ | $[-1, 1]$ | $[0, \pi]$ |
+| $\tan^{-1}x$ | $\mathbf{R}$ | $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ |
+
+For example, many angles have sine $\frac{1}{2}$, but the principal value is $\sin^{-1}\frac{1}{2} = \frac{\pi}{6}$, the only one in $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$.
 
 ## Fundamental Identities
 

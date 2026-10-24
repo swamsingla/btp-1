@@ -89,7 +89,7 @@ In the past, people used units like the inch and the foot to measure length. You
 
 ## Worked Example
 
-Let us look at a worked example to see how these units relate to each other. Imagine you have a long ribbon that is exactly 2.5 metres long. You want to know how many millimetres that ribbon is. First, you know that 1 metre is equal to 100 centimetres. So, 2.5 metres is equal to 250 centimetres. Next, you know that 1 centimetre is equal to 10 millimetres. To find the total number of millimetres, you multiply the number of centimetres by 10. This gives you 2500 millimetres.
+Let us look at a worked example to see how these units relate to each other. Imagine you have a long ribbon that is exactly 2.5 metres long. You want to know how many millimetres that ribbon is. First, 1 metre is equal to 100 centimetres. So, 2.5 metres is equal to 250 centimetres. Next, 1 centimetre is equal to 10 millimetres. To find the total number of millimetres, you multiply the number of centimetres by 10. This gives you 2500 millimetres.
 
 ## Key points
 

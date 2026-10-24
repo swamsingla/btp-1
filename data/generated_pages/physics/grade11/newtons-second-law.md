@@ -110,7 +110,7 @@ $$
 $$
 In SI unit force is one that causes an acceleration of $1 \, \text{m} \, \text{s}^{-2}$ to a mass of $1 \, \text{kg}$. This unit is known as newton: $1 \, \text{N} = 1 \, \text{kg} \, \text{m} \, \text{s}^{-2}$.
 
-You may already know that a force can change the direction of a moving object without changing its speed. Consider the case of a stone rotated with uniform speed in a horizontal plane by means of a string. The magnitude of momentum is fixed, but its direction changes. A force is needed to cause this change in momentum vector. Experience suggests that our hand needs to exert a greater force if the stone is rotated at greater speed or in a circle of smaller radius, or both. This corresponds to greater acceleration or equivalently a greater rate of change in momentum vector. This suggests that the greater the rate of change of momentum vector the greater is the force applied.
+A force can change the direction of a moving object without changing its speed. Consider the case of a stone rotated with uniform speed in a horizontal plane by means of a string. The magnitude of momentum is fixed, but its direction changes. A force is needed to cause this change in momentum vector. Experience suggests that our hand needs to exert a greater force if the stone is rotated at greater speed or in a circle of smaller radius, or both. This corresponds to greater acceleration or equivalently a greater rate of change in momentum vector. This suggests that the greater the rate of change of momentum vector the greater is the force applied.
 
 ## The Vector Nature of the Law
 

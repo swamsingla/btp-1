@@ -111,7 +111,7 @@ Living beings rely heavily on muscular force for movement and survival. Animals,
 
 Not all forces require physical contact. There are forces whose effects can be experienced even if the objects are not touching. These are called non-contact forces. 
 
-A great example of a non-contact force is the magnetic force. If you remember learning about magnets, you know that a magnet attracts objects made of magnetic materials. When you bring two magnets close to each other, like poles (North–North, South–South) will push each other away, while unlike poles (North–South) will pull each other closer. This attraction and repulsion between objects is also a form of push and pull, which means it is a force. A magnet can exert this force on another magnet or a magnetic material without being in physical contact with it. This is a perfect example of a non-contact force at work.
+A great example of a non-contact force is the magnetic force. A magnet attracts objects made of magnetic materials. When you bring two magnets close to each other, like poles (North–North, South–South) will push each other away, while unlike poles (North–South) will pull each other closer. This attraction and repulsion between objects is also a form of push and pull, which means it is a force. A magnet can exert this force on another magnet or a magnetic material without being in physical contact with it. This is a perfect example of a non-contact force at work.
 
 ## Effects of a Force
 

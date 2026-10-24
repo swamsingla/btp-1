@@ -79,7 +79,7 @@
 
 # Distance Formula
 
-How do you measure the distance between two towns if you cannot use a tape measure? In Grade 9, you learned the Cartesian Coordinate System, which allows us to describe any location using a pair of numbers. In earlier classes, you learned the Pythagorean Theorem, which relates the sides of a right-angled triangle. This page brings those two ideas together to help you find the distance between any two points on a graph without ever touching a ruler.
+How do you measure the distance between two towns if you cannot use a tape measure? The Cartesian Coordinate System allows us to describe any location using a pair of numbers. The Pythagorean Theorem relates the sides of a right-angled triangle. This page brings those two ideas together to help you find the distance between any two points on a graph without ever touching a ruler.
 
 ## Points on the Axes
 

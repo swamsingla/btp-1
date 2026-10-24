@@ -126,4 +126,4 @@ Now, imagine you have a square courtyard in your school playground. You measure 
 *   The area of a rectangle is found by multiplying its length by its width: $A = l \times w$.
 *   The area of a square is found by multiplying the length of one side by itself: $A = s^2$.
 *   Area is always measured in square units, such as $\text{cm}^2$ or $\text{m}^2$.
-*   You may already know how to find the perimeter of these shapes, but area measures the flat space inside a shape, which is a different concept.
+*   Perimeter measures the distance around these shapes, but area measures the flat space inside a shape, which is a different concept.

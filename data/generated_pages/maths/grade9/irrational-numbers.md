@@ -77,7 +77,7 @@
 
 # Irrational Numbers
 
-So far in your maths studies, you have worked with numbers that can be written as fractions, where both the top and the bottom are integers. These are called rational numbers. However, there may be numbers on the number line that are not rational. There are indeed numbers that cannot be written in the form $\frac{p}{q}$ where $p$ and $q$ are integers and $q \neq 0$. These numbers are called irrational numbers, because they cannot be written as a ratio of integers.
+Numbers that can be written as fractions, where both the top and the bottom are integers, are called rational numbers. However, there may be numbers on the number line that are not rational. There are indeed numbers that cannot be written in the form $\frac{p}{q}$ where $p$ and $q$ are integers and $q \neq 0$. These numbers are called irrational numbers, because they cannot be written as a ratio of integers.
 
 ## The Discovery of Irrational Numbers
 

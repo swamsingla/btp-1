@@ -94,7 +94,7 @@ The body of a living organism is organised in a complex way. A single living thi
 
 ## The Cell
 
-You already know that the cell is the basic unit of life, just like a brick is the basic unit of a wall. Animals, including humans, and plants are made up of many cells, so they are called multicellular organisms. Some microorganisms, such as bacteria and protozoa, are made up of just one cell and are called unicellular organisms.
+The cell is the basic unit of life, just like a brick is the basic unit of a wall. Animals, including humans, and plants are made up of many cells, so they are called multicellular organisms. Some microorganisms, such as bacteria and protozoa, are made up of just one cell and are called unicellular organisms.
 
 The life of a complex living organism begins with a single cell, the 'egg'. The egg of any organism has an amazing ability to divide repeatedly to form a complete living being made up of many cells. In a multicellular organism, cells carry out specialised functions individually but also cooperate with each other to increase the chance of survival.
 

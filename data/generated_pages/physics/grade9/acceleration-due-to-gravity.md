@@ -114,7 +114,7 @@ The value of $\mathrm{G}$ was found out by Henry Cavendish (1731 - 1810) by usin
 
 ## Deriving the Formula for Acceleration Due to Gravity
 
-We know from the second law of motion that force is the product of mass and acceleration. Let the mass of an object falling towards the earth be $m$. We already know that there is acceleration involved in falling objects due to the gravitational force and is denoted by $g$. Therefore the magnitude of the gravitational force $F$ will be equal to the product of mass and acceleration due to the gravitational force, that is,
+We know from the second law of motion that force is the product of mass and acceleration. Let the mass of an object falling towards the earth be $m$. Falling objects accelerate due to the gravitational force, and this acceleration is denoted by $g$. Therefore the magnitude of the gravitational force $F$ will be equal to the product of mass and acceleration due to the gravitational force, that is,
 $$
 F = m g\tag{9.6}
 $$

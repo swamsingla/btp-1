@@ -104,7 +104,7 @@
 
 # Coordination Compounds
 
-Coordination compounds are fascinating chemical species where a central metal atom or ion is bound to a specific number of ions or molecules. These compounds are vital in everyday life, from the hemoglobin in your blood that carries oxygen to the vibrant dyes used in the textile industry. Understanding their structure and behaviour is crucial for advanced chemistry, particularly in the study of transition metals.
+Coordination compounds are fascinating chemical species where a central metal atom or ion is bound to a specific number of ions or molecules. These compounds are vital in everyday life, from the haemoglobin in your blood, which carries oxygen on an iron complex, to the vibrant dyes used in the textile industry. Understanding their structure and behaviour is important in the study of transition metals and of many biological and industrial processes.
 
 ## Werner's Theory
 
@@ -132,11 +132,13 @@ Isomerism in coordination compounds is a crucial concept where compounds with th
 
 Werner's theory successfully explained such isomerism by proposing different spatial arrangements of the ligands around the central metal ion. He showed that the ions or groups bound by secondary linkages to the metal have characteristic spatial arrangements corresponding to different coordination numbers.
 
+Geometrical isomerism arises in complexes with more than one kind of ligand, because the ligands can be arranged in different ways around the metal. In the cis form two identical ligands are next to each other, and in the trans form they are opposite each other. For the octahedral complex ion $[Co(NH_3)_4Cl_2]^+$ the cis form is violet and the trans form is green, which accounts for the two different colours of the two compounds of formula $CoCl_3 \cdot 4NH_3$. Linkage isomerism arises with ambidentate ligands. For example, $[Co(NH_3)_5(NO_2)]Cl_2$, in which nitrite binds through nitrogen, is yellow, while $[Co(NH_3)_5(ONO)]Cl_2$, in which it binds through oxygen, is red.
+
 ## Crystal Field Theory
 
 The Crystal Field Theory is a model used to explain the properties of coordination compounds, particularly the colours and magnetic behaviour of transition metal complexes. This theory is based on the idea that the d-orbitals of the central metal ion are affected by the electrostatic field of the ligands. The theory explains why certain complexes are coloured and why some are paramagnetic while others are diamagnetic.
 
-The theory states that when a central metal ion is surrounded by ligands, the five degenerate d-orbitals split into two sets of different energy levels. The extent of this splitting, known as the crystal field splitting energy, depends on the nature of the metal ion and the ligands. This splitting leads to the absorption of specific wavelengths of light, resulting in the observed colours of the complexes.
+The theory states that when a central metal ion is surrounded by ligands, the five degenerate d-orbitals split into sets of different energy levels. In an octahedral field, for example, they split into a lower set of three orbitals ($t_{2g}$) and a higher set of two orbitals ($e_g$). The extent of this splitting, known as the crystal field splitting energy, depends on the nature of the metal ion and the ligands. This splitting leads to the absorption of specific wavelengths of light, resulting in the observed colours of the complexes.
 
 ## Worked Example
 
@@ -149,5 +151,5 @@ Consider the coordination compound $\text{K}_3[\text{Cr}(\text{C}_2\text{O}_4)_3
 *   Ligands are the ions or molecules bound to the central metal atom or ion.
 *   The coordination number is the number of ligand donor atoms directly bonded to the metal.
 *   The spatial arrangement of ligands around the central metal ion is called a coordination polyhedron.
-*   Isomerism occurs when compounds with the same empirical formula have different properties.
+*   Isomerism occurs when compounds with the same empirical formula have different properties; examples are geometrical (cis-trans) and linkage isomerism.
 *   Crystal Field Theory explains the colours and magnetic properties of transition metal complexes.

@@ -89,7 +89,7 @@
 
 # Properties of Tangents from External Point
 
-When you stand outside a circular park and throw two stones so they just graze the boundary, the distance from your hand to each point of touch is exactly the same. This is the central property we study here: two tangents drawn from a single point outside a circle are always equal in length. This rule is not just a curiosity; it is a powerful tool used to solve geometry problems involving circles, chords, and angles, and it builds directly on what you already know about tangents and triangle congruence.
+When you stand outside a circular park and throw two stones so they just graze the boundary, the distance from your hand to each point of touch is exactly the same. This is the central property we study here: two tangents drawn from a single point outside a circle are always equal in length. This rule is not just a curiosity; it is a powerful tool used to solve geometry problems involving circles, chords, and angles, and it builds directly on the properties of tangents and triangle congruence.
 
 ## How Many Tangents Can You Draw?
 

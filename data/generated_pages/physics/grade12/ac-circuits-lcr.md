@@ -101,17 +101,17 @@
 
 # LCR Circuits and Resonance
 
-LCR circuits are the backbone of modern electronics. From the tuning knobs on your radio to the filters in your smartphone, these circuits control how alternating current (AC) flows. Understanding how resistors, inductors, and capacitors interact in an AC circuit is essential for any physicist. This page explains the concepts of impedance and phase in series LCR circuits, and how these circuits behave at resonance.
+LCR circuits are the backbone of modern electronics. From the tuning knobs on your radio to the filters in your smartphone, these circuits control how alternating current (AC) flows. Understanding how resistors, inductors, and capacitors interact in an AC circuit is essential for designing radio, power and filter circuits. This page explains the concepts of impedance and phase in series LCR circuits, and how these circuits behave at resonance.
 
 ## Impedance in a Series LCR Circuit
 
-In a series LCR circuit, the resistor, inductor, and capacitor are connected end-to-end. Because they are in series, the AC current in each element is the same at any time, having the same amplitude and phase. Let the current be $i = i_{m} \sin (\omega t + \phi)$, where $\phi$ is the phase difference between the voltage across the source and the current in the circuit.
+In a series LCR circuit, the resistor, inductor, and capacitor are connected end-to-end. Because they are in series, the AC current in each element is the same at any time, having the same amplitude and phase. Let the source voltage be $v = v_{m} \sin \omega t$. The current is then $i = i_{m} \sin (\omega t + \phi)$, where $\phi$ is the phase difference between the voltage across the source and the current in the circuit.
 
 The voltage across the resistor ($V_R$), inductor ($V_L$), and capacitor ($V_C$) do not all share the same phase as the current. The voltage across the resistor is parallel to the current phasor $I$. The voltage across the capacitor is $\pi/2$ behind the current, and the voltage across the inductor is $\pi/2$ ahead of the current. The amplitudes of these voltages are given by $v_{Rm} = i_{m} R$, $v_{Cm} = i_{m} X_{C}$, and $v_{Lm} = i_{m} X_{L}$.
 
 The total voltage equation for the circuit is $v_{L} + v_{R} + v_{C} = v$. Using phasor diagrams, this translates to the vector sum $\mathbf{V}_{\mathbf{L}} + \mathbf{V}_{\mathbf{R}} + \mathbf{V}_{\mathbf{C}} = \mathbf{V}$. Since $V_L$ and $V_C$ are always along the same line but in opposite directions, they can be combined into a single phasor. The Pythagorean theorem gives the relationship $v_{m}^{2} = v_{R m}^{2} + (v_{C m} - v_{L m})^{2}$.
 
-Substituting the values, we get $i_{m}^{2} = \frac{v_{m}^{2}}{R^{2} + (X_{C} - X_{L})^{2}}$. By analogy to resistance in a DC circuit, we introduce the impedance $Z$ in an AC circuit. The impedance is $Z = \sqrt{R^{2} + (X_{C} - X_{L})^{2}}$.
+Substituting the values, we get $i_{m}^{2} = \frac{v_{m}^{2}}{R^{2} + (X_{C} - X_{L})^{2}}$. By analogy to resistance in a DC circuit, we introduce the impedance $Z$ in an AC circuit. The impedance is $Z = \sqrt{R^{2} + (X_{C} - X_{L})^{2}}$, where $X_L = \omega L$ is the inductive reactance and $X_C = 1/\omega C$ is the capacitive reactance. The current amplitude is then $i_m = v_m / Z$.
 
 ## Phase Angle and Power Factor
 
@@ -127,7 +127,7 @@ Resonance is a fascinating phenomenon that occurs in LCR circuits. If the drivin
 
 Setting $X_{c} = X_{L}$ gives $\frac{1}{\omega_{0} C} = \omega_{0} L$. Solving for $\omega_{0}$ yields $\omega_{0} = \frac{1}{\sqrt{L C}}$.
 
-At the resonant frequency, the current amplitude is maximum, $i_{m} = v_{m}/R$. This means the total source voltage appears across the resistor. It is important to note that resonance is exhibited by a circuit only if both L and C are present. Only then do the voltages across L and C cancel each other (both being out of phase), and the current amplitude is $v_{m}/R$.
+At the resonant frequency, the current amplitude is maximum, $i_{m} = v_{m}/R$. This means the total source voltage appears across the resistor. It is important to note that resonance is exhibited by a circuit only if both L and C are present. Only then do the voltages across L and C cancel each other (they are opposite in phase), and the current amplitude is $v_{m}/R$.
 
 ## Worked Example
 

@@ -103,7 +103,7 @@
 
 # Operations on Integers
 
-This page is about adding and subtracting integers, the positive and negative whole numbers together with zero. You may already know how to add and subtract positive numbers, but integers have special rules for their signs. Understanding these rules helps you calculate things like temperature changes, bank balances, or the movement of a lift in a building.
+This page is about adding and subtracting integers, the positive and negative whole numbers together with zero. Positive numbers are added and subtracted in the usual way, but integers have special rules for their signs. Understanding these rules helps you calculate things like temperature changes, bank balances, or the movement of a lift in a building.
 
 ## Adding Integers
 

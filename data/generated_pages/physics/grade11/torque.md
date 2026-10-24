@@ -68,7 +68,7 @@
 
 # Torque and Moment of Force
 
-You already know that force is needed to change the translational state of a body, i.e. to produce linear acceleration. But what happens when you push a door open, or tighten a nut with a spanner? The door rotates, and the nut spins. This turning effect of force is the central idea of rotational motion. The rotational analogue of force in linear motion is moment of force. It is also referred to as torque or couple. We shall use the words moment of force and torque interchangeably.
+Force is needed to change the translational state of a body, i.e. to produce linear acceleration. But what happens when you push a door open, or tighten a nut with a spanner? The door rotates, and the nut spins. This turning effect of force is the central idea of rotational motion. The rotational analogue of force in linear motion is moment of force. It is also referred to as torque or couple. We shall use the words moment of force and torque interchangeably.
 
 ## The Door and the Hinges
 

@@ -79,7 +79,7 @@
 
 # Modes of Nutrition
 
-You may already know that living beings grow and need food for their growth. Just as a growing teenager needs a nutritious diet to perform well and develop properly, every organism must obtain the nutrients it requires to live. The way different organisms obtain these nutrients is called their mode of nutrition. Understanding these modes helps us see how life is organised on Earth.
+Living beings grow and need food for their growth. Just as a growing teenager needs a nutritious diet to perform well and develop properly, every organism must obtain the nutrients it requires to live. The way different organisms obtain these nutrients is called their mode of nutrition. Understanding these modes helps us see how life is organised on Earth.
 
 ## Autotrophic Nutrition
 Autotrophic nutrition is the mode of nutrition in which an organism makes its own food from simple substances. Green plants are the best examples of organisms that follow this mode. They use sunlight, water, and carbon dioxide to produce their own food. This process allows them to grow and develop without eating other living things.

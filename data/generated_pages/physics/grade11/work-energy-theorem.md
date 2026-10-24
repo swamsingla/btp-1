@@ -88,7 +88,7 @@ The work-energy theorem is a powerful principle in physics that connects the wor
 
 ## The Basic Idea
 
-To understand the theorem, we must first look at what we already know from our earlier studies. Work is defined as the product of the net force acting on an object and the displacement over which that force acts. Kinetic energy, on the other hand, is the energy an object possesses due to its motion. The work-energy theorem states that the change in kinetic energy of an object is equal to the work done on it by the net force.
+To understand the theorem, we must first look at two basic ideas, work and kinetic energy. Work is defined as the product of the net force acting on an object and the displacement over which that force acts. Kinetic energy, on the other hand, is the energy an object possesses due to its motion. The work-energy theorem states that the change in kinetic energy of an object is equal to the work done on it by the net force.
 
 For a constant force, this relationship can be derived from the equations of motion. If we consider an object moving under constant acceleration, we know that the difference between the square of its final speed and the square of its initial speed is equal to twice the acceleration multiplied by the displacement. By multiplying this equation by half the mass of the object, we arrive at a very useful relationship. The left side of the equation represents the change in kinetic energy, while the right side represents the work done by the net force. In symbols, for an object of mass $m$ with initial speed $v_i$ and final speed $v_f$, the equation $v_f^2 - v_i^2 = 2 a d$ becomes
 $$ \frac{1}{2} m v_f^2 - \frac{1}{2} m v_i^2 = m a d = F d $$

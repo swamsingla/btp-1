@@ -81,7 +81,7 @@
 
 # Trigonometric Ratios of Standard Angles
 
-You are already familiar with the trigonometric ratios of an acute angle in a right-angled triangle. In this section, we will find the exact values of these ratios for specific angles, namely $0^{\circ}$, $30^{\circ}$, $45^{\circ}$, $60^{\circ}$, and $90^{\circ}$. Knowing these exact values is essential because they form the foundation for solving more complex geometry problems and proving trigonometric identities.
+Consider the trigonometric ratios of an acute angle in a right-angled triangle. In this section, we will find the exact values of these ratios for specific angles, namely $0^{\circ}$, $30^{\circ}$, $45^{\circ}$, $60^{\circ}$, and $90^{\circ}$. Knowing these exact values is essential because they form the foundation for solving more complex geometry problems and proving trigonometric identities.
 
 ## The 45° Ratios
 

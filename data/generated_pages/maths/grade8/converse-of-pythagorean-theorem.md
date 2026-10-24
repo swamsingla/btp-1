@@ -92,7 +92,7 @@
 
 # Converse of Pythagorean Theorem
 
-You may already know the Pythagorean Theorem. It tells you that if a triangle is right-angled, with the longest side $c$ opposite the right angle and the other two sides $a$ and $b$, then $a^2 + b^2 = c^2$. The converse of the Pythagorean Theorem turns this statement around. It says that if you measure the sides of a triangle and find that $a^2 + b^2 = c^2$, where $c$ is the longest side, then the triangle is right-angled. This is useful in everyday life. For example, a carpenter or builder can measure the three sides of a triangular frame and check this equation to find out whether a corner is a perfect right angle.
+Consider the Pythagorean Theorem. It tells you that if a triangle is right-angled, with the longest side $c$ opposite the right angle and the other two sides $a$ and $b$, then $a^2 + b^2 = c^2$. The converse of the Pythagorean Theorem turns this statement around. It says that if you measure the sides of a triangle and find that $a^2 + b^2 = c^2$, where $c$ is the longest side, then the triangle is right-angled. This is useful in everyday life. For example, a carpenter or builder can measure the three sides of a triangular frame and check this equation to find out whether a corner is a perfect right angle.
 
 ## What the Converse States
 

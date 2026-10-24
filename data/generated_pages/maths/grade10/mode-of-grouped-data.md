@@ -79,7 +79,7 @@
 
 # Mode of Grouped Data
 
-In Class IX, you may have already learned how to find the mode of ungrouped data. The mode is simply the value that occurs most often. However, when data is grouped into intervals, we cannot easily tell which exact value is the mode. We can only identify the interval that occurs most frequently. This interval is called the modal class. The actual mode is a specific value inside this modal class. To find it, we use a special interpolation formula that considers the frequencies of the modal class and its neighboring classes. This method allows us to estimate the precise mode even when the raw data is hidden inside the intervals.
+The mode of ungrouped data is the value that occurs most often. The mode is simply the value that occurs most often. However, when data is grouped into intervals, we cannot easily tell which exact value is the mode. We can only identify the interval that occurs most frequently. This interval is called the modal class. The actual mode is a specific value inside this modal class. To find it, we use a special interpolation formula that considers the frequencies of the modal class and its neighboring classes. This method allows us to estimate the precise mode even when the raw data is hidden inside the intervals.
 
 ## The Modal Class
 

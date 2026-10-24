@@ -89,7 +89,7 @@
 
 # Graphing Linear Equations
 
-Graphing linear equations is the process of drawing a straight line on a Cartesian coordinate plane to represent all the possible solutions of a linear equation. You may already know how to plot a single point, but a line contains infinitely many points that satisfy the equation. This skill matters because it lets you see an equation as a picture, and because the point where two such lines meet gives the solution of a pair of linear equations.
+Graphing linear equations is the process of drawing a straight line on a Cartesian coordinate plane to represent all the possible solutions of a linear equation. A single point can be plotted on the plane, but a line contains infinitely many points that satisfy the equation. This skill matters because it lets you see an equation as a picture, and because the point where two such lines meet gives the solution of a pair of linear equations.
 
 ## Solutions as Points on a Line
 

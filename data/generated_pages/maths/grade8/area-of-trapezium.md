@@ -82,7 +82,7 @@
 
 # Area of Trapezium
 
-A trapezium is a special type of quadrilateral with at least one pair of parallel opposite sides. Understanding how to calculate the area of this shape is a crucial skill because it allows you to measure the surface of many real-world objects. In this section, we will build on your existing knowledge of the area of a parallelogram and discover a simple, reliable formula to find the area of any trapezium.
+A trapezium is a special type of quadrilateral with at least one pair of parallel opposite sides. Understanding how to calculate the area of this shape is a crucial skill because it allows you to measure the surface of many real-world objects. In this section, we will use the area of a parallelogram to discover a simple, reliable formula to find the area of any trapezium.
 
 ## Understanding the Shape and Its Properties
 
@@ -92,7 +92,7 @@ Because of its parallel sides, a trapezium shares some interesting angle propert
 
 ## The Area Formula
 
-Now that we understand the shape, let us move on to finding its area. You may already know that the area of a parallelogram is calculated by multiplying its base by its height. A trapezium is very similar, but because only one pair of its sides is guaranteed to be parallel, we need to adjust our approach slightly. 
+Now that we understand the shape, let us move on to finding its area. The area of a parallelogram is calculated by multiplying its base by its height. A trapezium is very similar, but because only one pair of its sides is guaranteed to be parallel, we need to adjust our approach slightly. 
 
 The area of a trapezium is given by the formula $\text{Area} = \frac{1}{2} \times (a + b) \times h$. In this formula, $a$ and $b$ represent the lengths of the two parallel sides, and $h$ represents the perpendicular height between them. The height is the perpendicular distance between the two parallel sides. It is crucial to remember that we use the perpendicular height, not the length of the slanted sides.
 

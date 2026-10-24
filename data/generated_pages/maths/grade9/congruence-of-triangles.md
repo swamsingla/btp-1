@@ -82,7 +82,7 @@
 
 # Congruence of Triangles
 
-When two triangles are congruent, they are identical in every way, meaning their corresponding sides and angles match perfectly. This concept is highly useful in everyday life, such as when carpenters or engineers need to create identical triangular frames, cutouts, or structural supports for buildings and bridges. You may already know that congruence means two figures have the exact same size and shape. In this section, we will explore the specific criteria used to prove that two triangles are congruent without having to measure every single side and angle.
+When two triangles are congruent, they are identical in every way, meaning their corresponding sides and angles match perfectly. This concept is highly useful in everyday life, such as when carpenters or engineers need to create identical triangular frames, cutouts, or structural supports for buildings and bridges. Congruence means two figures have the exact same size and shape. In this section, we will explore the specific criteria used to prove that two triangles are congruent without having to measure every single side and angle.
 
 ## The SSS Congruence Rule
 
@@ -94,7 +94,7 @@ Let us look at a quick example. Suppose we have a triangle with side lengths 5 c
 
 ## The SAS Congruence Rule
 
-In earlier classes, you have learnt four criteria for congruence of triangles. Let us recall them one by one, starting with the Side-Angle-Side rule.
+There are four criteria for congruence of triangles. Let us look at them one by one, starting with the Side-Angle-Side rule.
 
 To understand why the included angle is so important, try to construct two triangles with one side 3 cm. Are these triangles congruent? Observe that they are not congruent. Now, draw two triangles with one side 4 cm and one angle $50^{\circ}$. Are they congruent? See that these two triangles are not congruent.
 
@@ -108,23 +108,23 @@ This rule cannot be proved with the help of previously known results and so it i
 
 Next, try to construct the two triangles in which two angles are $60^{\circ}$ and $45^{\circ}$ and the side included between these angles is 4 cm. Cut out these triangles and place one triangle on the other. What do you observe? See that one triangle covers the other completely; that is, the two triangles are congruent.
 
-This is the Angle-Side-Angle criterion for congruence and is written as ASA criterion. You have verified this criterion in earlier classes, but let us state and prove this result. Since this result can be proved, it is called a theorem and to prove it, we use the SAS axiom for congruence.
+This is the Angle-Side-Angle criterion for congruence and is written as ASA criterion. Let us state and prove this result. Since this result can be proved, it is called a theorem and to prove it, we use the SAS axiom for congruence.
 
 Theorem 7.1 states: Two triangles are congruent if two angles and the included side of one triangle are equal to two angles and the included side of other triangle.
 
 Suppose, now in two triangles two pairs of angles and one pair of corresponding sides are equal but the side is not included between the corresponding equal pairs of angles. Are the triangles still congruent? You will observe that they are congruent.
 
-You know that the sum of the three angles of a triangle is $180^{\circ}$. So if two pairs of angles are equal, the third pair is also equal ( $180^{\circ}$ – sum of equal angles). So, two triangles are congruent if any two pairs of angles and one pair of corresponding sides are equal. We may call it as the AAS Congruence Rule.
+The sum of the three angles of a triangle is $180^{\circ}$. So if two pairs of angles are equal, the third pair is also equal ( $180^{\circ}$ – sum of equal angles). So, two triangles are congruent if any two pairs of angles and one pair of corresponding sides are equal. We may call it as the AAS Congruence Rule.
 
 ## The RHS Congruence Rule
 
-You have already seen that in the SAS congruence rule, the pair of equal angles has to be the included angle between the pairs of corresponding pair of equal sides and if this is not so, the two triangles may not be congruent.
+In the SAS congruence rule, the pair of equal angles has to be the included angle between the pairs of corresponding pair of equal sides and if this is not so, the two triangles may not be congruent.
 
 Perform this activity: Construct two right angled triangles with hypotenuse equal to 5 cm and one side equal to 4 cm each. Cut them out and place one triangle over the other with equal side placed on each other. Turn the triangles, if necessary. What do you observe?
 
 The two triangles cover each other completely and so they are congruent. Repeat this activity with other pairs of right triangles. What do you observe?
 
-You will find that two right triangles are congruent if one pair of sides and the hypotenuse are equal. You have verified this in earlier classes. Note that, the right angle is not the included angle in this case. So, you arrive at the following congruence rule: Theorem 7.5 (RHS congruence rule): If in two right triangles the hypotenuse and one side of one triangle are equal to the hypotenuse and one side of the other triangle, then the two triangles are congruent.
+You will find that two right triangles are congruent if one pair of sides and the hypotenuse are equal. Note that, the right angle is not the included angle in this case. So, you arrive at the following congruence rule: Theorem 7.5 (RHS congruence rule): If in two right triangles the hypotenuse and one side of one triangle are equal to the hypotenuse and one side of the other triangle, then the two triangles are congruent.
 
 Note that RHS stands for Right angle - Hypotenuse - Side. It has its own name because right triangles come up so often. It applies only to right-angled triangles.
 

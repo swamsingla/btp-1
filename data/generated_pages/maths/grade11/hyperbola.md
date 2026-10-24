@@ -85,7 +85,7 @@
 
 # Hyperbola
 
-A hyperbola is a fascinating curve that belongs to the family of conic sections. You may already know that a parabola and an ellipse are also conic sections, but the hyperbola has a unique shape. When a plane cuts both halves (nappes) of a double cone, the resulting curve consists of two separate, mirror-image branches. Unlike an ellipse where the sum of distances to two fixed points is constant, a hyperbola is defined by the difference of distances. This property makes it highly relevant in fields like astronomy for describing the paths of comets and in engineering for designing cooling towers and certain types of lenses.
+A hyperbola is a fascinating curve that belongs to the family of conic sections. A parabola and an ellipse are also conic sections, but the hyperbola has a unique shape. When a plane cuts both halves (nappes) of a double cone, the resulting curve consists of two separate, mirror-image branches. Unlike an ellipse where the sum of distances to two fixed points is constant, a hyperbola is defined by the difference of distances. This property makes it highly relevant in fields like astronomy for describing the paths of comets and in engineering for designing cooling towers and certain types of lenses.
 
 ## The Geometric Definition and Key Terms
 

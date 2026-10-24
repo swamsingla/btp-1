@@ -75,7 +75,7 @@
 
 # Divisibility Rules
 
-You may already know how to find the factors of small numbers, which helps you determine if a number is prime or not, or if a pair of numbers is co-prime or not. But what happens when you face a large number like $8560$? Doing long division every single time to check if a number is a factor is slow and tedious. Divisibility rules are quick tests that let you check whether one number divides another without actually doing the division. They are based on simple patterns in the digits of a number, saving you time and effort.
+Finding the factors of small numbers helps you determine if a number is prime or not, or if a pair of numbers is co-prime or not. But what happens when you face a large number like $8560$? Doing long division every single time to check if a number is a factor is slow and tedious. Divisibility rules are quick tests that let you check whether one number divides another without actually doing the division. They are based on simple patterns in the digits of a number, saving you time and effort.
 
 ## Divisibility by 10
 

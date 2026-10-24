@@ -89,11 +89,11 @@ Area is a measure of the space inside a two-dimensional shape. When we talk abou
 
 ## The Basics of Area
 
-You may already know how to calculate the area of some basic shapes. For a square, the area is found by multiplying the length of one side by itself, or the length times the width. For a rectangle, the area is the product of its length and its width. These formulas are the foundation for understanding more complex plane figures.
+The area of some basic shapes can be calculated with simple formulas. For a square, the area is found by multiplying the length of one side by itself, or the length times the width. For a rectangle, the area is the product of its length and its width. These formulas are the foundation for understanding more complex plane figures.
 
 ## Area of Rectangles and Squares
 
-Let's recall the formulas for these fundamental shapes. The area of a square is calculated by multiplying the length of one of its sides by itself. For a rectangle, the area is the product of its length and its width.
+Here are the formulas for these fundamental shapes. The area of a square is calculated by multiplying the length of one of its sides by itself. For a rectangle, the area is the product of its length and its width.
 
 To see how this works in a real-world scenario, imagine you are decorating a room. Suppose a floor is 5 m long and 4 m wide. You lay a square carpet with sides of 3 m in the center of the floor. To find out how much of the floor is still visible, you first calculate the total area of the floor. Using the formula, the area of the floor is $5 \mathrm{~m} \times 4 \mathrm{~m} = 20 \mathrm{sq~m}$. Next, you calculate the area of the carpet. The area of the carpet is $3 \mathrm{~m} \times 3 \mathrm{~m} = 9 \mathrm{sq~m}$. To find the uncovered area, you subtract the carpet area from the floor area. The area of the floor that is not carpeted is $20 \mathrm{sq~m} - 9 \mathrm{sq~m} = 11 \mathrm{sq~m}$.
 

@@ -93,7 +93,7 @@
 
 # Pressure
 
-You may already know that a force is a push or a pull on an object. When you carry a heavy school bag or press a sharp pencil against a paper, you are applying a force. But you may have noticed that the effect of the same force can feel very different depending on how it is applied. A sharp pencil point hurts your skin, but a flat eraser does not. This difference in feeling happens because of a concept called pressure. Pressure tells us how much force is acting on a specific area. It is a measure of how concentrated a force is. Understanding pressure is important because it helps us design safer objects, comfortable tools, and explains how the air around us behaves.
+A force is a push or a pull on an object. When you carry a heavy school bag or press a sharp pencil against a paper, you are applying a force. But you may have noticed that the effect of the same force can feel very different depending on how it is applied. A sharp pencil point hurts your skin, but a flat eraser does not. This difference in feeling happens because of a concept called pressure. Pressure tells us how much force is acting on a specific area. It is a measure of how concentrated a force is. Understanding pressure is important because it helps us design safer objects, comfortable tools, and explains how the air around us behaves.
 
 ## What is Pressure?
 
@@ -133,7 +133,7 @@ Similarly, you can see why it feels easier to lift a water-filled bucket with a 
 
 ## Atmospheric Pressure
 
-The force of pressure is not limited to solid objects like bags and buckets. The air around us also exerts pressure. You already know that air is all around us. The envelope of air surrounding the Earth is called the atmosphere. The atmospheric air contains nitrogen, oxygen, argon, carbon dioxide, and other gases in small quantities. The atmosphere extends up to many kilometres above the surface of the Earth.
+The force of pressure is not limited to solid objects like bags and buckets. The air around us also exerts pressure. Air is all around us. The envelope of air surrounding the Earth is called the atmosphere. The atmospheric air contains nitrogen, oxygen, argon, carbon dioxide, and other gases in small quantities. The atmosphere extends up to many kilometres above the surface of the Earth.
 
 Because the atmosphere has mass and is pulled down by gravity, it presses down on everything at the surface of the Earth. This downward push is called atmospheric pressure. You do not usually feel this pressure because the fluids inside your body push outward with an equal amount of pressure, balancing the air around you. However, atmospheric pressure is always there, pressing on every surface.
 

@@ -88,7 +88,7 @@
 
 # Introduction to 3D Geometry
 
-In the real world, we do not only deal with flat surfaces. We encounter objects and spaces that have length, width, and height. While you may already know how to locate a point on a flat plane using two perpendicular lines, we need a more advanced system to describe positions in space. This is where three-dimensional geometry becomes essential.
+In the real world, we do not only deal with flat surfaces. We encounter objects and spaces that have length, width, and height. A point on a flat plane can be located using two perpendicular lines, but we need a more advanced system to describe positions in space. This is where three-dimensional geometry becomes essential.
 
 ## The Three-Dimensional Coordinate System
 

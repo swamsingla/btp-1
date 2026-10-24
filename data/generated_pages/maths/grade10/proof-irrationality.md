@@ -77,7 +77,7 @@
 
 # Proof of Irrationality
 
-In Grade 9, you learned about irrational numbers and how they fit with rational numbers to make up the real numbers. You even practiced locating them on the number line. However, you did not prove that numbers like $\sqrt{2}$ or $\sqrt{3}$ are actually irrational. In this section, we will prove that $\sqrt{2}$, $\sqrt{3}$, $\sqrt{5}$ and, in general, $\sqrt{p}$ is irrational, where $p$ is a prime. We use a technique called 'proof by contradiction' to do this.
+Irrational numbers, together with rational numbers, make up the real numbers. You even practiced locating them on the number line. However, you did not prove that numbers like $\sqrt{2}$ or $\sqrt{3}$ are actually irrational. In this section, we will prove that $\sqrt{2}$, $\sqrt{3}$, $\sqrt{5}$ and, in general, $\sqrt{p}$ is irrational, where $p$ is a prime. We use a technique called 'proof by contradiction' to do this.
 
 ## What is a Rational Number?
 
@@ -150,7 +150,7 @@ So, $\sqrt{3}$ is irrational.
 
 ## Proving Combinations of Numbers
 
-We can also use contradiction to prove that expressions involving irrational numbers are irrational. In Grade 9, you learned that the sum, difference, product, or quotient of a non-zero rational and an irrational number is irrational. Let's prove a specific case.
+We can also use contradiction to prove that expressions involving irrational numbers are irrational. The sum, difference, product, or quotient of a non-zero rational and an irrational number is irrational. Let's prove a specific case.
 
 Show that $5 - \sqrt{3}$ is irrational.
 

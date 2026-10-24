@@ -80,7 +80,7 @@
 
 # Heron's Formula
 
-You may already know how to find the area of a triangle if you know its base and its height. The formula is $\frac{1}{2} \times base \times height$. But what if you only know the lengths of the three sides, and you have no idea how tall the triangle is? Imagine you are a surveyor standing at a triangular park. You measure the three sides, but the height is hidden by a thick hedge, and you cannot easily measure it. You might think the problem is impossible. However, there is a brilliant shortcut. A mathematician named Heron discovered a way to calculate the area using only the side lengths. This is known as Heron's Formula.
+The area of a triangle can be found if you know its base and its height. The formula is $\frac{1}{2} \times base \times height$. But what if you only know the lengths of the three sides, and you have no idea how tall the triangle is? Imagine you are a surveyor standing at a triangular park. You measure the three sides, but the height is hidden by a thick hedge, and you cannot easily measure it. You might think the problem is impossible. However, there is a brilliant shortcut. A mathematician named Heron discovered a way to calculate the area using only the side lengths. This is known as Heron's Formula.
 
 ## The History of Heron
 

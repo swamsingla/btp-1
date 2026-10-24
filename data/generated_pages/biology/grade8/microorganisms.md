@@ -98,11 +98,11 @@ Microorganisms are living organisms that are so small they cannot be seen with t
 
 ## Unicellular and Multicellular Microorganisms
 
-Microorganisms vary greatly in their structure and complexity. Some, like bacteria and Amoeba, are unicellular, meaning they are made of just a single cell. Others, such as some types of fungi and algae, are multicellular and consist of many cells working together. Like plants and animals, microorganisms show great diversity and vary in their shape, size, and structure. You may have already seen the effects of these tiny organisms in your daily life. For example, if you leave a lemon, tomato, orange, or any other food item outside for some time, you might notice a powdery or cotton-like growth on it. This happens because the food has been infected by microbes.
+Microorganisms vary greatly in their structure and complexity. Some, like bacteria and Amoeba, are unicellular, meaning they are made of just a single cell. Others, such as some types of fungi and algae, are multicellular and consist of many cells working together. Like plants and animals, microorganisms show great diversity and vary in their shape, size, and structure. The effects of these tiny organisms can be seen in daily life. For example, if you leave a lemon, tomato, orange, or any other food item outside for some time, you might notice a powdery or cotton-like growth on it. This happens because the food has been infected by microbes.
 
 ## Where Microorganisms Live
 
-Microorganisms can be found in almost every environment on Earth. They live in water, soil, air, and even inside our bodies. You already know that many bacteria live inside our bodies, especially in our gut, where they help us digest food. Some of these organisms can even be found in extreme climatic conditions, such as hot water springs and cold snow zones, as well as at moderate temperatures. Nature is full of life, and all living beings, along with the places where they live, make up the biosphere. This includes land, water, and air, where life interacts with its surroundings to survive and grow.
+Microorganisms can be found in almost every environment on Earth. They live in water, soil, air, and even inside our bodies. Many bacteria live inside our bodies, especially in our gut, where they help us digest food. Some of these organisms can even be found in extreme climatic conditions, such as hot water springs and cold snow zones, as well as at moderate temperatures. Nature is full of life, and all living beings, along with the places where they live, make up the biosphere. This includes land, water, and air, where life interacts with its surroundings to survive and grow.
 
 ## Useful and Harmful Microorganisms
 

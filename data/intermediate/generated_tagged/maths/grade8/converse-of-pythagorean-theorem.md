@@ -1,6 +1,6 @@
 # Converse of Pythagorean Theorem
 
-You may already know the Pythagorean Theorem. It tells you that if a triangle is right-angled, with the longest side $c$ opposite the right angle and the other two sides $a$ and $b$, then $a^2 + b^2 = c^2$. The converse of the Pythagorean Theorem turns this statement around. It says that if you measure the sides of a triangle and find that $a^2 + b^2 = c^2$, where $c$ is the longest side, then the triangle is right-angled. This is useful in everyday life. For example, a carpenter or builder can measure the three sides of a triangular frame and check this equation to find out whether a corner is a perfect right angle.
+Consider the Pythagorean Theorem. It tells you that if a triangle is right-angled, with the longest side $c$ opposite the right angle and the other two sides $a$ and $b$, then $a^2 + b^2 = c^2$. The converse of the Pythagorean Theorem turns this statement around. It says that if you measure the sides of a triangle and find that $a^2 + b^2 = c^2$, where $c$ is the longest side, then the triangle is right-angled. This is useful in everyday life. For example, a carpenter or builder can measure the three sides of a triangular frame and check this equation to find out whether a corner is a perfect right angle.
 
 ## What the Converse States
 
@@ -10,7 +10,7 @@ The converse of the Pythagorean Theorem is a rule about triangles. It tells you 
 
 Take a triangle ABC with sides $a$, $b$ and $c$ such that $a^2 + b^2 = c^2$. Now draw a different triangle PQR that has a right angle at Q, with the two sides next to the right angle equal to $a$ and $b$. By the Pythagorean Theorem, the hypotenuse PR of this right-angled triangle satisfies $PR^2 = a^2 + b^2$. But $a^2 + b^2 = c^2$, so $PR^2 = c^2$, which means $PR = c$.
 
-Now the two triangles have all three sides equal in pairs: $a$ and $a$, $b$ and $b$, $c$ and $c$. If three sides of one triangle are equal to the three sides of another triangle, then the two triangles are congruent [S2]. So triangle ABC is congruent to triangle PQR, and the angle of triangle ABC opposite the side $c$ is equal to the right angle at Q. Hence triangle ABC is right-angled.
+Now the two triangles have all three sides equal in pairs: $a$ and $a$, $b$ and $b$, $c$ and $c$. If three sides of one triangle are equal to the three sides of another triangle, then the two triangles are congruent. So triangle ABC is congruent to triangle PQR, and the angle of triangle ABC opposite the side $c$ is equal to the right angle at Q. Hence triangle ABC is right-angled.
 
 ## How to Use the Rule
 
@@ -35,6 +35,6 @@ Now consider a triangle with sides $5$ cm, $6$ cm and $8$ cm. The longest side i
 - The right angle is opposite the longest side, which is the hypotenuse.
 - To check a triangle, square the two shorter sides, add them, and compare the sum with the square of the longest side.
 - If the sum is not equal to the square of the longest side, the triangle is not right-angled.
-- The converse can be proved using the rule that two triangles with three pairs of equal sides are congruent [S2].
+- The converse can be proved using the rule that two triangles with three pairs of equal sides are congruent.
 
 <!-- TERMS: converse of pythagorean theorem, hypotenuse, right-angled triangle, congruent triangles, square of a number -->

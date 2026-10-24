@@ -76,7 +76,7 @@
 
 # Measuring Angles with Protractor
 
-Angles are everywhere in our daily lives, from the corners of a book to the hands of a clock. You may already know how to compare two angles to see which one is larger or smaller. However, comparing angles only tells us the relative size. To know exactly how big an angle is, we need to measure it using a number. A protractor is the tool we use to do this. It helps us find the exact measure of an angle in degrees.
+Angles are everywhere in our daily lives, from the corners of a book to the hands of a clock. Two angles can be compared to see which one is larger or smaller. However, comparing angles only tells us the relative size. To know exactly how big an angle is, we need to measure it using a number. A protractor is the tool we use to do this. It helps us find the exact measure of an angle in degrees.
 
 ## The Degree: A Standard Unit of Angle Measure
 
@@ -94,7 +94,7 @@ Let us say you have an angle named $\angle ABC$. You want to find out exactly ho
 
 ## Estimating by Eye
 
-Estimating an angle by eye, before you measure it, is worth practising. You will not always have a protractor to hand, and an estimate catches mistakes. Estimating works by comparing the angle against sizes you already know well: a right angle is $90^{\circ}$, half a right angle is $45^{\circ}$, and a third of a right angle is $30^{\circ}$.
+Estimating an angle by eye, before you measure it, is worth practising. You will not always have a protractor to hand, and an estimate catches mistakes. Estimating works by comparing the angle against standard sizes: a right angle is $90^{\circ}$, half a right angle is $45^{\circ}$, and a third of a right angle is $30^{\circ}$.
 
 With those three in your eye, an angle that looks a little narrower than the corner of a book is somewhere near $80^{\circ}$. An angle of $49^{\circ}$ looks just over half a right angle. An angle of $34^{\circ}$ looks just over a third of one. Anything clearly wider than a square corner but well short of a straight line is obtuse.
 

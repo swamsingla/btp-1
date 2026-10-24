@@ -102,7 +102,7 @@ Carbon is an element that forms the basis of all known life, and it is found in 
 
 ## Tetravalency: The Four-Fold Bond
 
-You may already know that atoms bond by sharing electrons to complete their outer shells. Carbon is no exception. With an atomic number of six, carbon has four electrons in its outer shell. To achieve a stable arrangement, it needs to share four more electrons. This means carbon has a valency of four, allowing it to form up to four covalent bonds with other atoms. Because of this tetravalency, a single carbon atom can connect to four other atoms. These other atoms can be other carbon atoms, or they can be elements like hydrogen, oxygen, nitrogen, or chlorine. This ability to bond with a wide variety of elements is what allows chemists to create millions of different molecules.
+Atoms bond by sharing electrons to complete their outer shells. Carbon is no exception. With an atomic number of six, carbon has four electrons in its outer shell. To achieve a stable arrangement, it needs to share four more electrons. This means carbon has a valency of four, allowing it to form up to four covalent bonds with other atoms. Because of this tetravalency, a single carbon atom can connect to four other atoms. These other atoms can be other carbon atoms, or they can be elements like hydrogen, oxygen, nitrogen, or chlorine. This ability to bond with a wide variety of elements is what allows chemists to create millions of different molecules.
 
 ## Catenation: The Chain-Building Ability
 

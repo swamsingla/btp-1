@@ -159,8 +159,6 @@ For a function to be invertible, it must possess two specific properties: it mus
 
 A function $f: X \to Y$ is said to be onto (or surjective), if every element of $Y$ is the image of some element of $X$ under $f$, i.e., for every $y \in Y$, there exists an element $x$ in $X$ such that $f(x) = y$.
 
-The function $f_4$ in the diagrams is one-one and onto, which makes it invertible.
-
 ## The Connection Between Invertibility and One-One/Onto
 
 There is a direct relationship between a function being invertible and it being one-one and onto. Thus, if f is invertible, then f must be one-one and onto and conversely, if f is one-one and onto, then f must be invertible. This fact significantly helps for proving a function f to be invertible by showing that f is one-one and onto, specially when the actual inverse of f is not to be determined.

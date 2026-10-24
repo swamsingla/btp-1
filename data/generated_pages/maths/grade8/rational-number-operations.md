@@ -81,7 +81,7 @@
 
 # Operations on Rational Numbers
 
-You have already worked with integers. Now you will expand your skills to rational numbers. A rational number is any number that can be written as a fraction $\frac{p}{q}$ where $q$ is not zero. This includes fractions, decimals, and negative numbers. Learning to add, subtract, multiply, and divide these numbers is essential. It helps you solve everyday problems, like calculating discounts, dividing money, or measuring ingredients.
+This page extends operations on integers to rational numbers. A rational number is any number that can be written as a fraction $\frac{p}{q}$ where $q$ is not zero. This includes fractions, decimals, and negative numbers. Learning to add, subtract, multiply, and divide these numbers is essential. It helps you solve everyday problems, like calculating discounts, dividing money, or measuring ingredients.
 
 ## Adding and Subtracting Rational Numbers
 

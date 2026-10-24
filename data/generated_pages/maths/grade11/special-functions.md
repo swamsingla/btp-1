@@ -88,7 +88,7 @@
 
 # Special Functions and Their Graphs
 
-Functions are the backbone of mathematics because they capture the idea of a mathematically precise correspondence between one quantity and another. You may already know that a function is a rule which produces new elements out of some given elements. In this section, we will explore special types of functions that appear frequently in mathematics, such as the modulus, greatest integer, signum, polynomial, and rational functions. Understanding their graphs is essential because it helps you visualize how these mathematical rules behave and how they transform inputs into outputs.
+Functions are the backbone of mathematics because they capture the idea of a mathematically precise correspondence between one quantity and another. A function is a rule which produces new elements out of some given elements. In this section, we will explore special types of functions that appear frequently in mathematics, such as the modulus, greatest integer, signum, polynomial, and rational functions. Understanding their graphs is essential because it helps you visualize how these mathematical rules behave and how they transform inputs into outputs.
 
 ## Identity and Constant Functions
 

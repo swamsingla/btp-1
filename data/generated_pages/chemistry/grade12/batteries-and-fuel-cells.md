@@ -112,7 +112,7 @@
 
 # Batteries and Fuel Cells
 
-Every time you switch on a torch, start a car, or watch a spacecraft land safely on the moon, you are witnessing the direct conversion of chemical energy into electrical energy. In your earlier studies of electrochemistry, you learned how galvanic cells use spontaneous redox reactions to generate a flow of electrons. However, a standard galvanic cell is designed for a single experiment and is not practical for everyday portable devices or large-scale power generation. This is where batteries and fuel cells come in, acting as practical, engineered versions of galvanic cells. A battery is essentially a galvanic cell that has been packaged to be reasonably light, compact, and capable of delivering a steady voltage over its operational life.
+Every time you switch on a torch, start a car, or watch a spacecraft land safely on the moon, you are witnessing the direct conversion of chemical energy into electrical energy. Galvanic cells use spontaneous redox reactions to generate a flow of electrons. However, a standard galvanic cell is designed for a single experiment and is not practical for everyday portable devices or large-scale power generation. This is where batteries and fuel cells come in, acting as practical, engineered versions of galvanic cells. A battery is essentially a galvanic cell that has been packaged to be reasonably light, compact, and capable of delivering a steady voltage over its operational life.
 
 ## Primary Batteries
 
@@ -206,7 +206,7 @@ The cell runs continuously as long as the reactants are supplied. Fuel cells pro
 
 ## Worked example
 
-Let us apply the concept of secondary batteries to a practical scenario. Suppose you have a lead storage battery with a potential of 12.6 V. When you turn on your car's headlights, the battery begins to discharge. During discharge, the anode reaction converts solid lead into solid lead(II) sulphate, while the cathode reaction converts solid lead dioxide into solid lead(II) sulphate. The overall reaction consumes sulphuric acid and produces water. If you drive the car and the engine is running, the alternator supplies an electrical current to the battery in the opposite direction. This charging current forces the reverse reactions to occur, converting the lead(II) sulphate on both electrodes back into pure lead and lead dioxide, thereby restoring the battery's chemical energy for the next use.
+Let us apply the concept of secondary batteries to a practical scenario. Suppose you have a lead storage battery with a potential of 12.6 V. A car battery is made of six lead-acid cells joined in series, so each cell supplies $12.6/6 = 2.1$ V. When you turn on your car's headlights, the battery begins to discharge. During discharge, the anode reaction converts solid lead into solid lead(II) sulphate, while the cathode reaction converts solid lead dioxide into solid lead(II) sulphate. The overall reaction consumes sulphuric acid and produces water, so the electrolyte becomes more dilute and its density falls as the battery discharges. If you drive the car and the engine is running, the alternator supplies an electrical current to the battery in the opposite direction. This charging current forces the reverse reactions to occur, converting the lead(II) sulphate on both electrodes back into pure lead and lead dioxide, thereby restoring the battery's chemical energy for the next use.
 
 ## Key points
 

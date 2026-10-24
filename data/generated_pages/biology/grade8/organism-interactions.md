@@ -134,7 +134,7 @@ Organisms do not live alone. In any habitat, many kinds of living things share t
 
 ## Populations and Communities
 
-You may already know that a habitat is the place where organisms live. If you look at fish in a pond, you will probably see many fish of the same kind. This group of fish of the same kind living together in a pond habitat is called a population of that fish. We can understand the population of a plant by counting the plants at a given place and time, for example in a $1 \mathrm{~m} \times 1 \mathrm{~m}$ area of a school garden. So a population is a group of the same type of organisms in a habitat at a given time.
+A habitat is the place where organisms live. If you look at fish in a pond, you will probably see many fish of the same kind. This group of fish of the same kind living together in a pond habitat is called a population of that fish. We can understand the population of a plant by counting the plants at a given place and time, for example in a $1 \mathrm{~m} \times 1 \mathrm{~m}$ area of a school garden. So a population is a group of the same type of organisms in a habitat at a given time.
 
 Can a habitat have only one type of living organism? If all the organisms were the same, they would have the same requirements for food, water and space, which would lead to competition and possible scarcity of resources. In nature, different groups of organisms live together in a habitat. A community comprises different populations sharing the same habitat. The biotic components of a habitat, such as plants, animals and microorganisms, together form the community, and these organisms interact and depend on one another for survival.
 

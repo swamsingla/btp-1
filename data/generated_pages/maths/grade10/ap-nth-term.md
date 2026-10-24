@@ -70,7 +70,7 @@
 
 # nth Term of an AP
 
-In your previous classes, you have studied arithmetic progressions, or APs, where a sequence of numbers increases or decreases by a constant amount. Finding the $n$th term of an AP is a powerful shortcut that saves you from adding the common difference over and over again. This formula is essential for solving real-world problems, such as calculating future values in finance or determining the number of items in a specific row of a pattern.
+An arithmetic progression, or AP, is a sequence of numbers that increases or decreases by a constant amount. Finding the $n$th term of an AP is a powerful shortcut that saves you from adding the common difference over and over again. This formula is essential for solving real-world problems, such as calculating future values in finance or determining the number of items in a specific row of a pattern.
 
 ## The General Term Formula
 

@@ -106,7 +106,7 @@
 
 # Operations on Integers
 
-Operations on integers are the basic mathematical actions we perform using positive and negative whole numbers together with zero. You may already know how to add and subtract these numbers. This page shows how to multiply and divide them, using rules for the sign of the answer. Understanding these operations helps you calculate things like exam scores, bank balances, or the movement of a mining elevator.
+Operations on integers are the basic mathematical actions we perform using positive and negative whole numbers together with zero. These numbers can be added and subtracted. This page shows how to multiply and divide them, using rules for the sign of the answer. Understanding these operations helps you calculate things like exam scores, bank balances, or the movement of a mining elevator.
 
 ## Multiplying Integers
 

@@ -80,7 +80,7 @@ When you look at a solid object, you are really seeing its profile from a specif
 
 ## Profiles of Solids
 
-In previous classes, you have studied solids such as cubes, spheres, cylinders, and cones. Now, you can explore how their profiles change based on the viewpoint. A profile is simply the outline or shadow of a solid when viewed from a particular direction. 
+Solids such as cubes, spheres, cylinders, and cones look different from different directions. Now, you can explore how their profiles change based on the viewpoint. A profile is simply the outline or shadow of a solid when viewed from a particular direction. 
 
 Here are some examples. A cube viewed from the front has a square outline. A sphere has a circular outline from every viewpoint, and a cylinder or a cone viewed from directly above also has a circular outline. A cone or a pyramid viewed from the side has a triangular outline, and so does a triangular prism viewed from its end. 
 

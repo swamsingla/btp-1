@@ -77,7 +77,7 @@ A sphere is a solid figure. It is like the surface of a ball. To picture a spher
 
 ## Finding the Surface Area
 
-You may already know how to find the area of a circle. The formula for the area of a circle is $\pi r^2$. The surface area of a sphere is directly related to the area of a circle. You can imagine covering the surface of a rubber ball with a piece of string. If you wind the string around the ball until the entire surface is covered, and then unwind the string, you can use that string to fill exactly four circles. Each of these circles has the exact same radius as the ball. This means the string used to cover the sphere is exactly equal to four times the area of a circle.
+The area of a circle of radius $r$ is $\pi r^{2}$. The formula for the area of a circle is $\pi r^2$. The surface area of a sphere is directly related to the area of a circle. You can imagine covering the surface of a rubber ball with a piece of string. If you wind the string around the ball until the entire surface is covered, and then unwind the string, you can use that string to fill exactly four circles. Each of these circles has the exact same radius as the ball. This means the string used to cover the sphere is exactly equal to four times the area of a circle.
 
 The surface area of a sphere of radius $r$ is $4$ times the area of a circle of radius $r = 4 \times (\pi r^2)$. Therefore, the formula for the surface area of a sphere is $4\pi r^2$, where $r$ is the radius of the sphere.
 

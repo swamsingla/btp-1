@@ -68,11 +68,11 @@
 
 # Adjoint and Inverse of a Matrix
 
-In the previous chapter, we learned about the basic algebra of matrices and how they can represent systems of linear equations. A matrix is a powerful tool, but just like a number, it is often useful to find its inverse. To do this, we first need a specific matrix called the adjoint. The adjoint is a stepping stone that allows us to calculate the inverse of any square matrix, provided a certain condition is met.
+Matrices have a basic algebra and can represent systems of linear equations. A matrix is a powerful tool, but just like a number, it is often useful to find its inverse. To do this, we first need a specific matrix called the adjoint. The adjoint is a stepping stone that allows us to calculate the inverse of any square matrix, provided a certain condition is met.
 
 ## Adjoint of a Matrix
 
-The adjoint of a square matrix is a fundamental concept used to find the inverse. According to Definition 3, the adjoint of a square matrix $A = [a_{ij}]_{n\times n}$ is defined as the transpose of the matrix $[A_{ij}]_{n\times n}$, where $A_{ij}$ is the cofactor of the element $a_{ij}$. The adjoint of the matrix A is denoted by adj A.
+The adjoint of a square matrix is a fundamental concept used to find the inverse. The adjoint of a square matrix $A = [a_{ij}]_{n\times n}$ is defined as the transpose of the matrix $[A_{ij}]_{n\times n}$, where $A_{ij}$ is the cofactor of the element $a_{ij}$. The adjoint of the matrix A is denoted by adj A.
 
 To understand this, consider a 3 by 3 matrix:
 $$
@@ -89,7 +89,7 @@ $$
 $$
 The adj A can be obtained by interchanging $a_{11}$ and $a_{22}$ and by changing the signs of $a_{12}$ and $a_{21}$.
 
-**Example 12** illustrates this perfectly. If we have the matrix $\mathrm{A} = \begin{bmatrix} 2 & 3 \\ 1 & 4 \end{bmatrix}$, we apply the shortcut. We interchange 2 and 4, and we change the signs of 3 and 1. This gives us:
+For example, take the matrix $\mathrm{A} = \begin{bmatrix} 2 & 3 \\ 1 & 4 \end{bmatrix}$, we apply the shortcut. We interchange 2 and 4, and we change the signs of 3 and 1. This gives us:
 $$
 \text{adj} \mathrm{A} = \left[ \begin{array}{c c} 4 & - 3 \\ - 1 & 2 \end{array} \right]
 $$
@@ -99,13 +99,13 @@ This shortcut saves a lot of time when dealing with smaller matrices.
 
 Before we can find the inverse of a matrix, we need to understand whether the matrix is invertible. This depends on its determinant. 
 
-A square matrix $\mathrm{A}$ is said to be singular if $|\mathrm{A}| = 0$. For example, if we look at the matrix $A = \begin{bmatrix} 1 & 2 \\ 4 & 8 \end{bmatrix}$, the determinant of this matrix is zero. Hence, A is a singular matrix.
+A square matrix $\mathrm{A}$ is said to be singular if $|\mathrm{A}| = 0$. For example, if we look at the matrix $A = \begin{bmatrix} 1 & 2 \\ 4 & 8 \end{bmatrix}$, the determinant of this matrix is $1 \cdot 8 - 2 \cdot 4 = 0$. Hence, A is a singular matrix.
 
 Conversely, a square matrix $\mathrm{A}$ is said to be non-singular if $|\mathrm{A}| \neq 0$. For instance, if we take $\mathrm{A} = \left[ \begin{array}{l l} 1 & 2 \\ 3 & 4 \end{array} \right]$, then $| \mathrm{A} | = \left| \begin{array}{c c} 1 & 2 \\ 3 & 4 \end{array} \right| = 4 - 6 = - 2 \neq 0$. Hence, A is a nonsingular matrix.
 
 ## The Condition for the Inverse
 
-Theorem 4 states that a square matrix $\mathbf{A}$ is invertible if and only if $\mathbf{A}$ is a nonsingular matrix. This means that the existence of an inverse is entirely dependent on the determinant. If the determinant is zero, the matrix is singular, and no inverse exists. 
+A square matrix $\mathbf{A}$ is invertible if and only if $\mathbf{A}$ is a nonsingular matrix. This follows from the fundamental theorem below. This means that the existence of an inverse is entirely dependent on the determinant. If the determinant is zero, the matrix is singular, and no inverse exists. 
 
 Because of this, the inverse of a matrix $A$, denoted $A^{-1}$, is calculated using the adjoint and the determinant. The formula is:
 $$
@@ -115,7 +115,7 @@ This formula holds true when $|A| \neq 0$.
 
 ## The Fundamental Theorem
 
-Theorem 1 gives us a crucial relationship between a matrix, its adjoint, and its determinant. It states that if A is any given square matrix of order $n$, then:
+A crucial theorem gives the relationship between a matrix, its adjoint, and its determinant. It states that if A is any given square matrix of order $n$, then:
 $$
 \mathrm{A} (a d j \mathrm{A}) = (a d j \mathrm{A}) \mathrm{A} = | \mathrm{A} | \mathrm{I}
 $$
@@ -127,11 +127,13 @@ $$
 $$
 Since $A^{-1}$ is defined as the matrix that, when multiplied by $A$, gives the identity matrix, we can see that $A^{-1} = \frac{1}{|A|} \text{adj} A$.
 
+Taking determinants on both sides of $A(\text{adj} A) = |A| I$ gives $|A|\,|\text{adj} A| = |A|^n$, so when $|A| \neq 0$ we get $|\text{adj} A| = |A|^{n-1}$.
+
 ## Worked Example
 
 Let's apply this to a 3 by 3 matrix to see how it works in practice.
 
-**Example 13:** If $\mathrm{A} = \begin{bmatrix} 1 & 3 & 3 \\ 1 & 4 & 3 \\ 1 & 3 & 4 \end{bmatrix}$, verify that $\mathrm{A}adj\mathrm{A} = |\mathrm{A}|$ I. Also find $\mathrm{A}^{-1}$.
+**Example:** If $\mathrm{A} = \begin{bmatrix} 1 & 3 & 3 \\ 1 & 4 & 3 \\ 1 & 3 & 4 \end{bmatrix}$, verify that $\mathrm{A}adj\mathrm{A} = |\mathrm{A}|$ I. Also find $\mathrm{A}^{-1}$.
 
 **Solution:** 
 First, we need to find the determinant of A. 
@@ -144,7 +146,7 @@ The adjoint is the transpose of the cofactor matrix:
 $$
 \text{adj} \mathrm{A} = \left[ \begin{array}{c c c} 7 & - 3 & - 3 \\ - 1 & 1 & 0 \\ - 1 & 0 & 1 \end{array} \right]
 $$
-If we multiply $A$ by $adj A$, we get the identity matrix, which is $|\mathrm{A}|$ I because $|\mathrm{A}| = 1$.
+If we multiply $A$ by $adj A$, we get the identity matrix, which is $|\mathrm{A}|$ I because $|\mathrm{A}| = 1$. For instance, the first row of $A$ times the three columns of $\text{adj} A$ gives $7 - 3 - 3 = 1$, $-3 + 3 + 0 = 0$ and $-3 + 0 + 3 = 0$, which is the first row of $I$.
 
 Finally, we find the inverse using the formula $A^{-1} = \frac{1}{|A|} \text{adj} A$:
 $$

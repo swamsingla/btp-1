@@ -94,7 +94,7 @@ In fact, any equation of the form $p(x)=0$, where $p(x)$ is a polynomial of degr
 
 ## Solving by Factorisation
 
-To solve a quadratic equation by factorisation, we use the knowledge of how to factorise quadratic polynomials by splitting their middle terms, which you learned in Grade 9. We then equate each factor to zero to find the roots.
+To solve a quadratic equation by factorisation, we factorise the quadratic polynomial by splitting its middle term. We then equate each factor to zero to find the roots.
 
 A real number $\alpha$ is called a root of the quadratic equation $ax^{2} + bx + c = 0$, $a \neq 0$ if $a \alpha^{2} + b\alpha + c = 0$. We also say that $x = \alpha$ is a solution of the quadratic equation, or that $\alpha$ satisfies the quadratic equation. Note that the zeroes of the quadratic polynomial $ax^{2} + bx + c$ and the roots of the quadratic equation $ax^{2} + bx + c = 0$ are the same.
 

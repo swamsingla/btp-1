@@ -100,7 +100,7 @@
 
 # Quadrilaterals
 
-A quadrilateral is simply a polygon that has exactly four sides. Drawing a diagonal splits any quadrilateral into two triangles, each with angle sum $180^{\circ}$, so the sum of its four interior angles is always $360^{\circ}$. This fact is useful when you need to find a missing angle. You may already know that the interior angles of a triangle add up to $180^{\circ}$. We will build on this knowledge to understand different types of four-sided shapes.
+A quadrilateral is simply a polygon that has exactly four sides. Drawing a diagonal splits any quadrilateral into two triangles, each with angle sum $180^{\circ}$, so the sum of its four interior angles is always $360^{\circ}$. This fact is useful when you need to find a missing angle. The interior angles of a triangle add up to $180^{\circ}$. We will build on this knowledge to understand different types of four-sided shapes.
 
 ## The Parallelogram
 

@@ -81,7 +81,7 @@
 
 # Properties of Parallelogram
 
-A parallelogram is a quadrilateral with two pairs of parallel sides. In Grade 8, you learned that opposite sides, opposite angles, and adjacent angles have specific relationships within this shape. This page builds on that foundation by exploring the deeper properties of the diagonals and the converse theorems, which allow you to prove that a given quadrilateral is a parallelogram.
+A parallelogram is a quadrilateral with two pairs of parallel sides. Within this shape, opposite sides, opposite angles, and adjacent angles have specific relationships. This page builds on that foundation by exploring the deeper properties of the diagonals and the converse theorems, which allow you to prove that a given quadrilateral is a parallelogram.
 
 ## Diagonals Bisect Each Other
 

@@ -112,7 +112,7 @@ Every living cell is a bustling factory. Just as a large manufacturing plant nee
 
 ## The Nucleus and the Cytoplasm
 
-Inside a eukaryotic cell lies the nucleus. You may already know that the nucleus acts as the control center of the cell. It is a dense, membrane-bound structure that houses the cell's genetic material. The nucleus was first described by Robert Brown in 1831, and the material within it was later named chromatin by Flemming. 
+Inside a eukaryotic cell lies the nucleus. The nucleus acts as the control center of the cell. It is a dense, membrane-bound structure that houses the cell's genetic material. The nucleus was first described by Robert Brown in 1831, and the material within it was later named chromatin by Flemming. 
 
 The nucleus is surrounded by a nuclear envelope, which consists of two parallel membranes separated by a perinuclear space measuring 10 to 50 nm. This envelope acts as a strict barrier, separating the nuclear contents from the cytoplasm. However, the envelope is not a solid wall; it is interrupted by minute pores. These nuclear pores serve as passages for the movement of RNA and protein molecules in both directions between the nucleus and the cytoplasm. 
 

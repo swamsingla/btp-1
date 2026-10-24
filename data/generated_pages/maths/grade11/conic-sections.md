@@ -81,7 +81,7 @@
 
 # Conic Sections — Introduction
 
-You have already studied various forms of the equation of a straight line. Now, we shall study about some other curves, viz., circles, ellipses, parabolas and hyperbolas. These curves are in fact, known as conic sections or more commonly conics because they can be obtained as intersections of a plane with a double napped right circular cone. These curves have a very wide range of applications in fields such as planetary motion, design of telescopes and antennas, reflectors in flashlights and automobile headlights.
+In this chapter, we shall study some curves, viz., circles, ellipses, parabolas and hyperbolas. These curves are in fact, known as conic sections or more commonly conics because they can be obtained as intersections of a plane with a double napped right circular cone. These curves have a very wide range of applications in fields such as planetary motion, design of telescopes and antennas, reflectors in flashlights and automobile headlights.
 
 ## Defining the Cone
 

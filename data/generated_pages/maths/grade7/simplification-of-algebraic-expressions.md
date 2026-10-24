@@ -81,7 +81,7 @@
 
 # Simplification of Algebraic Expressions
 
-Simplification of algebraic expressions is the process of making an expression easier to read and use while keeping its value exactly the same. You can do this by collecting like terms and using the rules you already know for numbers. When an expression is simplified, it takes the same value as the original expression when you replace the letters with numbers.
+Simplification of algebraic expressions is the process of making an expression easier to read and use while keeping its value exactly the same. You can do this by collecting like terms and using the rules for numbers. When an expression is simplified, it takes the same value as the original expression when you replace the letters with numbers.
 
 ## What are Like Terms?
 

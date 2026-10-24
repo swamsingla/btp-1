@@ -70,7 +70,7 @@
 
 # Elimination Method
 
-You have already learned how to solve simultaneous equations using the substitution method. However, there is another powerful technique called the elimination method. This approach is sometimes more convenient because it allows you to remove one variable directly by combining the equations. The core idea is to make the coefficients of either $x$ or $y$ equal so that adding or subtracting the equations cancels out one of the variables.
+Simultaneous equations can be solved using the substitution method. However, there is another powerful technique called the elimination method. This approach is sometimes more convenient because it allows you to remove one variable directly by combining the equations. The core idea is to make the coefficients of either $x$ or $y$ equal so that adding or subtracting the equations cancels out one of the variables.
 
 ## The Basic Idea
 

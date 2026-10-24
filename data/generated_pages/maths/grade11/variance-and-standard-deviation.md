@@ -67,11 +67,11 @@
 
 # Variance and Standard Deviation
 
-When you calculate the mean of a set of numbers, you get a central value. But how spread out are the numbers around that mean? You have already learned about mean deviation, which uses absolute values to measure this spread. However, there is another powerful tool called variance and standard deviation. These concepts help us understand the exact degree of dispersion in a dataset by looking at the average of the squared distances from the mean.
+When you calculate the mean of a set of numbers, you get a central value. But how spread out are the numbers around that mean? Mean deviation uses absolute values to measure this spread. However, there is another powerful tool called variance and standard deviation. These concepts help us understand the exact degree of dispersion in a dataset by looking at the average of the squared distances from the mean.
 
 ## Why We Square the Deviations
 
-Recall that while calculating mean deviation about the mean, the absolute values of the deviations were taken to give meaning to the mean deviation, otherwise the deviations may cancel among themselves. Another way to overcome this difficulty, which arose due to the signs of deviations, is to take squares of all the deviations. Obviously, all these squares of deviations are non-negative. 
+While calculating mean deviation about the mean, the absolute values of the deviations are taken to give meaning to the mean deviation, otherwise the deviations may cancel among themselves. Another way to overcome this difficulty, which arose due to the signs of deviations, is to take squares of all the deviations. Obviously, all these squares of deviations are non-negative. 
 
 Let $x_{1}, x_{2}, x_{3}, \ldots, x_{n}$ be $n$ observations and $\overline{x}$ be their mean. If this sum of squared deviations, $\sum_{i=1}^{n}(x_i - \bar{x})^2$, is zero, then each $(x_{i} - \overline{x})$ has to be zero. This implies that there is no dispersion at all, as all observations are equal to the mean $\overline{x}$. If the sum is small, the observations are close to the mean, indicating a lower degree of dispersion. On the contrary, if this sum is large, there is a higher degree of dispersion of the observations from the mean $\bar{x}$.
 

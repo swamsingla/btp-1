@@ -93,7 +93,7 @@ $$
 x = \frac {- b \pm \sqrt {b ^ {2} - 4 a c}}{2 a}
 $$
 
-The most important part of this formula for our discussion is the square root: $\sqrt{b^2 - 4ac}$. You already know that you can only take the square root of a number that is zero or positive and get a real answer. If the number inside the square root is negative, you cannot find a real number whose square is that negative value.
+The most important part of this formula for our discussion is the square root: $\sqrt{b^2 - 4ac}$. A real square root exists only for a number that is zero or positive. If the number inside the square root is negative, you cannot find a real number whose square is that negative value.
 
 ## What is the Discriminant?
 

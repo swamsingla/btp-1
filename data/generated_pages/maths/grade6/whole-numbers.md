@@ -85,7 +85,7 @@
 
 # Whole Numbers
 
-Whole numbers are the numbers you use when you start counting. They are the natural numbers together with zero: 0, 1, 2, 3, and so on. You already know how to count, so you already know the basics of whole numbers. Whole numbers are important because they help us tell things about the world around us, like how many people are standing in a line, or how many of a child's neighbours are taller.
+Whole numbers are the numbers you use when you start counting. They are the natural numbers together with zero: 0, 1, 2, 3, and so on. Counting is the starting point for understanding whole numbers. Whole numbers are important because they help us tell things about the world around us, like how many people are standing in a line, or how many of a child's neighbours are taller.
 
 ## How Whole Numbers Tell Us Things
 
@@ -95,7 +95,7 @@ This is a way to use whole numbers to describe a situation. The numbers tell us 
 
 ## Adding and Subtracting Whole Numbers
 
-You can use whole numbers to add and subtract. This is a basic operation that you already know. When you add two whole numbers, you get another whole number. For example, $12{,}350 + 24{,}545 = 36{,}895$. When you subtract a smaller whole number from a larger one, you again get a whole number. For example, $48{,}952 - 24{,}547 = 24{,}405$.
+You can use whole numbers to add and subtract. This is a basic operation. When you add two whole numbers, you get another whole number. For example, $12{,}350 + 24{,}545 = 36{,}895$. When you subtract a smaller whole number from a larger one, you again get a whole number. For example, $48{,}952 - 24{,}547 = 24{,}405$.
 
 You can also use whole numbers to make other whole numbers. You can use addition and subtraction to get the required number. For example, $39{,}800 = 40{,}000 - 800 + 300 + 300$.
 

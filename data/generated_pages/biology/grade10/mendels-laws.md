@@ -96,7 +96,7 @@
 
 # Mendel's Laws of Inheritance
 
-You may already know that both your father and mother contribute practically equal amounts of genetic material to you. This means that for every trait, like eye colour or height, you receive two versions of the instructions. But what trait will actually show up in you? It could be a mixture of your parents, or it could be exactly like one of them. Over a century ago, a scientist named Gregor Johann Mendel figured out the main rules of how these traits are passed down from parents to children. He used pea plants and carefully counted the offspring to discover the patterns of inheritance.
+Both your father and mother contribute practically equal amounts of genetic material to you. This means that for every trait, like eye colour or height, you receive two versions of the instructions. But what trait will actually show up in you? It could be a mixture of your parents, or it could be exactly like one of them. Over a century ago, a scientist named Gregor Johann Mendel figured out the main rules of how these traits are passed down from parents to children. He used pea plants and carefully counted the offspring to discover the patterns of inheritance.
 
 ## The Law of Dominance
 

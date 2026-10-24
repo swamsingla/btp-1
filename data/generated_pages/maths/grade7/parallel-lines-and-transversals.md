@@ -89,7 +89,7 @@ Imagine you are looking at the lines painted on a straight railway track. The tw
 
 ## What is a Transversal?
 
-You already know what parallel lines are—they are lines in a plane that never intersect. Now, consider what happens when a third line crosses these two parallel lines. This third line is called a transversal. When one line crosses a pair of lines, it forms eight distinct angles. You might wonder if all eight of these angles can have completely different measurements. The answer is no. Because of the rules of vertical angles, there can be a maximum of only four different angle measures. 
+Parallel lines are lines in a plane that never intersect. Now, consider what happens when a third line crosses these two parallel lines. This third line is called a transversal. When one line crosses a pair of lines, it forms eight distinct angles. You might wonder if all eight of these angles can have completely different measurements. The answer is no. Because of the rules of vertical angles, there can be a maximum of only four different angle measures. 
 
 To understand this, look at the four angles formed where the transversal meets the first line. Among these, there are two pairs of vertically opposite angles. Vertically opposite angles are always equal to each other. The same logic applies to the four angles formed where the transversal meets the second line. Therefore, when a transversal intersects two lines, it creates eight angles, but these angles can only take on a maximum of four distinct measurements.
 
@@ -103,7 +103,7 @@ How can you be absolutely sure that two lines are parallel? You can use this rul
 
 ## The Role of Right Angles
 
-You may already know that when two lines intersect and all four angles are equal, each angle must be a right angle measuring $90^\circ$. When two lines intersect at right angles, they are called perpendicular lines. 
+When two lines intersect and all four angles are equal, each angle must be a right angle measuring $90^\circ$. When two lines intersect at right angles, they are called perpendicular lines. 
 
 Let us apply this to parallel lines. Imagine you have a line, which we will call line $l$. You use a set square to draw a second line perpendicular to $l$. This means the angle between them is exactly $90^\circ$. If you slide your set square and draw a third line that is also perpendicular to $l$, you now have two new lines. 
 

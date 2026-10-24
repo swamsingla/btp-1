@@ -74,7 +74,7 @@
 
 # Theoretical Probability
 
-Probability helps us describe how likely something is to happen. In your previous classes, you might have learned about experimental probability by actually doing an experiment many times and keeping track of the results. However, sometimes it is not possible to repeat an experiment over and over, especially if it is very expensive or difficult. For example, you cannot launch a satellite many times to see how often it fails. In situations like this, we use theoretical probability. Theoretical probability relies on making certain assumptions about an experiment so that we can calculate the exact chance of an event happening without actually repeating the experiment.
+Probability helps us describe how likely something is to happen. Experimental probability is found by actually doing an experiment many times and keeping track of the results. However, sometimes it is not possible to repeat an experiment over and over, especially if it is very expensive or difficult. For example, you cannot launch a satellite many times to see how often it fails. In situations like this, we use theoretical probability. Theoretical probability relies on making certain assumptions about an experiment so that we can calculate the exact chance of an event happening without actually repeating the experiment.
 
 ## The Basic Assumption
 

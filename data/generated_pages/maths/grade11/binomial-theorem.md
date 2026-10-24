@@ -80,7 +80,7 @@
 
 # Binomial Theorem
 
-The Binomial Theorem is a powerful tool in algebra that allows you to expand expressions of the form $(a + b)^n$ without having to multiply the binomial by itself repeatedly. In earlier classes, you might have expanded squares or cubes of binomials, but as the power $n$ grows larger, repeated multiplication becomes tedious and prone to errors. This theorem provides a direct formula to find the expanded form for any positive integer $n$.
+The Binomial Theorem is a powerful tool in algebra that allows you to expand expressions of the form $(a + b)^n$ without having to multiply the binomial by itself repeatedly. Squares or cubes of binomials can be expanded by direct multiplication, but as the power $n$ grows larger, repeated multiplication becomes tedious and prone to errors. This theorem provides a direct formula to find the expanded form for any positive integer $n$.
 
 ## The Expansion Formula
 

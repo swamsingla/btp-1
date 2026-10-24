@@ -1,0 +1,69 @@
+# Human Excretory System
+
+The human body constantly produces metabolic waste, such as urea and excess ions, that must be removed to maintain internal balance. The human excretory system performs this vital task by filtering blood and producing urine, a process that prevents toxic accumulation in the bloodstream. You may already know that the circulatory system delivers blood to various organs, and in this case, the kidneys act as the primary filtration units to cleanse that blood.
+
+## The Structure of the Kidney and Nephron
+
+The kidneys are reddish brown, bean shaped structures situated between the levels of the last thoracic and third lumbar vertebra close to the dorsal inner wall of the abdominal cavity [S1]. Each kidney of an adult human measures 10-12 cm in length, 5-7 cm in width, 2-3 cm in thickness with an average weight of 120-170 g [S1]. Towards the centre of the inner concave surface of the kidney is a notch called hilum through which ureter, blood vessels and nerves enter [S1]. Inner to the hilum is a broad funnel shaped space called the renal pelvis with projections called calyces [S1]. The outer layer of kidney is a tough capsule [S1]. Inside the kidney, there are two zones, an outer cortex and an inner medulla [S1]. The medulla is divided into a few conical masses (medullary pyramids) projecting into the calyces [S1]. The cortex extends in between the medullary pyramids as renal columns called Columns of Bertini [S1].
+
+Each kidney has nearly one million complex tubular structures called nephrons, which are the functional units [S1]. Each nephron has two parts – the glomerulus and the renal tubule [S1]. Glomerulus is a tuft of capillaries formed by the afferent arteriole – a fine branch of renal artery [S1]. Blood from the glomerulus is carried away by an efferent arteriole [S1].
+
+The renal tubule begins with a double walled cup-like structure called Bowman's capsule, which encloses the glomerulus [S1]. Glomerulus alongwith Bowman's capsule, is called the malpighian body or renal corpuscle [S1]. The tubule continues further to form a highly coiled network - proximal convoluted tubule (PCT) [S1]. A hairpin shaped Henle's loop is the next part of the tubule which has a descending and an ascending limb [S1]. The ascending limb continues as another highly coiled tubular region called distal convoluted tubule (DCT) [S1]. The DCTs of many nephrons open into a straight tube called collecting duct, many of which converge and open into the renal pelvis through medullary pyramids in the calyces [S1].
+
+The Malpighian corpuscle, PCT and DCT of the nephron are situated in the cortical region of the kidney whereas the loop of Henle dips into the medulla [S1]. In majority of nephrons, the loop of Henle is too short and extends only very little into the medulla [S1]. Such nephrons are called cortical nephrons [S1]. In some of the nephrons, the loop of Henle is very long and runs deep into the medulla [S1]. These nephrons are called juxta medullary nephrons [S1].
+
+The efferent arteriole emerging from the glomerulus forms a fine capillary network around the renal tubule called the peritubular capillaries [S1]. A minute vessel of this network runs parallel to the Henle's loop forming a 'U' shaped vasa recta [S1]. Vasa recta is absent or highly reduced in cortical nephrons [S1].
+
+## Urine Formation
+
+Urine formation involves three main processes namely, glomerular filtration, reabsorption and secretion, that takes place in different parts of the nephron [S2]. The first step in urine formation is the filtration of blood, which is carried out by the glomerulus and is called glomerular filtration [S2]. On an average, 1100-1200 ml of blood is filtered by the kidneys per minute which constitute roughly $1/5^{\text{th}}$ of the blood pumped out by each ventricle of the heart in a minute [S2]. The glomerular capillary blood pressure causes filtration of blood through 3 layers, i.e., the endothelium of glomerular blood vessels, the epithelium of Bowman's capsule and a basement membrane between these two layers [S2]. The epithelial cells of Bowman's capsule called podocytes are arranged in an intricate manner so as to leave some minute spaces called filtration slits or slit pores [S2]. Blood is filtered so finely through these membranes, that almost all the constituents of the plasma except the proteins pass onto the lumen of the Bowman's capsule [S2]. Therefore, it is considered as a process of ultra filtration [S2].
+
+The amount of the filtrate formed by the kidneys per minute is called glomerular filtration rate (GFR) [S2]. GFR in a healthy individual is approximately 125 ml/minute, i.e., 180 litres per day [S2].
+
+The kidneys have built-in mechanisms for the regulation of glomerular filtration rate [S2]. One such efficient mechanism is carried out by juxta glomerular apparatus (JGA) [S2]. JGA is a special sensitive region formed by cellular modifications in the distal convoluted tubule and the afferent arteriole at the location of their contact [S2]. A fall in GFR can activate the JG cells to release renin which can stimulate the glomerular blood flow and thereby the GFR back to normal [S2].
+
+A comparison of the volume of the filtrate formed per day (180 litres per day) with that of the urine released (1.5 litres), suggest that nearly 99 per cent of the filtrate has to be reabsorbed by the renal tubules [S2]. This process is called reabsorption [S2]. The tubular epithelial cells in different segments of nephron perform this either by active or passive mechanisms [S2]. For example, substances like glucose, amino acids, $Na^{+}$ , etc., in the filtrate are reabsorbed actively whereas the nitrogenous wastes are absorbed by passive transport [S2]. Reabsorption of water also occurs passively in the initial segments of the nephron [S2].
+
+During urine formation, the tubular cells secrete substances like $H^{+}$ , $K^{+}$ and ammonia into the filtrate [S2]. Tubular secretion is also an important step in urine formation as it helps in the maintenance of ionic and acid base balance of body fluids [S2].
+
+## The Functional Roles of the Tubules
+
+Proximal Convoluted Tubule (PCT) is lined by simple cuboidal brush border epithelium which increases the surface area for reabsorption [S3]. Nearly all of the essential nutrients, and 70-80 per cent of electrolytes and water are reabsorbed by this segment [S3]. PCT also helps to maintain the pH and ionic balance of the body fluids by selective secretion of hydrogen ions and ammonia into the filtrate and by absorption of $HCO_{3}^{-}$ from it [S3].
+
+Henle's Loop: Reabsorption is minimum in its ascending limb [S3]. However, this region plays a significant role in the maintenance of high osmolarity of medullary interstitial fluid [S3]. The descending limb of loop of Henle is permeable to water but almost impermeable to electrolytes [S3]. This concentrates the filtrate as it moves down [S3]. The ascending limb is impermeable to water but allows transport of electrolytes actively or passively [S3]. Therefore, as the concentrated filtrate pass upward, it gets diluted due to the passage of electrolytes to the medullary fluid [S3].
+
+Distal Convoluted Tubule (DCT) performs conditional reabsorption of $Na^{+}$ and water in this segment [S3]. DCT is also capable of reabsorption of $HCO_{3}^{-}$ and selective secretion of hydrogen and potassium ions and $NH_{3}$ to maintain the pH and sodium-potassium balance in blood [S3].
+
+Collecting Duct extends from the cortex of the kidney to the inner parts of the medulla [S3]. Large amounts of water could be reabsorbed from this region to produce a concentrated urine [S3]. This segment allows passage of small amounts of urea into the medullary interstitium to keep up the osmolarity [S3]. It also plays a role in the maintenance of pH and ionic balance of blood by the selective secretion of $H^{+}$ and $K^{+}$ ions [S3].
+
+## The Counter Current Mechanism
+
+Mammals have the ability to produce a concentrated urine [S4]. The Henle's loop and $vasa\ recta$ play a significant role in this [S4]. The flow of filtrate in the two limbs of Henle's loop is in opposite directions and thus forms a counter current [S4]. The flow of blood through the two limbs of $vasa\ recta$ is also in a counter current pattern [S4]. The proximity between the Henle's loop and $vasa\ recta$, as well as the counter current in them help in maintaining an increasing osmolarity towards the inner medullary interstitium, i.e., from $300\mathrm{mOsmolL}^{-1}$ in the cortex to about $1200\mathrm{mOsmolL}^{-1}$ in the inner medulla [S4]. This gradient is mainly caused by NaCl and urea [S4]. NaCl is transported by the ascending limb of Henle's loop which is exchanged with the descending limb of $vasa\ recta$ [S4]. NaCl is returned to the interstitium by the ascending portion of $vasa\ recta$ [S4]. Similarly, small amounts of urea enter the thin segment of the ascending limb of Henle's loop which is transported back to the interstitium by the collecting tubule [S4]. The above described transport of substances facilitated by the special arrangement of Henle's loop and $vasa\ recta$ is called the counter current mechanism [S4]. This mechanism helps to maintain a concentration gradient in the medullary interstitium [S4]. Presence of such interstitial gradient helps in an easy passage of water from the collecting tubule thereby concentrating the filtrate (urine) [S4]. Human kidneys can produce urine nearly four times concentrated than the initial filtrate formed [S4].
+
+## Micturition and Clinical Disorders
+
+Urine formed by the nephrons is ultimately carried to the urinary bladder where it is stored till a voluntary signal is given by the central nervous system (CNS) [S5]. This signal is initiated by the stretching of the urinary bladder as it gets filled with urine [S5]. In response, the stretch receptors on the walls of the bladder send signals to the CNS [S5]. The CNS passes on motor messages to initiate the contraction of smooth muscles of the bladder and simultaneous relaxation of the urethral sphincter causing the release of urine [S5]. The process of release of urine is called micturition and the neural mechanisms causing it is called the micturition reflex [S5].
+
+Malfunctioning of kidneys can lead to accumulation of urea in blood, a condition called uremia, which is highly harmful and may lead to kidney failure [S6]. In such patients, urea can be removed by a process called hemodialysis [S6]. During the process of haemodialysis, the blood drained from a convenient artery is pumped into a dialysing unit called artificial kidney [S6]. Blood drained from a convenient artery is pumped into a dialysing unit after adding an anticoagulant like heparin [S6]. The unit contains a coiled cellophane tube surrounded by a fluid (dialysing fluid) having the same composition as that of plasma except the nitrogenous wastes [S6]. The porous cellophane membrane of the tube allows the passage of molecules based on concentration gradient [S6]. As nitrogenous wastes are absent in the dialysing fluid, these substances freely move out, thereby clearing the blood [S6]. The cleared blood is pumped back to the body through a vein after adding anti-heparin to it [S6]. This method is a boon for thousands of uremic patients all over the world [S6].
+
+Kidney transplantation is the ultimate method in the correction of acute renal failures (kidney failure) [S6]. A functioning kidney is used in transplantation from a donor, preferably a close relative, to minimise its chances of rejection by the immune system of the host [S6]. Modern clinical procedures have increased the success rate of such a complicated technique [S6].
+
+Renal calculi: Stone or insoluble mass of crystallised salts (oxalates, etc.) formed within the kidney [S6].
+
+Glomerulonephritis: Inflammation of glomeruli of kidney [S6].
+
+## Worked example
+
+Consider a scenario where a healthy individual has a glomerular filtration rate (GFR) of 125 ml/minute [S2]. To find the total volume of filtrate formed in one hour, we multiply the GFR by the number of minutes in an hour: $125 \text{ ml/min} \times 60 \text{ min} = 7500 \text{ ml}$. This means that 7.5 litres of filtrate are generated in a single hour. However, the body does not excrete this entire volume; instead, tubular reabsorption in the proximal convoluted tubule, loop of Henle, and collecting duct recovers a large portion of this water and essential nutrients, leaving only a small fraction to be expelled as concentrated urine [S3].
+
+## Key points
+
+*   The human excretory system consists of a pair of kidneys, one pair of ureters, a urinary bladder and a urethra [S1].
+*   The functional unit of the kidney is the nephron, which comprises the glomerulus, Bowman's capsule, and the renal tubule [S1].
+*   Urine formation occurs through glomerular filtration, tubular reabsorption, and tubular secretion [S2].
+*   The juxta glomerular apparatus (JGA) regulates the glomerular filtration rate by releasing renin when GFR falls [S2].
+*   The counter current mechanism involving the loop of Henle and vasa recta enables the production of concentrated urine [S4].
+*   Micturition is the process of urine release controlled by the micturition reflex initiated by the CNS [S5].
+*   Hemodialysis and kidney transplantation are clinical interventions for kidney failure [S6].
+
+<!-- TERMS: nephron, glomerulus, Bowman's capsule, renal tubule, loop of Henle, proximal convoluted tubule, distal convoluted tubule, collecting duct, peritubular capillaries, vasa recta, glomerular filtration, reabsorption, secretion, juxta glomerular apparatus, counter current mechanism, micturition -->

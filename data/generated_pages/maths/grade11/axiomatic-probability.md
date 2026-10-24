@@ -74,7 +74,7 @@
 
 # Axiomatic Approach to Probability
 
-You already know how to list outcomes and identify events when you flip a coin or roll a die. But how do we assign actual numbers to those chances in a way that is consistent and logical? The axiomatic approach to probability gives us a set of rules to do exactly that. It moves beyond simple counting to provide a rigorous mathematical framework for quantifying the chances of occurrence or non occurrence of events.
+When you flip a coin or roll a die, you can list the outcomes and identify events. But how do we assign actual numbers to those chances in a way that is consistent and logical? The axiomatic approach to probability gives us a set of rules to do exactly that. It moves beyond simple counting to provide a rigorous mathematical framework for quantifying the chances of occurrence or non occurrence of events.
 
 ## The Kolmogorov Axioms
 

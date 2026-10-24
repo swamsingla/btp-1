@@ -94,7 +94,7 @@
 
 # Basic Geometric Constructions
 
-A geometric construction draws a figure exactly, using only an unmarked ruler and a compass. The ruler draws straight lines and the compass carries a length from one place to another, so nothing has to be measured or guessed. You may already know how to use two arcs to find a point at a given distance from two other points. The same idea gives three constructions that are used again and again: cutting a line segment into two equal parts at a right angle, cutting an angle into two equal parts, and making an angle of exactly $60^\circ$.
+A geometric construction draws a figure exactly, using only an unmarked ruler and a compass. The ruler draws straight lines and the compass carries a length from one place to another, so nothing has to be measured or guessed. Two arcs can be used to find a point at a given distance from two other points. The same idea gives three constructions that are used again and again: cutting a line segment into two equal parts at a right angle, cutting an angle into two equal parts, and making an angle of exactly $60^\circ$.
 
 ## Perpendicular Bisector
 

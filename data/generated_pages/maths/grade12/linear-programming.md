@@ -139,7 +139,7 @@ If the feasible region is unbounded, the situation is slightly different. To ver
 
 Let us apply the corner point method to a problem where we want to maximize the objective function $Z = 4x + y$. The constraints are given by the following system of linear inequalities: $x + y \leq 50$, $3x + y \leq 90$, $x \geq 0$, and $y \geq 0$.
 
-First, we graph the system of inequalities to find the feasible region. The shaded region formed by these constraints is a bounded region with corner points at $O(0, 0)$, $A(30, 0)$, $B(20, 30)$, and $C(0, 50)$.
+First, we graph the system of inequalities to find the feasible region. The shaded region formed by these constraints is a bounded region with corner points at $O(0, 0)$, $A(30, 0)$, $B(20, 30)$, and $C(0, 50)$. Point $A$ is where $3x + y = 90$ meets the $x$-axis, $C$ is where $x + y = 50$ meets the $y$-axis, and $B$ is where the two lines cross: subtracting $x + y = 50$ from $3x + y = 90$ gives $2x = 40$, so $x = 20$ and $y = 30$.
 
 Next, we evaluate the objective function $Z = 4x + y$ at each of these corner points:
 - At $O(0, 0)$, $Z = 4(0) + 0 = 0$.
@@ -148,6 +148,8 @@ Next, we evaluate the objective function $Z = 4x + y$ at each of these corner po
 - At $C(0, 50)$, $Z = 4(0) + 50 = 50$.
 
 Since the feasible region is bounded, the largest value of $Z$ is the maximum value. Here, the largest value is $120$, which occurs at the corner point $A(30, 0)$. Therefore, the maximum value of $Z$ is $120$.
+
+Sometimes two corner points give the same optimal value. If, for example, $Z = ax + by$ takes the same maximum at two adjacent corners, then it takes that same value at every point on the line segment joining them, so there are infinitely many optimal solutions.
 
 ## Key points
 

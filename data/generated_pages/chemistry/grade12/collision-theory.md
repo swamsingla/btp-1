@@ -83,7 +83,7 @@
           "support_probability": 0.057
         },
         {
-          "claim": "For instance, in the formation of methanol from bromoethane, the molecules must collide in a way that allows the hydroxyl group to approach the carbon atom from the correct angle .",
+          "claim": "For instance, in the formation of methanol from bromomethane, the molecules must collide in a way that allows the hydroxyl group to approach the carbon atom from the correct angle .",
           "cites": [
             "S1"
           ],
@@ -113,7 +113,7 @@
 
 # Collision Theory
 
-Collision theory is a fundamental concept in chemistry that explains how chemical reactions actually occur at the molecular level. You may already know that the rate of a chemical reaction depends on factors like temperature and concentration. However, collision theory, developed by Max Trautz and William Lewis in 1916-1918, provides a deeper understanding of the energetic and mechanistic aspects of these reactions. It is based on the kinetic theory of gases, which assumes that reactant molecules behave as hard spheres moving randomly in space. When these molecules collide with each other, they might react to form products, but only if certain conditions are met. Understanding these conditions helps us predict how fast a reaction will proceed and why some reactions happen instantly while others take a very long time.
+Collision theory is a fundamental concept in chemistry that explains how chemical reactions actually occur at the molecular level. The rate of a chemical reaction depends on factors like temperature and concentration. However, collision theory, developed by Max Trautz and William Lewis in 1916-1918, provides a deeper understanding of the energetic and mechanistic aspects of these reactions. It is based on the kinetic theory of gases, which assumes that reactant molecules behave as hard spheres moving randomly in space. When these molecules collide with each other, they might react to form products, but only if certain conditions are met. Understanding these conditions helps us predict how fast a reaction will proceed and why some reactions happen instantly while others take a very long time.
 
 ## The Collision Frequency
 
@@ -131,19 +131,19 @@ The exponential term $e^{-E_a / RT}$ in the rate equation represents the fractio
 
 For a collision to be successful, it must be an effective collision. An effective collision occurs when molecules collide with sufficient kinetic energy (the threshold energy) and proper orientation. Proper orientation means that the molecules must be aligned in a specific way to facilitate the breaking of bonds between the reacting species and the formation of new bonds to create products. 
 
-If the molecules collide with insufficient energy or in the wrong orientation, they will simply bounce back without any chemical change. For example, the formation of methanol from bromoethane depends critically on the orientation of the reactant molecules. Proper orientation leads to bond formation, whereas improper orientation results in the molecules bouncing off each other. To account for this, collision theory introduces another factor called the probability or steric factor, denoted by $P$. This factor takes into account the fact that molecules must be properly oriented for a reaction to occur.
+If the molecules collide with insufficient energy or in the wrong orientation, they will simply bounce back without any chemical change. For example, the formation of methanol from bromomethane depends critically on the orientation of the reactant molecules. Proper orientation leads to bond formation, whereas improper orientation results in the molecules bouncing off each other. To account for this, collision theory introduces another factor called the probability or steric factor, denoted by $P$. This factor takes into account the fact that molecules must be properly oriented for a reaction to occur.
 
 ## The Role of the Steric Factor
 
-The steric factor $P$ is a dimensionless number between 0 and 1 that represents the fraction of collisions that have the correct orientation for a reaction to occur. The overall rate of reaction is then given by the equation $\text{Rate} = P Z_{AB} e^{-E_a / RT}$. This equation shows that the rate of a chemical reaction is determined by three main factors: the collision frequency $Z_{AB}$, the activation energy $E_a$, and the steric factor $P$. 
+The steric factor $P$ is a dimensionless number between 0 and 1 that represents the fraction of collisions that have the correct orientation for a reaction to occur. The overall rate of reaction is then given by the equation $\text{Rate} = P Z_{AB} e^{-E_a / RT}$. This equation shows that the rate of a chemical reaction is determined by three main factors: the collision frequency $Z_{AB}$, the activation energy $E_a$, and the steric factor $P$. Comparing this with the Arrhenius equation $k = A e^{-E_a / RT}$ shows that the pre-exponential factor is $A = P Z_{AB}$, where $Z_{AB}$ is expressed per unit concentration of the reactants. 
 
-The steric factor highlights that chemical reactions are not just about energy; they are also about geometry. Molecules have specific shapes and functional groups, and these must align correctly for a reaction to proceed. For instance, in the formation of methanol from bromoethane, the molecules must collide in a way that allows the hydroxyl group to approach the carbon atom from the correct angle. If the orientation is incorrect, the molecules will simply bounce off each other, and no products will be formed.
+The steric factor highlights that chemical reactions are not just about energy; they are also about geometry. Molecules have specific shapes and functional groups, and these must align correctly for a reaction to proceed. For instance, in the formation of methanol from bromomethane, the molecules must collide in a way that allows the hydroxyl group to approach the carbon atom from the correct angle. If the orientation is incorrect, the molecules will simply bounce off each other, and no products will be formed.
 
 ## Limitations of Collision Theory
 
 While collision theory provides valuable insights, it does have certain limitations. It considers atoms and molecules to be hard spheres and ignores their structural aspects. This simplification works reasonably well for reactions involving atomic species or simple molecules, but for complex molecules, significant deviations are observed. 
 
-For complex molecules, the assumption that all collisions are equally likely to be effective is not accurate. The internal structure of the molecules, including bond angles and electron distributions, plays a crucial role in determining the steric factor. Therefore, collision theory is most applicable to simple reactions and provides a foundational understanding of chemical kinetics. You will study more advanced theories and details about this theory in your higher classes.
+For complex molecules, the assumption that all collisions are equally likely to be effective is not accurate. The internal structure of the molecules, including bond angles and electron distributions, plays a crucial role in determining the steric factor. Therefore, collision theory is most applicable to simple reactions and provides a foundational understanding of chemical kinetics.
 
 ## Worked Example
 
@@ -151,7 +151,7 @@ Consider a bimolecular elementary reaction between molecules A and B. The collis
 
 First, we calculate the fraction of molecules with sufficient energy using the exponential term. The gas constant $R$ is $8.314 \, \text{J mol}^{-1} \text{K}^{-1}$. The exponent is $-E_a / RT = -50000 / (8.314 \times 300) \approx -20.05$. The exponential term $e^{-20.05}$ is approximately $2.0 \times 10^{-9}$.
 
-Next, we calculate the rate of reaction using the formula $\text{Rate} = P Z_{AB} e^{-E_a / RT}$. Substituting the values, we get $\text{Rate} = 0.1 \times 10^9 \times 2.0 \times 10^{-9} = 0.2 \, \text{M s}^{-1}$. 
+Next, we calculate the rate using the formula $\text{Rate} = P Z_{AB} e^{-E_a / RT}$. Substituting the values, we get $0.1 \times 10^9 \times 2.0 \times 10^{-9} = 0.2$. Because $Z_{AB}$ was given in $\text{M}^{-1} \text{s}^{-1}$, this result is the bimolecular rate constant, $0.2 \, \text{M}^{-1} \text{s}^{-1}$; the rate itself is this value multiplied by the concentrations $[A][B]$. 
 
 This example illustrates how the rate of reaction is influenced by the collision frequency, activation energy, and steric factor. A higher activation energy or a lower steric factor would result in a slower reaction rate, while a higher temperature would increase the fraction of molecules with sufficient energy, thereby increasing the rate.
 

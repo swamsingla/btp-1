@@ -131,7 +131,7 @@ All the mountains, rivers, forests, animals and people are found on just a very 
 
 ## Why Venus Is the Hottest Planet
 
-You may already know that the eight planets, in order of increasing distance from the Sun, are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune, and that they go around the Sun in nearly circular orbits. All planets get their energy from the Sun, so a planet close to the Sun should be very hot, and planets farther away should be colder. This is generally correct, except that Venus, the second planet from the Sun, has the highest average temperature and is the hottest planet. Venus is the hottest not because it is the closest to the Sun, but because its thick atmosphere traps heat.
+The eight planets, in order of increasing distance from the Sun, are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune, and they go around the Sun in nearly circular orbits. All planets get their energy from the Sun, so a planet close to the Sun should be very hot, and planets farther away should be colder. This is generally correct, except that Venus, the second planet from the Sun, has the highest average temperature and is the hottest planet. Venus is the hottest not because it is the closest to the Sun, but because its thick atmosphere traps heat.
 
 The air on Venus is almost entirely made up of carbon dioxide gas, which does not let the heat escape. This is called the greenhouse effect, and it makes Venus even hotter than Mercury, which is closer to the Sun. On Earth also, gases like carbon dioxide in the atmosphere trap heat by absorbing the radiation given off by the Earth after it gets warmed by the Sun. So the greenhouse effect plays an important role in maintaining just the right temperature on Earth.
 

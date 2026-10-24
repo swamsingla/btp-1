@@ -70,7 +70,7 @@
 
 # Trigonometric Functions
 
-In earlier classes, you studied trigonometric ratios for acute angles as the ratio of sides of a right angled triangle. We now extend the definition of trigonometric ratios to any angle in terms of radian measure and study them as trigonometric functions. This extension allows us to model periodic phenomena like the motion of a Ferris wheel or the oscillation of a spring. By understanding the domain, range, and period of these functions, you can predict their behaviour across all possible inputs, not just the small angles of a right triangle.
+Trigonometric ratios for acute angles are defined as the ratio of sides of a right angled triangle. We now extend the definition of trigonometric ratios to any angle in terms of radian measure and study them as trigonometric functions. This extension allows us to model periodic phenomena like the motion of a Ferris wheel or the oscillation of a spring. By understanding the domain, range, and period of these functions, you can predict their behaviour across all possible inputs, not just the small angles of a right triangle.
 
 ## The Unit Circle and Basic Definitions
 
@@ -84,11 +84,11 @@ We now define other trigonometric functions in terms of sine and cosine function
 
 Now, if we take one complete revolution from the point P, we again come back to the same point P. Thus, we also observe that if x increases (or decreases) by any integral multiple of $2\pi$, the values of sine and cosine functions do not change. Thus, $\sin (2 n \pi + x) = \sin x, n \in \mathbf {Z}, \cos (2 n \pi + x) = \cos x, n \in \mathbf {Z}$.
 
-We have already seen that values of $\sin x$ and $\cos x$ repeats after an interval of $2\pi$. Hence, values of $\csc x$ and $\sec x$ will also repeat after an interval of $2\pi$. Moving by $\pi$ takes $P$ to the opposite point of the circle, which changes the signs of both coordinates, so $\tan (\pi + x) = \frac{-\sin x}{-\cos x} = \tan x$. Hence, values of $\tan x$ will repeat after an interval of $\pi$. Since $\cot x$ is reciprocal of $\tan x$, its values will also repeat after an interval of $\pi$.
+The values of $\sin x$ and $\cos x$ repeat after an interval of $2\pi$. Hence, values of $\csc x$ and $\sec x$ will also repeat after an interval of $2\pi$. Moving by $\pi$ takes $P$ to the opposite point of the circle, which changes the signs of both coordinates, so $\tan (\pi + x) = \frac{-\sin x}{-\cos x} = \tan x$. Hence, values of $\tan x$ will repeat after an interval of $\pi$. Since $\cot x$ is reciprocal of $\tan x$, its values will also repeat after an interval of $\pi$.
 
 Further, $\sin x = 0$, if $x = 0, \pm \pi, \pm 2\pi, \pm 3\pi, \dots$, i.e., when $x$ is an integral multiple of $\pi$ and $\cos x = 0$, if $x = \pm \frac{\pi}{2}, \pm \frac{3\pi}{2}, \pm \frac{5\pi}{2}, \dots$ i.e., $\cos x$ vanishes when $x$ is an odd multiple of $\frac{\pi}{2}$. Thus $\sin x = 0$ implies $x = n\pi$, where $n$ is any integer, $\cos x = 0$ implies $x = (2n + 1)\frac{\pi}{2}$, where $n$ is any integer.
 
-In earlier classes, we have discussed the values of trigonometric ratios for $0^{\circ}$, $30^{\circ}$, $45^{\circ}$, $60^{\circ}$ and $90^{\circ}$. The values of trigonometric functions for these angles are same as that of trigonometric ratios studied in earlier classes.
+Consider the values of trigonometric ratios for $0^{\circ}$, $30^{\circ}$, $45^{\circ}$, $60^{\circ}$ and $90^{\circ}$. The values of trigonometric functions for these angles are the same as those of the corresponding trigonometric ratios.
 
 ## Signs in the Four Quadrants
 

@@ -117,4 +117,4 @@ Imagine you are making a fruit salad. You add $\frac { 2 } { 9 }$ of a cup of ap
 *   When adding or subtracting fractions with different denominators, you must first find equivalent fractions with a common denominator.
 *   The common denominator can be found by taking the product of the denominators or the smallest common multiple.
 *   Brahmagupta’s method for adding fractions involves three steps: find equivalent fractions with a common denominator, add the numerators, and express the result in lowest terms if needed.
-*   You may already know how to compare fractions by finding equivalent fractions with the same denominator; the same skill is used here.
+*   Fractions can be compared by finding equivalent fractions with the same denominator; the same skill is used here.

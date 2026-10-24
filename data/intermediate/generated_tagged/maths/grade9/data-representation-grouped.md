@@ -4,7 +4,7 @@ When you look at a long list of numbers, it can be hard to see what is happening
 
 ## Bar Graphs
 
-You may already know how to make a bar graph. A bar graph is a picture that shows data using bars of equal width. There are equal gaps between the bars. The bars are drawn on one axis, usually the horizontal axis, and the values are shown on the other axis, usually the vertical axis. The height of each bar depends on the value of the data. For example, if you want to show the monthly income of a family, you can draw a bar for each expense, like groceries, rent, or education. The height of the bar shows how much money is spent on that item. Because the bars are separated, it is easy to compare the different expenses.
+A bar graph is a picture that shows data using bars of equal width. There are equal gaps between the bars. The bars are drawn on one axis, usually the horizontal axis, and the values are shown on the other axis, usually the vertical axis. The height of each bar depends on the value of the data. For example, if you want to show the monthly expenses of a family, you can draw a bar for each expense, like groceries, rent, or education. The height of the bar shows how much money is spent on that item. Because the bars are separated, it is easy to compare the different expenses.
 
 ## Histograms
 
@@ -12,7 +12,7 @@ A histogram is very similar to a bar graph, but it is used for continuous class 
 
 ## Histograms of Varying Widths
 
-Sometimes, the class intervals are not the same size. For example, a teacher might group test scores as 0 to 20, 20 to 30, and so on, but the last group might be 70 to above 100. When the widths of the rectangles are not equal, we cannot just draw the height equal to the frequency. If we do, the graph will give a misleading picture. The area of the rectangle must still be proportional to the frequency. To fix this, we calculate a new length for each rectangle. We pick the smallest class size and make the length of each rectangle proportional to that size. For example, if the smallest size is 10 and another interval is 20, we divide the frequency by 2 to get the correct length.
+Sometimes, the class intervals are not the same size. For example, a teacher might group test scores as 0 to 20, 20 to 30, 30 to 40, and then one wide last group of 40 to 100. When the widths of the rectangles are not equal, we cannot just draw the height equal to the frequency. If we do, the graph will give a misleading picture. The area of the rectangle must still be proportional to the frequency. To fix this, we calculate an adjusted length for each rectangle. We pick the smallest class size, and for every class we multiply its frequency by (smallest class size ÷ that class's size) to get the length of its rectangle. For example, if the smallest class size is 10 and another class has size 20, we multiply its frequency by 10/20, that is, we divide it by 2, to get the correct length.
 
 ## Frequency Polygons
 
@@ -26,7 +26,7 @@ Let us say you have the following grouped data for the ages of people in a park:
 - 30 to 40 years: 10 people
 - 40 to 50 years: 8 people
 
-To make a histogram, you would draw rectangles with widths of 10 years. The height of the first rectangle would be 5, the second would be 15, and so on. To make a frequency polygon, you would find the midpoints of these intervals: 15, 25, 35, and 45. You would then plot these points on a graph with the frequencies on the vertical axis. Finally, you would join these points with straight lines and add points at the beginning and end with a frequency of zero.
+To make a histogram, you would draw rectangles with widths of 10 years. The height of the first rectangle would be 5, the second would be 15, and so on. To make a frequency polygon, you would find the midpoints of these intervals: 15, 25, 35, and 45. You would then plot these points on a graph with the frequencies on the vertical axis. Finally, you would join these points with straight lines and add two extra points with a frequency of zero, one at the midpoint 5 of the imaginary interval 0 to 10 before the first group, and one at the midpoint 55 of the imaginary interval 50 to 60 after the last group.
 
 ## Key points
 - A bar graph uses bars with equal width and equal gaps to show discrete data.

@@ -94,7 +94,7 @@
 
 # Linear Equations in One Variable
 
-You may already know how to solve simple equations in one variable where the unknown is on one side of the equals sign. But what if the equation looks a little different and the unknown appears on both sides? This is a very common situation, and solving it is an important step in your maths journey. A linear equation in one variable is a statement of equality between two algebraic expressions that contain exactly one unknown quantity, usually written as a letter, and in which the unknown appears only to the first power (it is never squared or cubed).
+Simple equations in one variable can be solved when the unknown is on one side of the equals sign. But what if the equation looks a little different and the unknown appears on both sides? This is a very common situation, and solving it is an important step in your maths journey. A linear equation in one variable is a statement of equality between two algebraic expressions that contain exactly one unknown quantity, usually written as a letter, and in which the unknown appears only to the first power (it is never squared or cubed).
 
 ## Why We Need to Move Terms
 

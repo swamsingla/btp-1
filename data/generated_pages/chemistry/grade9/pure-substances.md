@@ -101,7 +101,7 @@ Compounds are the second main type of pure substance. They are formed when diffe
 
 ## Homogeneous Composition and Fixed Properties
 
-A pure substance has a homogeneous composition, meaning its composition is the same throughout the entire sample. This uniformity ensures that the substance always exhibits fixed properties, such as a specific boiling point, melting point, and density. You may already know that mixtures, like soft drinks or soil, contain more than one pure substance and can have variable compositions. In contrast, a pure substance will always have the same characteristic properties, regardless of its source. This consistency is crucial because it means that a pure substance behaves predictably, which is essential for both scientific research and industrial applications.
+A pure substance has a homogeneous composition, meaning its composition is the same throughout the entire sample. This uniformity ensures that the substance always exhibits fixed properties, such as a specific boiling point, melting point, and density. Mixtures, like soft drinks or soil, contain more than one pure substance and can have variable compositions. In contrast, a pure substance will always have the same characteristic properties, regardless of its source. This consistency is crucial because it means that a pure substance behaves predictably, which is essential for both scientific research and industrial applications.
 
 ## Pure Substances and Mixtures
 

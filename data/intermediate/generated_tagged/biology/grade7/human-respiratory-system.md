@@ -16,7 +16,7 @@ Inside the lungs, these two branches further divide into smaller and finer branc
 
 ## Gas Exchange
 
-The respiratory system consists of various parts as shown in the human respiratory system diagram. In this system, the exchange of gases follows a specific pathway. The primary purpose of the alveoli is to allow gas exchange to happen. Oxygen from the inhaled air passes through the walls of the alveoli and into the blood. At the same time, carbon dioxide from the blood passes into the alveoli to be exhaled out of the body. This exchange of gases is the core function of respiration [S1].
+The respiratory system consists of various parts, and the exchange of gases follows a specific pathway through them. The primary purpose of the alveoli is to allow gas exchange to happen. Oxygen from the inhaled air passes through the walls of the alveoli and into the blood. At the same time, carbon dioxide from the blood passes into the alveoli to be exhaled out of the body. This exchange of gases is the core function of respiration [S1].
 
 ## Worked Example
 

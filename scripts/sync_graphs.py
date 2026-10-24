@@ -3,8 +3,9 @@
 Knowledge Graph Sync — one master file per subject
 ===================================================
 Masters (the ONLY graph files you should edit):
-  data/knowledge_graph/maths/graph.json
-  data/knowledge_graph/science/graph.json
+  data/knowledge_graph/maths/graph_v2.json
+  data/knowledge_graph/science/graph_v2.json
+(graph.json is the superseded v1 graph; the project follows graph_v2.)
 
 For each subject this script:
   1. Validates the master: slug keys, broken prerequisites, leads_to and
@@ -50,7 +51,7 @@ MAX_ERRORS_SHOWN = 10
 
 
 def master_path(subject: str) -> Path:
-    return KG_DIR / subject / "graph.json"
+    return KG_DIR / subject / "graph_v2.json"
 
 
 # ══════════════════════════════════════════════════════════════════════════════

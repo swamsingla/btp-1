@@ -129,7 +129,7 @@ When the double slit in Young's experiment is replaced by a single narrow slit (
 
 It is observed that the intensity has a central maximum at zero angle and other secondary maxima at angles approximately equal to $(n + 1/2)\lambda / a$, which go on becoming weaker and weaker with increasing $n$. The minima (zero intensity) are at angles approximately equal to $n\lambda / a$, where $n = \pm 1, \pm 2, \pm 3, \dots$.
 
-There has been prolonged discussion about the difference between interference and diffraction among scientists since the discovery of these phenomena. No one has ever been able to define the difference between interference and diffraction satisfactorily. It is just a question of usage, and there is no specific, important physical difference between them. The best we can do is, roughly speaking, is to say that when there are only a few sources, say two interfering sources, then the result is usually called interference, but if there is a large number of them, it seems that the word diffraction is more often used. In the double-slit experiment, we must note that the pattern on the screen is actually a superposition of single-slit diffraction from each slit or hole, and the double-slit interference pattern.
+There has been prolonged discussion about the difference between interference and diffraction among scientists since the discovery of these phenomena. No one has ever been able to define the difference between interference and diffraction satisfactorily. It is just a question of usage, and there is no specific, important physical difference between them. The best we can do is, roughly speaking, to say that when there are only a few sources, say two interfering sources, then the result is usually called interference, but if there is a large number of them, it seems that the word diffraction is more often used. In the double-slit experiment, we must note that the pattern on the screen is actually a superposition of single-slit diffraction from each slit or hole, and the double-slit interference pattern.
 
 ## Energy Conservation
 
@@ -137,7 +137,7 @@ In interference and diffraction, light energy is redistributed. If it reduces in
 
 ## Worked Example
 
-Imagine a single slit of width $a$ illuminated by light of wavelength $\lambda = 600$ nanometres. To find the angle at which the first dark fringe appears, we use the rule that the minima (zero intensity) occur at angles approximately equal to $n\lambda / a$. For the first dark fringe, we take $n = 1$. If the slit width is $a = 3$ micrometres, the angle is calculated as $\theta = \frac{600 \times 10^{-9}}{3 \times 10^{-6}} = 0.2$ radians. This shows that the width of the slit directly determines how much the light spreads out.
+Imagine a single slit of width $a$ illuminated by light of wavelength $\lambda = 600$ nanometres. To find the angle at which the first dark fringe appears, we use the rule that the minima (zero intensity) occur at angles approximately equal to $n\lambda / a$. For the first dark fringe, we take $n = 1$. If the slit width is $a = 3$ micrometres, the angle is calculated as $\theta = \frac{600 \times 10^{-9}}{3 \times 10^{-6}} = 0.2$ radians. This is about $11.5^\circ$. If the slit is ten times wider, $a = 30$ micrometres, the first minimum moves to $0.02$ radians. This shows that the narrower the slit, the more the light spreads out.
 
 ## Key points
 

@@ -77,7 +77,7 @@
 
 # Mean of Grouped Data
 
-In your previous classes, you learned how to calculate the mean of ungrouped data by adding all the values and dividing by the total number of observations. However, in real-life situations, data is often so large that it needs to be condensed into grouped data, such as class intervals. To find the mean of grouped data, we cannot use the exact individual values. Instead, we use a representative value for each class interval, which is the class mark. The mean of grouped data is an approximate value, calculated by assuming that the frequencies of each class interval are centered around its class mark.
+The mean of ungrouped data is calculated by adding all the values and dividing by the total number of observations. However, in real-life situations, data is often so large that it needs to be condensed into grouped data, such as class intervals. To find the mean of grouped data, we cannot use the exact individual values. Instead, we use a representative value for each class interval, which is the class mark. The mean of grouped data is an approximate value, calculated by assuming that the frequencies of each class interval are centered around its class mark.
 
 ## The Direct Method
 

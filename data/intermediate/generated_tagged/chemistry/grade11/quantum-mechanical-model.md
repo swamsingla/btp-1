@@ -1,0 +1,36 @@
+# Quantum Mechanical Model
+
+Classical mechanics, based on Newton's laws of motion, successfully describes the motion of all macroscopic objects such as a falling stone, orbiting planets etc., which have essentially a particle-like behaviour [S1]. However it fails when applied to microscopic objects like electrons, atoms, molecules etc. This is mainly because of the fact that classical mechanics ignores the concept of dual behaviour of matter especially for sub-atomic particles and the uncertainty principle. The branch of science that takes into account this dual behaviour of matter is called quantum mechanics. Quantum mechanics is a theoretical science that deals with the study of the motions of the microscopic objects that have both observable wave like and particle like properties [S1]. It specifies the laws of motion that these objects obey. When quantum mechanics is applied to macroscopic objects (for which wave like properties are insignificant) the results are the same as those from the classical mechanics [S1].
+
+## The Schrödinger Equation
+
+In 1926, Werner Heisenberg and Erwin Schrödinger independently developed quantum mechanics. Here, however, we shall be discussing the quantum mechanics which is based on the ideas of wave motion [S1]. The fundamental equation of quantum mechanics was developed by Schrödinger and it won him the Nobel Prize in Physics in 1933 [S1]. This equation incorporates wave-particle duality of matter as proposed by de Broglie [S1]. The equation is quite complex and knowledge of higher mathematics is needed to solve it [S1]. You will learn its solutions for different systems in higher classes.
+
+For a system (such as an atom or a molecule whose energy does not change with time) the Schrödinger equation is written as $\hat{H}\Psi = E\Psi$ [S1]. Here, $\hat{H}$ is a mathematical operator called Hamiltonian. Schrödinger gave a recipe of constructing this operator from the expression for the total energy of the system [S1]. The total energy of the system takes into account the kinetic energies of all the sub-atomic particles (electrons, nuclei), attractive potential between the electrons and nuclei and repulsive potential among the electrons and nuclei individually [S1]. Solution of this equation gives $E$ and $\psi$ [S1].
+
+When Schrödinger equation is solved for hydrogen atom, the solution gives the possible energy levels the electron can occupy and the corresponding wave function(s) ( $\psi$ ) of the electron associated with each energy level [S1]. These quantized energy states and corresponding wave functions which are characterized by a set of three quantum numbers (principal quantum number n, azimuthal quantum number l and magnetic quantum number $m_{l}$ ) arise as a natural consequence in the solution of the Schrödinger equation [S1]. When an electron is in any energy state, the wave function corresponding to that energy state contains all information about the electron [S1].
+
+## Atomic Orbitals and Probability
+
+The wave function is a mathematical function whose value depends upon the coordinates of the electron in the atom and does not carry any physical meaning [S1]. Such wave functions of hydrogen or hydrogen like species with one electron are called atomic orbitals [S1]. Such wave functions pertaining to one-electron species are called one-electron systems [S1]. The probability of finding an electron at a point within an atom is proportional to the $|\psi|^{2}$ at that point [S1]. $|\psi|^{2}$ is known as probability density and is always positive [S1]. From the value of $|\psi|^{2}$ at different points within an atom, it is possible to predict the region around the nucleus where electron will most probably be found [S1].
+
+An atomic orbital is the wave function $\psi$ for an electron in an atom [S1]. Whenever an electron is described by a wave function, we say that the electron occupies that orbital [S1]. Since many such wave functions are possible for an electron, there are many atomic orbitals in an atom [S1]. These “one electron orbital wave functions” or orbitals form the basis of the electronic structure of atoms [S1]. In each orbital, the electron has a definite energy [S1]. An orbital cannot contain more than two electrons [S1]. In a multi-electron atom, the electrons are filled in various orbitals in the order of increasing energy [S1].
+
+## Quantum Numbers
+
+The quantized energy states and corresponding wave functions which are characterized by a set of three quantum numbers (principal quantum number n, azimuthal quantum number l and magnetic quantum number $m_{l}$ ) arise as a natural consequence in the solution of the Schrödinger equation [S1]. For each electron of a multi-electron atom, there shall, therefore, be an orbital wave function characteristic of the orbital it occupies [S1]. All the information about the electron in an atom is stored in its orbital wave function $\psi$ and quantum mechanics makes it possible to extract this information out of $\psi$ [S1].
+
+Application of Schrödinger equation to multi-electron atoms presents a difficulty: the Schrödinger equation cannot be solved exactly for a multi-electron atom [S1]. This difficulty can be overcome by using approximate methods [S1]. Such calculations with the aid of modern computers show that orbitals in atoms other than hydrogen do not differ in any radical way from the hydrogen orbitals discussed above [S1]. The principal difference lies in the consequence of increased nuclear charge [S1]. Because of this all the orbitals are somewhat contracted [S1]. Further, as you shall see later (in subsections 2.6.3 and 2.6.4), unlike orbitals of hydrogen or hydrogen like species, whose energies depend only on the quantum number n, the energies of the orbitals in multi-electron atoms depend on quantum numbers n and l [S1].
+
+## Worked Example
+
+The rule states that the probability of finding an electron at a point within an atom is proportional to the $|\psi|^{2}$ at that point [S1]. This means if the wave function value is higher at one spot and lower at another, the electron is more likely to be found at the spot where the wave function is higher. For example, if the wave function $\psi$ at point A is $2$ and at point B is $1$, then the probability density at point A is $|\psi|^{2} = |2|^{2} = 4$ and at point B is $|1|^{2} = 1$. Because $4$ is greater than $1$, the electron has a higher probability of being found at point A than at point B, exactly as the rule predicts.
+
+## Key points
+* The branch of science that takes into account this dual behaviour of matter is called quantum mechanics [S1].
+* The fundamental equation of quantum mechanics was developed by Schrödinger [S1].
+* For a system, the Schrödinger equation is written as $\hat{H}\Psi = E\Psi$ [S1].
+* Such wave functions of hydrogen or hydrogen like species with one electron are called atomic orbitals [S1].
+* The probability of finding an electron at a point within an atom is proportional to the $|\psi|^{2}$ at that point [S1].
+* The energies of the orbitals in multi-electron atoms depend on quantum numbers n and l [S1].
+<!-- TERMS: quantum mechanics, Schrödinger equation, Hamiltonian, wave function, atomic orbital, probability density, principal quantum number, azimuthal quantum number, magnetic quantum number, multi-electron atom -->

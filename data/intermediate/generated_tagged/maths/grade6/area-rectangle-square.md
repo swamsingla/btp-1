@@ -6,11 +6,11 @@ Understanding area is a fundamental skill in mathematics. Area measures the amou
 
 Before calculating area, it helps to know exactly what makes a square and a rectangle. 
 
-A square is a shape where all four sides are equal in length, and all four of its interior angles are $90^{\circ}$ [S2]. Because every side is the same length, a square is a very regular and balanced shape. 
+A square is a shape where all four sides are equal in length, and all four of its interior angles are $90^{\circ}$. Because every side is the same length, a square is a very regular and balanced shape. 
 
-A rectangle is also a shape with four sides and four interior angles that are all $90^{\circ}$ [S2]. However, unlike a square, a rectangle has two pairs of opposite sides. The sides that lie opposite to each other are equal in length. For example, in a rectangle named ABCD, the sides AB and CD are one pair of opposite sides and are equal to each other, while AD and BC are the other pair and are equal to each other. 
+A rectangle is also a shape with four sides and four interior angles that are all $90^{\circ}$. However, unlike a square, a rectangle has two pairs of opposite sides. The sides that lie opposite to each other are equal in length. For example, in a rectangle named ABCD, the sides AB and CD are one pair of opposite sides and are equal to each other, while AD and BC are the other pair and are equal to each other. 
 
-Because a square has all sides equal, it is actually a special type of rectangle. A rectangle where all four sides are equal is simply a square [S3]. 
+Because a square has all sides equal, it is actually a special type of rectangle. A rectangle where all four sides are equal is simply a square. 
 
 ## Finding the Area of a Rectangle
 
@@ -40,10 +40,10 @@ Now, imagine you have a square courtyard in your school playground. You measure 
 
 ## Key points
 
-*   A square has four equal sides and four $90^{\circ}$ angles, while a rectangle has opposite sides that are equal and four $90^{\circ}$ angles [S2].
-*   The area of a rectangle is found by multiplying its length by its width: $A = l \times w$ [S1].
-*   The area of a square is found by multiplying the length of one side by itself: $A = s^2$ [S1].
+*   A square has four equal sides and four $90^{\circ}$ angles, while a rectangle has opposite sides that are equal and four $90^{\circ}$ angles.
+*   The area of a rectangle is found by multiplying its length by its width: $A = l \times w$.
+*   The area of a square is found by multiplying the length of one side by itself: $A = s^2$.
 *   Area is always measured in square units, such as $\text{cm}^2$ or $\text{m}^2$.
-*   You may already know how to find the perimeter of these shapes, but area measures the flat space inside a shape, which is a different concept.
+*   Perimeter measures the distance around these shapes, but area measures the flat space inside a shape, which is a different concept.
 
 <!-- TERMS: area, rectangle, square, length, width, side, opposite sides, angles, square units -->

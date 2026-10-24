@@ -72,7 +72,7 @@
 
 # Surface Area of Cone
 
-You may already know how to find the surface area of a cylinder or a cube. In this section, we will look at the cone. A cone is a shape you see every day. It is the shape of an ice cream cone or a traffic cone. Knowing how to find the surface area of a cone helps us figure out how much material is needed to make these objects.
+The surface area of a cylinder or a cube can be found using simple formulas. In this section, we will look at the cone. A cone is a shape you see every day. It is the shape of an ice cream cone or a traffic cone. Knowing how to find the surface area of a cone helps us figure out how much material is needed to make these objects.
 
 ## Understanding the Cone
 

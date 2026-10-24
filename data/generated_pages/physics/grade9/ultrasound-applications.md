@@ -69,7 +69,7 @@
 
 # Ultrasound and Its Applications
 
-Ultrasounds are high frequency waves. They are able to travel along well-defined paths even in the presence of obstacles. Because they can move in straight lines and bounce off solid objects, they are used extensively in industries and for medical purposes. You might already know that sound is a mechanical wave, but unlike ordinary sound, which bends around corners, ultrasound travels along well-defined paths. This ability to travel in straight lines makes it extremely useful for tasks that require precision, such as cleaning tiny electronic parts or looking inside the human body without making a single cut.
+Ultrasounds are high frequency waves. They are able to travel along well-defined paths even in the presence of obstacles. Because they can move in straight lines and bounce off solid objects, they are used extensively in industries and for medical purposes. Sound is a mechanical wave, but unlike ordinary sound, which bends around corners, ultrasound travels along well-defined paths. This ability to travel in straight lines makes it extremely useful for tasks that require precision, such as cleaning tiny electronic parts or looking inside the human body without making a single cut.
 
 ## Cleaning in Hard-to-Reach Places
 

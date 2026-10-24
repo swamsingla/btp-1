@@ -81,7 +81,7 @@
 
 # Pressure in Fluids
 
-You already know that a heavy solid object pushes down on a table because of its weight. Fluids are different from solids, but they also have weight. When a fluid is kept in a container, it pushes on the bottom and the sides of that container. The force that this push applies on each unit of area of the surface is called pressure. Understanding how fluids push is important for many everyday things, like how a water pump works or why a deep-sea submarine needs a very strong hull.
+A heavy solid object pushes down on a table because of its weight. Fluids are different from solids, but they also have weight. When a fluid is kept in a container, it pushes on the bottom and the sides of that container. The force that this push applies on each unit of area of the surface is called pressure. Understanding how fluids push is important for many everyday things, like how a water pump works or why a deep-sea submarine needs a very strong hull.
 
 ## What Are Fluids?
 

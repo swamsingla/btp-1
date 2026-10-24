@@ -12,7 +12,7 @@ You can check the answer by multiplying it by the divisor: $3x \times (4x^2 - 2x
 
 ## Dividing a Polynomial by Another Polynomial
 
-When the divisor has more than one term, you can use the long division method, which is very similar to the long division you learned with numbers. First write both polynomials with their terms in decreasing powers of $x$. Then repeat these steps: divide the first term of the dividend by the first term of the divisor, multiply the result by the divisor, and subtract it from the dividend. Continue with what is left until the remainder is $0$ or has a lower power of $x$ than the divisor.
+When the divisor has more than one term, you can use the long division method, which is very similar to long division with numbers. First write both polynomials with their terms in decreasing powers of $x$. Then repeat these steps: divide the first term of the dividend by the first term of the divisor, multiply the result by the divisor, and subtract it from the dividend. Continue with what is left until the remainder is $0$ or has a lower power of $x$ than the divisor.
 
 For instance, let us divide $x^2 + 5x + 6$ by $x + 2$.
 - Divide $x^2$ by $x$ to get $x$.
@@ -30,13 +30,13 @@ Here $(x + 1)(x + 2) + 3 = x^2 + 3x + 2 + 3 = x^2 + 3x + 5$, which is the divide
 
 ## Using Identities to Divide
 
-Sometimes division is easier if you factorise the dividend first. You can use algebraic identities to do this. For example, the identity $x^2 - y^2 = (x + y)(x - y)$ is useful for a difference of two squares [S1].
+Sometimes division is easier if you factorise the dividend first. You can use algebraic identities to do this. For example, the identity $x^2 - y^2 = (x + y)(x - y)$ is useful for a difference of two squares.
 
 Let us divide $x^2 - 9$ by $x + 3$. Since $9 = 3^2$, the identity gives $x^2 - 9 = (x + 3)(x - 3)$. Then
 $$ \frac{x^2 - 9}{x + 3} = \frac{(x + 3)(x - 3)}{x + 3} = x - 3 $$
 The common factor $x + 3$ cancels, so the quotient is $x - 3$.
 
-The identity $(x + y)^2 = x^2 + 2xy + y^2$ [S1] works in the same way. Since $x^2 + 10x + 25 = (x + 5)^2$, dividing $x^2 + 10x + 25$ by $x + 5$ gives $x + 5$.
+The identity $(x + y)^2 = x^2 + 2xy + y^2$ works in the same way. Since $x^2 + 10x + 25 = (x + 5)^2$, dividing $x^2 + 10x + 25$ by $x + 5$ gives $x + 5$.
 
 ## Worked Example
 
@@ -56,8 +56,8 @@ Check: $5x \times (2x - 1) = 10x^2 - 5x$, which is the original polynomial.
 
 *   To divide a polynomial by a monomial, divide each term of the polynomial by the monomial.
 *   To divide a polynomial by another polynomial, use the long division method.
-*   Factorising using algebraic identities can simplify the division process [S1].
+*   Factorising using algebraic identities can simplify the division process.
 *   Always check your answer: dividend = divisor × quotient + remainder.
-*   This topic builds on the factorisation of algebraic expressions, which uses algebraic identities [S1].
+*   This topic builds on the factorisation of algebraic expressions, which uses algebraic identities.
 
 <!-- TERMS: polynomial, monomial, binomial, factorisation, algebraic identity, dividend, divisor, quotient, remainder, long division -->

@@ -97,7 +97,7 @@ Rational numbers are numbers that can be expressed as a fraction $\frac{p}{q}$, 
 
 ## Integers and Fractions
 
-Rational numbers are made up of two main types of numbers that you already know: integers and fractions. Integers include all the positive whole numbers, their negative counterparts, and zero. Fractions represent parts of a whole. When you put them together, you get rational numbers. For example, the number 5 is a rational number because it can be written as $\frac{5}{1}$. The number -3 is also a rational number because it can be written as $\frac{-3}{1}$. Even a simple fraction like $\frac{3}{4}$ is a rational number because it fits the definition perfectly.
+Rational numbers are made up of two main types of numbers: integers and fractions. Integers include all the positive whole numbers, their negative counterparts, and zero. Fractions represent parts of a whole. When you put them together, you get rational numbers. For example, the number 5 is a rational number because it can be written as $\frac{5}{1}$. The number -3 is also a rational number because it can be written as $\frac{-3}{1}$. Even a simple fraction like $\frac{3}{4}$ is a rational number because it fits the definition perfectly.
 
 ## Expressing as Percentages
 

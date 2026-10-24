@@ -84,7 +84,7 @@ Every integer greater than 1 is uniquely expressible as a product of primes. Thi
 
 ## The Idea of Building Numbers from Primes
 
-You have likely seen in your earlier classes that any natural number can be written as a product of its prime factors. For instance, $2 = 2$, $4 = 2 \times 2$, $253 = 11 \times 23$, and so on. Now, let us try and look at natural numbers from the other direction. That is, can any natural number be obtained by multiplying prime numbers? Let us see.
+Any natural number can be written as a product of its prime factors. For instance, $2 = 2$, $4 = 2 \times 2$, $253 = 11 \times 23$, and so on. Now, let us try and look at natural numbers from the other direction. That is, can any natural number be obtained by multiplying prime numbers? Let us see.
 
 Take any collection of prime numbers, say 2, 3, 7, 11 and 23. If we multiply some or all of these numbers, allowing them to repeat as many times as we wish, we can produce a large collection of positive integers (In fact, infinitely many). Let us list a few:
 
@@ -138,7 +138,7 @@ Example: Find the HCF and LCM of 6 and 20 by the prime factorisation method.
 
 Solution: We have : $6 = 2^1 \times 3^1$ and $20 = 2 \times 2 \times 5 = 2^2 \times 5^1$.
 
-You can find HCF(6, 20) = 2 and LCM(6, 20) = 2 × 2 × 3 × 5 = 60, as done in your earlier classes.
+You can find HCF(6, 20) = 2 and LCM(6, 20) = 2 × 2 × 3 × 5 = 60.
 
 Note that $HCF(6, 20) = 2^1 = \text{Product of the smallest power of each common prime factor in the numbers.}$
 

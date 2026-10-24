@@ -120,11 +120,11 @@ The cross product has several important properties and observations.
 
 1.  $\vec{a} \times \vec{b}$ is a vector.
 2.  If $\vec{a}$ and $\vec{b}$ are parallel (or collinear), then $\vec{a} \times \vec{b} = \vec{0}$. This happens because $\theta = 0$ or $\pi$, making $\sin \theta = 0$.
-3.  If $\theta = \frac{\pi}{2}$, then $\vec{a} \times \vec{b} = |\vec{a}| |\vec{b}|$.
+3.  If $\theta = \frac{\pi}{2}$, then $|\vec{a} \times \vec{b}| = |\vec{a}| |\vec{b}|$, since $\sin\frac{\pi}{2} = 1$.
 4.  For mutually perpendicular unit vectors $\hat{i}, \hat{j}, \hat{k}$, we have:
     $$ \begin{array}{l} \hat {i} \times \hat {i} = \hat {j} \times \hat {j} = \hat {k} \times \hat {k} = \vec {0} \\ \hat {i} \times \hat {j} = \hat {k}, \quad \hat {j} \times \hat {k} = \hat {i}, \quad \hat {k} \times \hat {i} = \hat {j} \end{array} $$
 5.  The angle between two vectors $\vec{a}$ and $\vec{b}$ can be found using:
-    $$ \left| \sin \theta = \frac {\left| \vec {a} \times \vec {b} \right|}{\left| \vec {a} \right| \left| \vec {b} \right|} \right| $$
+    $$ \sin \theta = \frac {\left| \vec {a} \times \vec {b} \right|}{\left| \vec {a} \right| \left| \vec {b} \right|} $$
 6.  The vector product is not commutative. We always have $\vec{a} \times \vec{b} = -\vec{b} \times \vec{a}$.
 7.  From the non-commutative property, we get:
     $$ \hat {j} \times \hat {i} = - \hat {k}, \quad \hat {k} \times \hat {j} = - \hat {i}, \quad \hat {i} \times \hat {k} = - \hat {j}. $$
@@ -168,7 +168,8 @@ $$
 ## Key points
 
 *   The cross product of two vectors $\vec{a}$ and $\vec{b}$ is a vector perpendicular to both, given by $\vec {a} \times \vec {b} = | \vec {a} | | \vec {b} | \sin \theta \hat {n}$.
-*   The result depends on the right-handed coordinate system, meaning $\vec{a} \times \vec{b} = -\vec{b} \times \vec{a}$.
+*   The direction of $\vec{a} \times \vec{b}$ is fixed by the right-handed rule, and the product is not commutative: $\vec{a} \times \vec{b} = -\vec{b} \times \vec{a}$.
+*   $\vec{a} \times \vec{b} = \vec{0}$ for nonzero vectors exactly when $\vec{a}$ and $\vec{b}$ are parallel.
 *   The area of a triangle formed by two adjacent vectors is half the magnitude of their cross product.
 *   The area of a parallelogram formed by two adjacent vectors is the magnitude of their cross product.
 *   The cross product can be calculated using the determinant of a 3x3 matrix with $\hat{i}, \hat{j}, \hat{k}$.

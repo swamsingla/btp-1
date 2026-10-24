@@ -68,7 +68,7 @@
 
 # Substitution Method
 
-In Grade 10, you have learned how to solve a pair of linear equations graphically. The graphical method is not convenient in cases when the point representing the solution of the linear equations has non-integral coordinates like $\left(\sqrt{3}, 2\sqrt{7}\right)$, $(-1.75, 3.3)$, $\left(\frac{4}{13}, \frac{1}{19}\right)$, etc. There is every possibility of making mistakes while reading such coordinates. Is there any alternative method of finding the solution? There are several algebraic methods, which we shall now discuss.
+A pair of linear equations can be solved graphically. The graphical method is not convenient in cases when the point representing the solution of the linear equations has non-integral coordinates like $\left(\sqrt{3}, 2\sqrt{7}\right)$, $(-1.75, 3.3)$, $\left(\frac{4}{13}, \frac{1}{19}\right)$, etc. There is every possibility of making mistakes while reading such coordinates. Is there any alternative method of finding the solution? There are several algebraic methods, which we shall now discuss.
 
 ## The Core Idea
 

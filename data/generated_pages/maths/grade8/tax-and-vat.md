@@ -86,7 +86,7 @@
 
 # Tax, VAT and GST
 
-Taxes are an essential part of the economy. When we buy goods or services, we often pay extra money called tax. This extra amount goes to the government. In India, the most common tax added to our bills is the Goods and Services Tax (GST). Understanding how to calculate tax is a practical skill that uses the percentages you already know from mathematics.
+Taxes are an essential part of the economy. When we buy goods or services, we often pay extra money called tax. This extra amount goes to the government. In India, the most common tax added to our bills is the Goods and Services Tax (GST). Understanding how to calculate tax is a practical skill that uses percentages.
 
 ## Understanding GST
 GST is a tax that is applied to most goods and services sold for domestic consumption. It is an indirect tax, which means it is collected by the seller from the buyer and then paid to the government. On a bill, the GST is usually listed as a percentage of the base price of the item. The total amount you pay is the base price plus the GST. Tax rates, such as the GST rate or income tax rates, are specified as percentages. Before GST began in 2017, many states charged a similar sales tax called VAT (Value Added Tax); the percentage calculations are the same.
@@ -101,7 +101,7 @@ When you go shopping, the final amount on your bill is not just the price of the
 Alternatively, you can calculate the total amount directly by multiplying the base price by $1 + \frac{\text{GST rate}}{100}$. For instance, if an item costs ₹850 and the GST rate is 5%, the total amount is found by multiplying ₹850 by 1.05. This calculation results in ₹892.50. This method is very useful because it allows you to quickly determine the final price without calculating the tax amount separately.
 
 ## Profit, Loss, and Taxes
-Tax is added on top of the price a shopkeeper sets, so it helps to recall profit and loss. When a shopkeeper sells an item, they want to make a profit. The profit is the difference between the selling price and the cost price. The cost price is the amount the shopkeeper originally paid to buy the item. The selling price is the price at which the shopkeeper sells the item, after any discounts and before tax.
+Tax is added on top of the price a shopkeeper sets, so profit and loss come into the picture. When a shopkeeper sells an item, they want to make a profit. The profit is the difference between the selling price and the cost price. The cost price is the amount the shopkeeper originally paid to buy the item. The selling price is the price at which the shopkeeper sells the item, after any discounts and before tax.
 
 Sometimes, taxes like GST are added to the selling price. This increases the final amount the customer pays. If a shopkeeper buys an item for ₹500 and wants to make a 20% profit, they will set the selling price at ₹600. If a GST of 18% is then added to this selling price, the final amount the customer pays will be ₹708. Understanding how these percentages interact helps you understand why prices change and how businesses operate.
 

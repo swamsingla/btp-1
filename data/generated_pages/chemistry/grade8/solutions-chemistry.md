@@ -110,7 +110,7 @@ When a solution is formed by mixing two liquids, it is not always clear which su
 
 Gases can also form solutions, just as water can act as a solvent in liquid solutions. Air is a gaseous solution. Since nitrogen is present in the largest amount in air, it is considered the solvent, while oxygen, argon, carbon dioxide and other gases are considered solutes.
 
-You may already know that mixtures are of two types, uniform and non-uniform. Uniform mixtures are called solutions, and their components are not visible separately. In non-uniform mixtures, such as sawdust in water or sand in water, the components can be seen with the naked eye or with a magnifying device.
+Mixtures are of two types, uniform and non-uniform. Uniform mixtures are called solutions, and their components are not visible separately. In non-uniform mixtures, such as sawdust in water or sand in water, the components can be seen with the naked eye or with a magnifying device.
 
 ## Concentration
 

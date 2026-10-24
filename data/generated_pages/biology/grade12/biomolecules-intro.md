@@ -146,7 +146,7 @@ Living organisms are made of chemicals. The water you drink, the food you eat, a
 
 Biomolecules can be grouped into two main categories. The first group contains small molecules. These have molecular weights less than one thousand daltons. They are usually called micromolecules. The second group contains large molecules. These have molecular weights of ten thousand daltons or more. They are called macromolecules or biomacromolecules. 
 
-How do scientists separate these molecules? They use a method involving acids. The acid soluble pool contains the small molecules. This pool represents the normal liquid inside a cell, called the cytoplasm. The acid insoluble fraction contains the large molecules. 
+How do scientists separate these molecules? They grind a piece of tissue in an acid, such as trichloroacetic acid, to get a thick slurry, and then strain it through a cheesecloth or cotton. Two portions result: the filtrate, called the acid soluble pool, and the retentate, called the acid insoluble fraction. The acid soluble pool contains the small molecules. This pool represents the normal liquid inside a cell, called the cytoplasm. The acid insoluble fraction contains the large molecules. 
 
 But there is a tricky one. Lipids are small molecules. Their molecular weights do not exceed 800 daltons. So why do they end up in the large, acid insoluble fraction? Lipids are not strictly macromolecules. The reason is their physical behavior. When a scientist grinds a piece of tissue to study it, the cell structures break. The cell membranes break into tiny pieces called vesicles. These vesicles are not water soluble. They get separated along with the acid insoluble pool. 
 
@@ -174,15 +174,15 @@ A nucleic acid containing deoxyribose is called deoxyribonucleic acid, or DNA. A
 
 ## Carbohydrates and Lipids: Energy and Structure
 
-The acid insoluble fraction also contains carbohydrates and lipids. Together with proteins and nucleic acids, these comprise the true macromolecular fraction of any living tissue or cell. 
+The acid insoluble fraction also contains carbohydrates and lipids. Together with proteins and nucleic acids, these comprise the true macromolecular fraction of any living tissue or cell. The carbohydrates here are polysaccharides, such as starch (the storage food of plants), glycogen (the storage food of animals) and cellulose (found in plant cell walls). Lipids are made of fatty acids joined to glycerol, and they form the cell membranes. 
 
 Carbohydrates and lipids make up a smaller percentage of the cell compared to proteins and nucleic acids. According to the average composition of cells, water is the most abundant chemical, making up 70 to 90 percent of the total cellular mass. Proteins make up 10 to 15 percent. Carbohydrates make up 3 percent. Lipids make up 2 percent. Nucleic acids make up 5 to 7 percent. Ions make up the remaining 1 percent.
 
 ## Worked example
 
-Here is an example to show how we classify molecules based on their size. Imagine a scientist is studying a piece of plant tissue. She measures the molecular weight of a compound and finds it is 950 daltons. Based on the rule from the text, this compound is a micromolecule because its molecular weight is less than one thousand daltons. 
+Here is an example to show how we classify molecules based on their size. Imagine a scientist is studying a piece of plant tissue. She measures the molecular weight of a compound and finds it is 950 daltons. Based on the size rule above, this compound is a micromolecule because its molecular weight is less than one thousand daltons. 
 
-Now, imagine she measures another compound and finds its molecular weight is 12,000 daltons. This compound is a macromolecule because its molecular weight is above ten thousand daltons. 
+Now, imagine she measures another compound and finds its molecular weight is 12,000 daltons. This compound is a macromolecule because its molecular weight is above ten thousand daltons. A compound of, say, 5,000 daltons falls between the two limits given here, so this simple rule does not classify it. 
 
 Finally, imagine she finds a lipid with a molecular weight of 700 daltons. Even though this is a small molecule, it will likely end up in the acid insoluble fraction when the tissue is ground. This happens because the lipid forms cell membranes, which break into water-insoluble vesicles during grinding.
 

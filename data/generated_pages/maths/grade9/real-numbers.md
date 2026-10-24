@@ -126,11 +126,11 @@ From these examples we can define $\sqrt[n]{a}$ for a real number $a > 0$ and a 
 
 ## Identities Relating to Square Roots
 
-We now list some identities relating to square roots, which are useful in various ways. You may already know some of these. The remaining ones follow from the distributive law of multiplication over addition of real numbers, and from the identity $(x + y)(x - y) = x^{2} - y^{2}$ , for any real numbers x and y. Let a and b be positive real numbers. Then (i) $\sqrt{ab} = \sqrt{a}\sqrt{b}$ (ii) $\sqrt{\frac{a}{b}} = \frac{\sqrt{a}}{\sqrt{b}}$ (iii) $\left(\sqrt {a} + \sqrt {b}\right) \left(\sqrt {a} - \sqrt {b}\right) = a - b$ (iv) $\left(a + \sqrt {b}\right) \left(a - \sqrt {b}\right) = a ^ {2} - b$ (v) $\left(\sqrt {a} + \sqrt {b}\right) \left(\sqrt {c} + \sqrt {d}\right) = \sqrt {a c} + \sqrt {a d} + \sqrt {b c} + \sqrt {b d}$ (vi) $\left(\sqrt{a} +\sqrt{b}\right)^2 = a + 2\sqrt{ab} +b$.
+We now list some identities relating to square roots, which are useful in various ways. Some of these are standard results. The remaining ones follow from the distributive law of multiplication over addition of real numbers, and from the identity $(x + y)(x - y) = x^{2} - y^{2}$ , for any real numbers x and y. Let a and b be positive real numbers. Then (i) $\sqrt{ab} = \sqrt{a}\sqrt{b}$ (ii) $\sqrt{\frac{a}{b}} = \frac{\sqrt{a}}{\sqrt{b}}$ (iii) $\left(\sqrt {a} + \sqrt {b}\right) \left(\sqrt {a} - \sqrt {b}\right) = a - b$ (iv) $\left(a + \sqrt {b}\right) \left(a - \sqrt {b}\right) = a ^ {2} - b$ (v) $\left(\sqrt {a} + \sqrt {b}\right) \left(\sqrt {c} + \sqrt {d}\right) = \sqrt {a c} + \sqrt {a d} + \sqrt {b c} + \sqrt {b d}$ (vi) $\left(\sqrt{a} +\sqrt{b}\right)^2 = a + 2\sqrt{ab} +b$.
 
 ## Rationalising the Denominator
 
-Let us look at the problem of $\frac{1}{\sqrt{2}}$. Can you tell where it shows up on the number line? You know that it is irrational. May be it is easier to handle if the denominator is a rational number.
+Let us look at the problem of $\frac{1}{\sqrt{2}}$. Can you tell where it shows up on the number line? It is an irrational number. May be it is easier to handle if the denominator is a rational number.
 
 Let us see, if we can 'rationalise' the denominator, that is, to make the denominator into a rational number. To do so, we need the identities involving square roots. Let us see how.
 

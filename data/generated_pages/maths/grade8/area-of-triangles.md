@@ -91,7 +91,7 @@ Area tells us how much flat space a shape covers. We measure this space in squar
 
 ## When You Do Not Know the Height
 
-You may already know that the formula for the area of any triangle is $\frac{1}{2} \times \text{base} \times \text{height}$. This rule works perfectly when you know the height of the triangle. But what if you only know the lengths of the three sides? A famous method called Heron's formula solves this exact problem.
+The formula for the area of any triangle is $\frac{1}{2} \times \text{base} \times \text{height}$. This rule works perfectly when you know the height of the triangle. But what if you only know the lengths of the three sides? A famous method called Heron's formula solves this exact problem.
 
 Heron was a mathematician who lived in Alexandria, Egypt, around 10 AD to 75 AD. He worked in applied mathematics and is considered an encyclopedic writer. His geometrical works deal largely with problems on mensuration written in three books. In Book I, he derived a famous formula for the area of a triangle in terms of its three sides.
 
@@ -122,7 +122,7 @@ Area of the park = $\sqrt {48 \times 8 \times 24 \times 16}$ m$^2$.
 
 Here $48 \times 8 = 384$ and $24 \times 16 = 384$, so the product under the square root is $384 \times 384$. Its square root is $384$, so the area is $384$ m$^2$.
 
-You can actually check this answer using the basic formula you already know! Notice that $32^2 + 24^2 = 1024 + 576 = 1600 = 40^2$. This means the sides of the park make a right triangle. The largest side, which is $40$ m, will be the hypotenuse. The angle between the sides $32$ m and $24$ m will be $90^\circ$.
+You can actually check this answer using the basic formula! Notice that $32^2 + 24^2 = 1024 + 576 = 1600 = 40^2$. This means the sides of the park make a right triangle. The largest side, which is $40$ m, will be the hypotenuse. The angle between the sides $32$ m and $24$ m will be $90^\circ$.
 
 Using the basic formula, the area is $\frac{1}{2} \times 32 \times 24 \, m^{2} = 384 \, m^{2}$.
 

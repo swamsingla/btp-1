@@ -85,7 +85,7 @@
 
 # Linear Equations in Two Variables
 
-In earlier classes, you may have studied linear equations in one variable, such as $x + 1 = 0$. Such equations have a unique solution that you can represent on a number line. Now, we extend this knowledge to equations involving two variables, such as $x$ and $y$. This page explores what it means to solve these equations and how to write their solutions.
+A linear equation in one variable looks like $x + 1 = 0$. Such equations have a unique solution that you can represent on a number line. Now, we extend this knowledge to equations involving two variables, such as $x$ and $y$. This page explores what it means to solve these equations and how to write their solutions.
 
 ## The Standard Form
 

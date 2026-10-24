@@ -82,7 +82,7 @@ For polygons with more than three sides, equal angles alone are not enough. A sq
 
 ## Symbolic Representation
 
-When stating that two triangles are similar, the order of the vertices matters. The symbol ‘$\sim$’ is used to denote that one triangle is similar to another. For instance, if $\Delta$ ABC is similar to $\Delta$ DEF, the correspondence means that vertex A matches vertex D, B matches E, and C matches F. Consequently, the similarity is written as $\Delta$ ABC $\sim$ $\Delta$ DEF and read as 'triangle ABC is similar to triangle DEF'. It is crucial to maintain this correct vertex correspondence when writing symbolic statements. You may already know that congruence uses the symbol ‘$\cong$’ for 'is congruent to', but here the symbol is $\sim$ for similarity.
+When stating that two triangles are similar, the order of the vertices matters. The symbol ‘$\sim$’ is used to denote that one triangle is similar to another. For instance, if $\Delta$ ABC is similar to $\Delta$ DEF, the correspondence means that vertex A matches vertex D, B matches E, and C matches F. Consequently, the similarity is written as $\Delta$ ABC $\sim$ $\Delta$ DEF and read as 'triangle ABC is similar to triangle DEF'. It is crucial to maintain this correct vertex correspondence when writing symbolic statements. Congruence uses the symbol ‘$\cong$’ for 'is congruent to', but here the symbol is $\sim$ for similarity.
 
 ## The AAA (or AA) Similarity Criterion
 

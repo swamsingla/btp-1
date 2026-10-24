@@ -144,7 +144,7 @@ Sometimes, substances burn without a flame. If you observe a coal or wood fire i
 Fuels such as coal and petroleum contain some amount of nitrogen and sulphur. The combustion of these fuels results in the formation of oxides of sulphur and nitrogen. These oxides are major pollutants in the environment.
 
 ## Oxidation
-Oxidation is another important chemical property of carbon compounds. You have already learned about oxidation reactions in earlier lessons. Carbon compounds can be easily oxidised on combustion. However, there are other reactions where alcohols are converted to carboxylic acids in addition to complete oxidation.
+Oxidation is another important chemical property of carbon compounds. Carbon compounds can be easily oxidised on combustion. However, there are other reactions where alcohols are converted to carboxylic acids in addition to complete oxidation.
 
 You can test for oxidation by taking about 3 mL of ethanol in a test tube and warming it gently in a water bath. Then, add a 5% solution of alkaline potassium permanganate drop by drop to this solution. You will notice that the purple colour of the potassium permanganate disappears as it reacts with the ethanol. However, if you continue to add excess potassium permanganate, the colour will persist.
 

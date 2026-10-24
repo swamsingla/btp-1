@@ -77,7 +77,7 @@ Imagine you are making a large banner for your school fest, but you only have a 
 
 ## Understanding Similar Triangles
 
-Before diving into the theorem, it is important to recall what it means for two triangles to be similar. A triangle is a polygon, so the conditions for the similarity of two polygons apply to it. Two triangles are similar if their corresponding angles are equal and their corresponding sides are in the same ratio or proportion. If the corresponding angles of two triangles are equal, they are known as equiangular triangles. The famous Greek mathematician Thales gave an important truth relating to two equiangular triangles: the ratio of any two corresponding sides in two equiangular triangles is always the same.
+Before diving into the theorem, it is important to understand what it means for two triangles to be similar. A triangle is a polygon, so the conditions for the similarity of two polygons apply to it. Two triangles are similar if their corresponding angles are equal and their corresponding sides are in the same ratio or proportion. If the corresponding angles of two triangles are equal, they are known as equiangular triangles. The famous Greek mathematician Thales gave an important truth relating to two equiangular triangles: the ratio of any two corresponding sides in two equiangular triangles is always the same.
 
 ## The Basic Proportionality Theorem
 

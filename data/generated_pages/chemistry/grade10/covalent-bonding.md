@@ -89,7 +89,7 @@
 
 # Covalent Bonding
 
-You may already know that atoms are more stable when they have a completely filled outer shell of electrons, just like the noble gases. However, gaining or losing electrons is not always easy. In covalent bonding, atoms achieve stability by sharing electrons with each other. This sharing allows them to form molecules without creating charged ions, which explains why many carbon compounds are poor conductors of electricity and have low melting and boiling points.
+Atoms are more stable when they have a completely filled outer shell of electrons, just like the noble gases. However, gaining or losing electrons is not always easy. In covalent bonding, atoms achieve stability by sharing electrons with each other. This sharing allows them to form molecules without creating charged ions, which explains why many carbon compounds are poor conductors of electricity and have low melting and boiling points.
 
 ## Why Atoms Share Electrons
 

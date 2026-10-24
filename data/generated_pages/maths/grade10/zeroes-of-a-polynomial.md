@@ -73,7 +73,7 @@ A zero of a polynomial is a value of $x$ for which the polynomial evaluates to z
 
 ## Geometrical Meaning of the Zeroes
 
-You may already know that a real number $k$ is a zero of the polynomial $p(x)$ if $p(k) = 0$. To understand why these zeroes matter, we can look at the geometrical representations of linear and quadratic polynomials.
+A real number $k$ is a zero of the polynomial $p(x)$ if $p(k) = 0$. To understand why these zeroes matter, we can look at the geometrical representations of linear and quadratic polynomials.
 
 Consider a linear polynomial $ax + b$, where $a \neq 0$. The graph of $y = ax + b$ is a straight line which intersects the $x$-axis at exactly one point, namely, $\left(\frac{-b}{a}, 0\right)$. Therefore, the linear polynomial $ax + b$, $a \neq 0$, has exactly one zero, namely, the $x$-coordinate of the point where the graph of $y = ax + b$ intersects the $x$-axis.
 

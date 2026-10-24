@@ -128,7 +128,7 @@ Breaking down processes within the living organism is catabolism, and synthesis 
 
 ## Respiratory Quotient
 
-Let us now look at another aspect of respiration. As you know, during aerobic respiration, $\mathrm{O}_2$ is consumed and $\mathrm{CO}_2$ is released. The ratio of the volume of $\mathrm{CO}_2$ evolved to the volume of $\mathrm{O}_2$ consumed in respiration is called the respiratory quotient (RQ) or respiratory ratio.
+Let us now look at another aspect of respiration. During aerobic respiration, $\mathrm{O}_2$ is consumed and $\mathrm{CO}_2$ is released. The ratio of the volume of $\mathrm{CO}_2$ evolved to the volume of $\mathrm{O}_2$ consumed in respiration is called the respiratory quotient (RQ) or respiratory ratio.
 
 $$
 \mathrm{RQ} = \frac {\text{volume of CO} _ {2} \text{evolved}}{\text{volume of O} _ {2} \text{consumed}}

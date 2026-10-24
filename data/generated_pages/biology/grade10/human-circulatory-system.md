@@ -111,7 +111,7 @@ The human body is a busy place, constantly working to keep you alive and active.
 
 ## Blood: The Transport Fluid
 
-At the heart of this transport system is blood. You might already know that blood is a fluid connective tissue, but it is much more than just a liquid. It is a complex mixture that has two main parts. The first part is a fluid medium called plasma, and the second part consists of the cells suspended within that plasma. The plasma is the liquid base of the blood. Its main job is to transport food, carbon dioxide, and nitrogenous wastes in a dissolved form. It also carries many other substances, such as various salts, throughout the body. Oxygen, however, is carried mainly not by the plasma but by the red blood corpuscles, which are the cells floating inside the plasma. Together, the plasma and the suspended cells form a highly efficient transport fluid that keeps the body running smoothly.
+At the heart of this transport system is blood. Blood is a fluid connective tissue, but it is much more than just a liquid. It is a complex mixture that has two main parts. The first part is a fluid medium called plasma, and the second part consists of the cells suspended within that plasma. The plasma is the liquid base of the blood. Its main job is to transport food, carbon dioxide, and nitrogenous wastes in a dissolved form. It also carries many other substances, such as various salts, throughout the body. Oxygen, however, is carried mainly not by the plasma but by the red blood corpuscles, which are the cells floating inside the plasma. Together, the plasma and the suspended cells form a highly efficient transport fluid that keeps the body running smoothly.
 
 ## The Pump: The Human Heart
 

@@ -75,7 +75,7 @@
 
 # Volume of Cone
 
-You may already know how to find the volume of a cuboid or a cylinder. A cone is another common three-dimensional shape that you encounter every day, such as a traffic cone or a party hat. Understanding the volume of a cone is important because it allows us to calculate exactly how much space is inside these pointed objects. This page will explain exactly what a cone is, how to measure its parts, and how to calculate its volume using a simple formula.
+The volume of a cuboid or a cylinder can be found using simple formulas. A cone is another common three-dimensional shape that you encounter every day, such as a traffic cone or a party hat. Understanding the volume of a cone is important because it allows us to calculate exactly how much space is inside these pointed objects. This page will explain exactly what a cone is, how to measure its parts, and how to calculate its volume using a simple formula.
 
 ## What is a Right Circular Cone?
 

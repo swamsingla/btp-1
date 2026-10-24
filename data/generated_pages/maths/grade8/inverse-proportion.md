@@ -79,7 +79,7 @@
 
 # Inverse Proportion
 
-Inverse proportion is a relationship between two quantities where, when one quantity changes by a factor $n$, the other changes by the inverse factor $\frac{1}{n}$. For example, when one is doubled, the other is halved. You may already know about direct proportion, where both quantities change by the same factor. In inverse proportion, the product of the two quantities stays the same. This concept is very useful when solving real-world problems involving time, speed, and work.
+Inverse proportion is a relationship between two quantities where, when one quantity changes by a factor $n$, the other changes by the inverse factor $\frac{1}{n}$. For example, when one is doubled, the other is halved. In direct proportion, both quantities change by the same factor. In inverse proportion, the product of the two quantities stays the same. This concept is very useful when solving real-world problems involving time, speed, and work.
 
 ## The Rule of Inverse Proportion
 

@@ -1,6 +1,6 @@
 # Area of Parallelogram
 
-A parallelogram is a four-sided shape where both pairs of opposite sides run parallel to each other [S1]. You may already know how to find the area of a rectangle, which is a special type of parallelogram. The area of any parallelogram is found by multiplying its base by its height. This rule is very useful in everyday life, such as when you need to measure the size of a slanted garden plot or a piece of cloth that is cut in a slanted shape.
+A parallelogram is a four-sided shape where both pairs of opposite sides run parallel to each other. A rectangle is a special type of parallelogram, and its area is found by multiplying length by width. The area of any parallelogram is found by multiplying its base by its height. This rule is very useful in everyday life, such as when you need to measure the size of a slanted garden plot or a piece of cloth that is cut in a slanted shape.
 
 ## Finding the Base and the Height
 
@@ -12,7 +12,7 @@ The formula for the area of a parallelogram is given by:
 $$ \text{Area} = \text{base} \times \text{height} $$
 This formula means that you take the length of the base and multiply it by the height. The result will give you the area in square units, such as square metres or square centimetres.
 
-This formula agrees with what you know about triangles. A diagonal of a parallelogram divides it into two congruent triangles [S1], so each triangle has half the area of the parallelogram. Each of these triangles has the same base and the same height as the parallelogram. Using the area of a triangle, $\frac{1}{2} \times \text{base} \times \text{height}$, the two triangles together give $2 \times \frac{1}{2} \times \text{base} \times \text{height} = \text{base} \times \text{height}$.
+This formula agrees with the area formula for triangles. A diagonal of a parallelogram divides it into two congruent triangles, so each triangle has half the area of the parallelogram. Each of these triangles has the same base and the same height as the parallelogram. Using the area of a triangle, $\frac{1}{2} \times \text{base} \times \text{height}$, the two triangles together give $2 \times \frac{1}{2} \times \text{base} \times \text{height} = \text{base} \times \text{height}$.
 
 ## Worked Example
 
@@ -29,7 +29,7 @@ $$ \text{height} = \frac{\text{Area}}{\text{base}} = \frac{72}{9} = 8 $$
 So its height is $8$ cm.
 
 ## Key points
-- A parallelogram is a quadrilateral in which both pairs of opposite sides are parallel [S1].
+- A parallelogram is a quadrilateral in which both pairs of opposite sides are parallel.
 - The area of a parallelogram is calculated using the formula: Area = base × height.
 - The base is any one of the four sides of the parallelogram.
 - The height is the perpendicular distance between the base and the opposite side.

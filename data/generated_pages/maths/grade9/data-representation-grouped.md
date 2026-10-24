@@ -83,7 +83,7 @@ When you look at a long list of numbers, it can be hard to see what is happening
 
 ## Bar Graphs
 
-You may already know how to make a bar graph. A bar graph is a picture that shows data using bars of equal width. There are equal gaps between the bars. The bars are drawn on one axis, usually the horizontal axis, and the values are shown on the other axis, usually the vertical axis. The height of each bar depends on the value of the data. For example, if you want to show the monthly expenses of a family, you can draw a bar for each expense, like groceries, rent, or education. The height of the bar shows how much money is spent on that item. Because the bars are separated, it is easy to compare the different expenses.
+A bar graph is a picture that shows data using bars of equal width. There are equal gaps between the bars. The bars are drawn on one axis, usually the horizontal axis, and the values are shown on the other axis, usually the vertical axis. The height of each bar depends on the value of the data. For example, if you want to show the monthly expenses of a family, you can draw a bar for each expense, like groceries, rent, or education. The height of the bar shows how much money is spent on that item. Because the bars are separated, it is easy to compare the different expenses.
 
 ## Histograms
 

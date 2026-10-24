@@ -115,7 +115,7 @@ There are many observable patterns in the physical and chemical properties of el
 
 Likewise, within a group of representative metals (say alkali metals), reactivity increases on moving down the group, whereas within a group of non-metals (say halogens), reactivity decreases down the group.
 
-We know by now that the periodicity is related to electronic configuration. That is, all chemical and physical properties are a manifestation of the electronic configuration of elements. The atomic and ionic radii generally decrease in a period from left to right. As a consequence, the ionization enthalpies generally increase (with some exceptions) and electron gain enthalpies become more negative across a period.
+The periodicity is related to electronic configuration. That is, all chemical and physical properties are a manifestation of the electronic configuration of elements. The atomic and ionic radii generally decrease in a period from left to right. As a consequence, the ionization enthalpies generally increase (with some exceptions) and electron gain enthalpies become more negative across a period.
 
 In other words, the ionization enthalpy of the extreme left element in a period is the least and the electron gain enthalpy of the element on the extreme right is the highest negative (note: noble gases having completely filled shells have rather positive electron gain enthalpy values). This results in high chemical reactivity at the two extremes and the lowest in the centre.
 

@@ -80,7 +80,7 @@
 
 # Argand Plane and Polar Representation
 
-You may already know how to plot points on the Cartesian plane using ordered pairs like $(x, y)$. In Grade 11, we take this idea and use it to understand complex numbers. Every complex number of the form $x + iy$ can be mapped to a unique point $P(x, y)$ in a plane. This geometric representation is extremely useful because it allows us to visualize complex numbers, understand their magnitude, and see how they interact with one another in a two-dimensional space.
+Points can be plotted on the Cartesian plane using ordered pairs like $(x, y)$. In Grade 11, we take this idea and use it to understand complex numbers. Every complex number of the form $x + iy$ can be mapped to a unique point $P(x, y)$ in a plane. This geometric representation is extremely useful because it allows us to visualize complex numbers, understand their magnitude, and see how they interact with one another in a two-dimensional space.
 
 ## The Argand Plane
 

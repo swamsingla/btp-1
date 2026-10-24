@@ -93,11 +93,11 @@
 
 # Negative and Zero Exponents
 
-Earlier in this chapter you learned about powers and exponents. You know that $5^4$ means 5 multiplied by itself 4 times, which equals 625. You also know how to use the laws of exponents to multiply and divide powers when the exponents are counting numbers. However, what happens when you need to divide a smaller power by a larger power, or when you divide a number by itself? This page explores the answers to these questions, introducing you to zero and negative exponents.
+Powers and exponents describe repeated multiplication. For example, $5^4$ means 5 multiplied by itself 4 times, which equals 625. The laws of exponents can be used to multiply and divide powers when the exponents are counting numbers. However, what happens when you need to divide a smaller power by a larger power, or when you divide a number by itself? This page explores the answers to these questions, introducing you to zero and negative exponents.
 
 ## The Rule for Zero Exponents
 
-You already know that $x^a \times x^b = x^{a+b}$ and $x^a \div x^b = x^{a-b}$. But what happens when the exponents are equal? If you divide $2^4$ by $2^4$, you get 1, because the top and bottom cancel out. Using the law of exponents, $2^4 \div 2^4 = 2^{4-4} = 2^0$. This means that $2^0$ must equal 1. This rule holds true for any non-zero base $x$ and any counting number $a$, so $x^a \div x^a = x^0 = 1$, where $x \neq 0$.
+The laws of exponents say that $x^a \times x^b = x^{a+b}$ and $x^a \div x^b = x^{a-b}$. But what happens when the exponents are equal? If you divide $2^4$ by $2^4$, you get 1, because the top and bottom cancel out. Using the law of exponents, $2^4 \div 2^4 = 2^{4-4} = 2^0$. This means that $2^0$ must equal 1. This rule holds true for any non-zero base $x$ and any counting number $a$, so $x^a \div x^a = x^0 = 1$, where $x \neq 0$.
 
 ## The Rule for Negative Exponents
 

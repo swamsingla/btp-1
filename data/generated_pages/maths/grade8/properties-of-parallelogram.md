@@ -87,7 +87,7 @@
 
 # Properties of Parallelogram
 
-You may already know what a rectangle is, but have you ever tried drawing a four-sided shape where opposite sides are parallel, but the corners are not right angles? This shape is called a parallelogram. It is a very important type of quadrilateral because it includes rectangles as a special case. Understanding its properties helps you find unknown angles and sides in geometry problems.
+A rectangle has opposite sides that are parallel and all corners that are right angles, but have you ever tried drawing a four-sided shape where opposite sides are parallel, but the corners are not right angles? This shape is called a parallelogram. It is a very important type of quadrilateral because it includes rectangles as a special case. Understanding its properties helps you find unknown angles and sides in geometry problems.
 
 ## What is a Parallelogram?
 

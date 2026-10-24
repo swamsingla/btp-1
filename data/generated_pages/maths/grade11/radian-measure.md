@@ -90,7 +90,7 @@
 
 # Radian Measure
 
-An angle is a measure of rotation of a given ray about its initial point, and there are several units for measuring it. While you may already know how to measure angles with a protractor in degrees, there is another unit called the radian measure, which is essential in advanced mathematics because it connects the geometry of a circle directly to the length of an arc. A radian is defined by the radius of the circle, making it a natural unit for measuring rotation and length.
+An angle is a measure of rotation of a given ray about its initial point, and there are several units for measuring it. Angles can be measured with a protractor in degrees, but there is another unit called the radian measure, which is essential in advanced mathematics because it connects the geometry of a circle directly to the length of an arc. A radian is defined by the radius of the circle, making it a natural unit for measuring rotation and length.
 
 ## The Unit Circle and Real Numbers
 

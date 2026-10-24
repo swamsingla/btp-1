@@ -109,7 +109,7 @@
 
 # Endocrine System
 
-The human body needs to coordinate its activities so that it can respond to the world around it. You may already know about the nervous system, which uses electrical signals to send messages quickly. However, the body also needs a slower, wider method to control and coordinate different organs. The endocrine system is a second way of control and coordination in our body, using chemical signals called hormones. These hormones are secreted by glands and travel through the blood to reach specific target organs. Understanding how this system works is important because it controls everything from how tall you grow to how your body handles stress.
+The human body needs to coordinate its activities so that it can respond to the world around it. The nervous system uses electrical signals to send messages quickly. However, the body also needs a slower, wider method to control and coordinate different organs. The endocrine system is a second way of control and coordination in our body, using chemical signals called hormones. These hormones are secreted by glands and travel through the blood to reach specific target organs. Understanding how this system works is important because it controls everything from how tall you grow to how your body handles stress.
 
 ## Hormones and the Body's Response to Danger
 

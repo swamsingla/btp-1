@@ -108,7 +108,7 @@ You can check the answer by multiplying it by the divisor: $3x \times (4x^2 - 2x
 
 ## Dividing a Polynomial by Another Polynomial
 
-When the divisor has more than one term, you can use the long division method, which is very similar to the long division you learned with numbers. First write both polynomials with their terms in decreasing powers of $x$. Then repeat these steps: divide the first term of the dividend by the first term of the divisor, multiply the result by the divisor, and subtract it from the dividend. Continue with what is left until the remainder is $0$ or has a lower power of $x$ than the divisor.
+When the divisor has more than one term, you can use the long division method, which is very similar to long division with numbers. First write both polynomials with their terms in decreasing powers of $x$. Then repeat these steps: divide the first term of the dividend by the first term of the divisor, multiply the result by the divisor, and subtract it from the dividend. Continue with what is left until the remainder is $0$ or has a lower power of $x$ than the divisor.
 
 For instance, let us divide $x^2 + 5x + 6$ by $x + 2$.
 - Divide $x^2$ by $x$ to get $x$.

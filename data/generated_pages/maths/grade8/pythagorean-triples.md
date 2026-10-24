@@ -90,7 +90,7 @@
 
 # Pythagorean Triples
 
-Pythagorean triples are sets of three positive integers $(a, b, c)$ that satisfy the equation $a^2 + b^2 = c^2$. These sets are incredibly useful because they represent the exact side lengths of a right-angled triangle. You already know how to find the length of the longest side of a right triangle using the Pythagorean theorem. Pythagorean triples simply give you a shortcut: instead of calculating square roots, you can instantly identify the side lengths if they happen to be whole numbers. This page explains what these triples are, how to find them, and how they led to a famous problem in mathematics.
+Pythagorean triples are sets of three positive integers $(a, b, c)$ that satisfy the equation $a^2 + b^2 = c^2$. These sets are incredibly useful because they represent the exact side lengths of a right-angled triangle. The length of the longest side of a right triangle can be found using the Pythagorean theorem. Pythagorean triples simply give you a shortcut: instead of calculating square roots, you can instantly identify the side lengths if they happen to be whole numbers. This page explains what these triples are, how to find them, and how they led to a famous problem in mathematics.
 
 ## What Are Baudhāyana Triples?
 

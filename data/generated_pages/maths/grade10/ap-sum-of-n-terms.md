@@ -67,7 +67,7 @@
 
 # Sum of First $n$ Terms of an AP
 
-An arithmetic progression, or AP, is a sequence of numbers where the difference between consecutive terms is always the same. This constant difference is called the common difference, and the first term is simply the starting value. While you might already know how to find any specific term in an AP, adding up a long list of these terms one by one can be incredibly tedious and time-consuming. The sum of the first $n$ terms of an AP, denoted as $S_n$, gives us a powerful shortcut to find the total of any such sequence without having to write out every single number.
+An arithmetic progression, or AP, is a sequence of numbers where the difference between consecutive terms is always the same. This constant difference is called the common difference, and the first term is simply the starting value. Any specific term in an AP can be found easily, but adding up a long list of these terms one by one can be incredibly tedious and time-consuming. The sum of the first $n$ terms of an AP, denoted as $S_n$, gives us a powerful shortcut to find the total of any such sequence without having to write out every single number.
 
 ## The Story of Gauss
 

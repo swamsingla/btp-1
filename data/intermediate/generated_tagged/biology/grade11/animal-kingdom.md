@@ -1,0 +1,29 @@
+# Animal Kingdom
+
+The Animal Kingdom is a vast and diverse group of life that includes everything from microscopic sponges to massive blue whales. To understand this kingdom, we must look at the fundamental characteristics that unite all animals: they are multicellular, eukaryotic, and heterotrophic, meaning they do not make their own food. Instead, they rely directly or indirectly on plants for energy. Animals digest their food in an internal cavity, store their food reserves as glycogen or fat, and generally follow a definite growth pattern, developing into adults with a specific shape and size. Most animals are also capable of locomotion and possess elaborate sensory and neuromotor mechanisms to interact with their environment [S1].
+
+## Phylum Porifera to Phylum Chordata
+
+The Animal Kingdom is divided into various phyla based on fundamental features such as the level of organization, symmetry, and the presence of a coelom. Starting from the simplest forms, the phylum Porifera exhibits a cellular level of organization and lacks true tissues. Their bodies are characterized by pores and canals in the walls. Moving to more complex forms, the phylum Coelenterata, also known as Cnidaria, shows a tissue level of organization and radial symmetry. A distinctive feature of this phylum is the presence of cnidoblasts [S2, S3].
+
+The phylum Ctenophora also displays tissue-level organization and radial symmetry, but it is unique for possessing comb plates used for locomotion. The phylum Platyhelminthes represents the organ and organ-system level of organization, with bilateral symmetry and a flat body often featuring suckers. The phylum Aschelminthes includes organisms that are often worm-shaped and elongated, possessing an organ-system level of organization and a pseudo coelomate body cavity. The phylum Annelida is characterized by body segmentation resembling rings, bilateral symmetry, and a true coelomate structure. The phylum Arthropoda is highly advanced, featuring an organ-system level of organization, bilateral symmetry, and a coelomate body cavity. A defining trait of arthropods is their exoskeleton made of cuticle and their jointed appendages [S2].
+
+The phylum Mollusca also has an organ-system level of organization and bilateral symmetry, but unlike arthropods, they typically possess an external shell and lack body segmentation. The phylum Echinodermata exhibits an organ-system level of organization and radial symmetry, which can be either radial or bilateral depending on the stage of development. They are distinguished by their water vascular system and radial symmetry. The phylum Hemichordata is worm-like and possesses a proboscis, collar, and trunk. Finally, the phylum Chordata is the most complex, featuring an organ-system level of organization, bilateral symmetry, a true coelomate body cavity, and a segmented body. The defining features of chordates include the presence of a notochord, a dorsal hollow nerve cord, and gill slits, often accompanied by limbs or fins [S2].
+
+## Class Mammalia
+
+Within the phylum Chordata, the class Mammalia includes some of the most well-known and diverse animals. Mammals are found in a wide variety of habitats, including polar ice caps, deserts, mountains, forests, grasslands, and dark caves. Some have even adapted to fly or live in water. The most unique characteristic of mammals is the presence of milk-producing glands, known as mammary glands, which nourish their young. They typically have two pairs of limbs, adapted for various forms of locomotion such as walking, running, climbing, burrowing, swimming, or flying. The skin of mammals is unique in possessing hair, and they have external ears or pinnae. Different types of teeth are present in the jaw, and the heart is four-chambered. Mammals are homoiothermous, meaning they maintain a constant body temperature, and they respire through lungs. The sexes are separate, and fertilization is internal. Most mammals are viviparous, meaning they give birth to live young, with few exceptions, and development is direct [S2].
+
+## Worked Example
+
+Let us apply the rule of classification based on the number of common characteristics to a real-world scenario. Imagine a student is given a new organism to classify. The student observes that the organism has a segmented body, jointed appendages, and an exoskeleton. According to the broad classification of the Animal Kingdom, this organism belongs to the phylum Arthropoda. Now, consider a second organism that is warm-blooded, has hair, and possesses mammary glands. This organism falls under the class Mammalia within the phylum Chordata. This illustrates how the number of shared characteristics decreases as we move from lower taxonomic categories like species to higher categories like kingdom, making the relationship between taxa more complex at higher levels [S3].
+
+## Key points
+
+- The Animal Kingdom comprises multicellular, eukaryotic, heterotrophic organisms that lack cell walls and digest food internally.
+- Animals are classified into phyla based on fundamental features such as level of organization, symmetry, and presence of a coelom.
+- Porifera to Chordata represent a progression from cellular to organ-system levels of organization, with increasing complexity in symmetry and body cavity structure.
+- Arthropoda is characterized by an exoskeleton, jointed appendages, and bilateral symmetry.
+- Mammalia is distinguished by mammary glands, hair, a four-chambered heart, and being homoiothermous.
+
+<!-- TERMS: heterotrophic, eukaryotic, multicellular, coelom, symmetry, bilateral, radial, notochord, dorsal hollow nerve cord, mammary glands, homoiothermous, viviparous, exoskeleton, jointed appendages, cnidoblasts, comb plates, suckers, pseudo coelomate, organ-system, cellular, tissue, organ, segmentation -->

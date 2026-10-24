@@ -107,7 +107,7 @@ Heat and temperature are two ideas we use every day when we talk about how hot o
 
 A reliable measure of hotness (or coldness) of a body is its temperature. A hotter body has a higher temperature than a colder body. The difference in temperature between the two bodies tells us how hot a body is in comparison to another body. 
 
-You may already know how to measure temperature using a thermometer. A device that measures temperature is called a thermometer. There are two main kinds of thermometers that you might see. Clinical thermometers are used to measure human body temperatures. Laboratory thermometers are used for many other purposes, such as checking the temperature of water in a beaker during a science experiment.
+Temperature is measured using a thermometer. A device that measures temperature is called a thermometer. There are two main kinds of thermometers that you might see. Clinical thermometers are used to measure human body temperatures. Laboratory thermometers are used for many other purposes, such as checking the temperature of water in a beaker during a science experiment.
 
 ## How Thermometers Work
 
