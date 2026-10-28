@@ -154,4 +154,3 @@ The 12 NADPH are produced in the light reactions, together with the oxygen relea
 *   The overall equation is $6 \mathrm{CO_2} + 12 \mathrm{H_2O} \xrightarrow {\text{Light}} \mathrm{C_6H_{12}O_6} + 6 \mathrm{H_2O} + 6 \mathrm{O_2}$.
 *   Chlorophyll a is the chief pigment, while accessory pigments broaden the range of usable light.
 *   The oxygen released comes from water, not from carbon dioxide.
-*   The oxygen released during photosynthesis originates from water, not carbon dioxide.

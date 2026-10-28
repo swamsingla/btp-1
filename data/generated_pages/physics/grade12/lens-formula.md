@@ -129,6 +129,24 @@ Finally, we calculate the power of the lens in dioptres:
 $$ P = \frac {1}{f} = \frac {1}{0. 2 0 \, \mathrm{m}} = 5 \, \mathrm{D} $$
 The power of the lens is $5 \, \mathrm{D}$.
 
+## A Second Worked Example: Lens-Maker's Formula and Lenses in Contact
+
+First, a double convex lens made of glass of refractive index $n_2 = 1.5$ is used in air, so $n_1 = 1$. Its two surfaces have the same radius of curvature, $20 \, \mathrm{cm}$. By the sign convention, $R_1 = +20 \, \mathrm{cm}$ for the first surface (its centre of curvature lies on the right) and $R_2 = -20 \, \mathrm{cm}$ for the second surface (its centre of curvature lies on the left). The lens-maker's formula gives
+
+$$
+\frac{1}{f} = \left(1.5 - 1\right)\left(\frac{1}{20} - \frac{1}{-20}\right) = 0.5 \times \frac{2}{20} = 0.05 \, \mathrm{cm^{-1}}
+$$
+
+so $f = +20 \, \mathrm{cm}$, which is positive, as it must be for a convex lens. Its power is $P = \frac{100}{20} = +5 \, \mathrm{D}$.
+
+Second, a convex lens of focal length $f_1 = +30 \, \mathrm{cm}$ is placed in contact with a concave lens of focal length $f_2 = -20 \, \mathrm{cm}$. The combination has
+
+$$
+\frac{1}{f} = \frac{1}{f_1} + \frac{1}{f_2} = \frac{1}{30} - \frac{1}{20} = \frac{2 - 3}{60} = -\frac{1}{60}
+$$
+
+so $f = -60 \, \mathrm{cm}$, and the combination behaves as a diverging lens. The same result follows from the powers: $P_1 = \frac{100}{30} = +3.33 \, \mathrm{D}$ and $P_2 = \frac{100}{-20} = -5 \, \mathrm{D}$, so $P = P_1 + P_2 = -1.67 \, \mathrm{D}$, and $f = \frac{100}{-1.67} \approx -60 \, \mathrm{cm}$.
+
 ## Key points
 
 *   The thin lens formula relates the object-distance $(u)$, image-distance $(v)$, and focal length $(f)$ of a spherical lens as $\frac {1}{v} - \frac {1}{u} = \frac {1}{f}$.
@@ -137,3 +155,4 @@ The power of the lens is $5 \, \mathrm{D}$.
 *   The power of a lens is the reciprocal of its focal length, $P = \frac {1}{f}$, measured in dioptres (D).
 *   The lens formula is valid for any thin spherical lens, convex or concave, provided the New Cartesian Sign Convention is applied.
 *   For two thin lenses in contact, $P = P_1 + P_2$ and $m = m_1 m_2$.
+*   The lens-maker's formula $\frac{1}{f} = \left(\frac{n_2}{n_1} - 1\right)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)$ gives the focal length from the shape and the material of the lens.

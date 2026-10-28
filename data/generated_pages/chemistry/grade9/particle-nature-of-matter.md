@@ -151,8 +151,32 @@ Particles of matter also attract each other. The strength of this force of attra
 
 You can see this force in everyday objects. Take an iron nail, a piece of chalk, and a rubber band. If you try to break them by hammering, cutting, or stretching, the iron nail is the hardest to break. This means the particles in the iron nail are held together with the greatest force. If you take some water in a container and try to cut the surface with your fingers, you will not be able to cut it. The surface remains together because there is a force of attraction between the water particles.
 
+## Measuring Temperature: the Kelvin Scale
+Because the speed of the particles depends on temperature, scientists need a scale on which temperature is measured the same way everywhere. The SI unit of temperature is the kelvin, written K (without a degree sign). A temperature in degrees Celsius is changed to kelvin by adding $273$:
+
+$$
+T\,(\text{K}) = t\,(^\circ\text{C}) + 273
+$$
+
+So water freezes at $0\,^\circ\text{C} = 273\ \text{K}$ and boils at $100\,^\circ\text{C} = 373\ \text{K}$, and a room at $25\,^\circ\text{C}$ is at $298\ \text{K}$. A difference of one kelvin is the same size as a difference of one degree Celsius.
+
+## Changes of State and Latent Heat
+When ice is heated, its temperature rises until it reaches $273\ \text{K}$. There the ice starts to melt, and the temperature stays at $273\ \text{K}$ until all the ice has become water, even though heat is still being supplied. The heat is not raising the temperature. It is being used to pull the particles away from their fixed positions, against the force of attraction between them. This heat energy seems hidden, so it is called latent heat, and "latent" means hidden. The amount of heat needed to change $1\ \text{kg}$ of a solid into a liquid at its melting point is called the latent heat of fusion.
+
+The same happens when water boils. At $373\ \text{K}$ the temperature stays constant while the liquid changes into vapour. The heat needed to change $1\ \text{kg}$ of a liquid into a gas at its boiling point is called the latent heat of vaporisation. For this reason, the particles in steam at $373\ \text{K}$ carry more energy than the particles in water at the same temperature, and steam causes more severe burns than boiling water. When the changes are reversed, by condensation or freezing, this energy is given back.
+
+## Evaporation and Cooling
+A liquid does not have to boil to turn into vapour. At every temperature, some particles at the surface of a liquid have enough kinetic energy to overcome the attraction of the other particles and escape into the air. This is evaporation. It happens faster when the surface area is larger, when the temperature is higher, when there is less water vapour already in the air (lower humidity), and when the air is moving, because the wind carries the escaping particles away.
+
+The particles that escape are the ones with the most energy, so the particles left behind have less energy and the liquid cools. This is why we feel cool when sweat evaporates from the skin, why water kept in an earthen pot stays cooler than the air outside, and why wet clothes dry faster on a windy, sunny day.
+
 ## Worked example
 Imagine you have $500 \text{ mL}$ of water and add $10 \text{ mL}$ of blue ink to it. The ink particles move through the water and spread out until the $510 \text{ mL}$ of liquid is a uniform blue colour. The ink is now about $10/510$, or roughly $2\%$, of the liquid. If you then take $10 \text{ mL}$ of this solution, it holds only about $0.2 \text{ mL}$ of ink. Add it to $490 \text{ mL}$ of clear water and the $500 \text{ mL}$ now contains about $0.2/500 = 0.04\%$ ink, which is about $50$ times weaker. The colour is much lighter, but it is still visible. A colour can only be seen if some ink particles are present, so even this tiny amount of ink must contain a very large number of particles. This shows that the particles of ink are extremely small.
+
+## A Second Worked Example: Temperature and Latent Heat
+Normal human body temperature is $37\,^\circ\text{C}$, which is $37 + 273 = 310\ \text{K}$. A liquid at $350\ \text{K}$ is at $350 - 273 = 77\,^\circ\text{C}$, which is below the boiling point of water.
+
+The latent heat of fusion of ice is about $3.34 \times 10^{5}\ \text{J}$ per kg. To melt $2\ \text{kg}$ of ice at $273\ \text{K}$ into water at the same temperature, the heat needed is $2 \times 3.34 \times 10^{5} = 6.68 \times 10^{5}\ \text{J}$. The temperature of the ice and water stays at $273\ \text{K}$ during this melting.
 
 ## Key points
 - Matter is made of tiny particles, and there is space between them.
@@ -160,3 +184,6 @@ Imagine you have $500 \text{ mL}$ of water and add $10 \text{ mL}$ of blue ink t
 - The intermixing of particles of two different types of matter on their own is called diffusion, and it becomes faster at higher temperatures.
 - Particles of matter attract each other, and the strength of this force of attraction varies from one kind of matter to another.
 - Particles are so small that just a few crystals can colour a large volume of water, and smells can be detected even after many dilutions.
+- The SI unit of temperature is the kelvin: $T\,(\text{K}) = t\,(^\circ\text{C}) + 273$, so water freezes at $273\ \text{K}$ and boils at $373\ \text{K}$.
+- During melting and boiling the temperature stays constant, because the heat supplied (latent heat) is used to overcome the attraction between particles.
+- Evaporation happens at every temperature and is faster for a larger surface area, higher temperature, lower humidity and moving air; it cools the liquid that remains.

@@ -156,6 +156,22 @@ While dealing with the reflection of light by spherical mirrors, we shall follow
 
 These sign conventions are applied to obtain the mirror formula and solve related numerical problems.
 
+## The Mirror Formula and Magnification
+
+The mirror formula connects the object distance $u$, the image distance $v$ and the focal length $f$ of a spherical mirror:
+
+$$
+\frac{1}{v} + \frac{1}{u} = \frac{1}{f}
+$$
+
+It is valid for both concave and convex mirrors, provided every distance is put in with its sign from the New Cartesian Sign Convention. The magnification $m$ is the ratio of the height of the image $h'$ to the height of the object $h$, and it is also given by the distances:
+
+$$
+m = \frac{h'}{h} = -\frac{v}{u}
+$$
+
+The sign of $m$ tells us the nature of the image. A negative $m$ means the image is real and inverted, and a positive $m$ means it is virtual and erect. If the size of $m$ is greater than $1$ the image is enlarged, and if it is less than $1$ the image is diminished.
+
 ## Worked example
 
 Let us apply the New Cartesian Sign Convention to a practical problem involving a concave mirror. 
@@ -174,6 +190,24 @@ so $f = -\frac{150}{8} = -18.75$ cm. The focal length is negative, as it must be
 
 The magnification is $m = -\frac{v}{u} = -\frac{-30}{-50} = -0.6$. The negative sign shows that the image is real and inverted, and since 0.6 is less than 1, the image is smaller than the toy car.
 
+## A Second Worked Example: Concave and Convex Mirrors
+
+A concave mirror has a focal length of $20$ cm and an object is placed $30$ cm in front of it. Then $f = -20$ cm and $u = -30$ cm, and the mirror formula gives
+
+$$
+\frac{1}{v} = \frac{1}{f} - \frac{1}{u} = -\frac{1}{20} + \frac{1}{30} = \frac{-3 + 2}{60} = -\frac{1}{60}
+$$
+
+so $v = -60$ cm. The image is $60$ cm in front of the mirror. The magnification is $m = -\frac{v}{u} = -\frac{-60}{-30} = -2$, so the image is real, inverted and twice as large as the object. This agrees with the ray diagram: the object lies between the focus ($20$ cm) and the centre of curvature ($40$ cm), so the image lies beyond the centre of curvature.
+
+Now take a convex mirror of focal length $15$ cm, with the same object $30$ cm in front. For a convex mirror $f = +15$ cm, and $u = -30$ cm, so
+
+$$
+\frac{1}{v} = \frac{1}{15} + \frac{1}{30} = \frac{2 + 1}{30} = \frac{1}{10}
+$$
+
+so $v = +10$ cm. The image is $10$ cm behind the mirror. The magnification is $m = -\frac{10}{-30} = +\frac{1}{3}$, so the image is virtual, erect and one-third the size of the object. A convex mirror always gives an image of this kind, which is why it is used as a rear-view mirror: it shows a wide view of objects that look smaller.
+
 ## Key points
 
 *   A spherical mirror with a reflecting surface that curves inwards is called a concave mirror, while one that curves outwards is called a convex mirror.
@@ -182,3 +216,5 @@ The magnification is $m = -\frac{v}{u} = -\frac{-30}{-50} = -0.6$. The negative 
 *   A straight line passing through the pole and the centre of curvature is called the principal axis.
 *   The New Cartesian Sign Convention is used to measure distances parallel and perpendicular to the principal axis, taking the pole as the origin.
 *   Ray diagrams use specific rules, such as a ray parallel to the principal axis reflecting through the principal focus of a concave mirror.
+*   The mirror formula is $\frac{1}{v} + \frac{1}{u} = \frac{1}{f}$, and the magnification is $m = \frac{h'}{h} = -\frac{v}{u}$.
+*   A negative magnification means a real, inverted image; a positive magnification means a virtual, erect image. A convex mirror always forms a virtual, erect, diminished image.

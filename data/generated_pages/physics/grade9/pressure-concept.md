@@ -110,6 +110,28 @@ All liquids and gases are fluids. A solid exerts pressure on a surface due to it
 
 The air around the earth is also a fluid. The weight of the air above us presses on every surface, which is called atmospheric pressure. At sea level it is about $1.01 \times 10^{5} \, \text{Pa}$, or roughly $100\,000 \, \text{N}$ on every square metre. We do not feel it because the fluids inside our bodies push outwards with the same pressure.
 
+## Pressure Depends on Depth
+
+The pressure in a liquid is not the same everywhere: it increases with depth. Take a point at depth $h$ below the surface of a liquid of density $\rho$, and imagine a small horizontal area $A$ there. The liquid directly above this area is a column of volume $A h$, so its mass is $\rho A h$ and its weight is $\rho A h g$. This weight presses on the area, so the pressure is the weight divided by the area:
+
+$$
+P = \frac{\rho A h g}{A} = h \rho g
+$$
+
+The pressure at a point therefore depends only on the depth $h$, the density $\rho$ of the liquid and the acceleration due to gravity $g$. It does not depend on the shape of the container. At the same depth in the same liquid the pressure is the same in every direction, and for a liquid in an open container the total pressure is $h \rho g$ plus the atmospheric pressure on its surface.
+
+This explains why the wall of a dam is made much thicker at the bottom than at the top, why a deep-sea diver needs a strong suit, and why your ears feel the pressure when you dive to the bottom of a swimming pool.
+
+## A Second Worked Example: Pressure Under Water
+
+A diver is at a depth of $20 \, \text{m}$ in sea water of density $1030 \, \text{kg m}^{-3}$. Take $g = 9.8 \, \text{m s}^{-2}$. The pressure due to the water alone is
+
+$$
+P = h \rho g = 20 \times 1030 \times 9.8 = 2.02 \times 10^{5} \, \text{Pa}
+$$
+
+The total pressure on the diver also includes the atmospheric pressure of about $1.01 \times 10^{5} \, \text{Pa}$ pressing on the surface of the sea, so it is about $2.02 \times 10^{5} + 1.01 \times 10^{5} = 3.03 \times 10^{5} \, \text{Pa}$, which is about three times the pressure at the surface. At half the depth, $10 \, \text{m}$, the pressure due to the water is half as much, $1.01 \times 10^{5} \, \text{Pa}$, because $P$ is directly proportional to $h$.
+
 ## Key points
 
 - Thrust is the force acting perpendicular to a surface, and pressure is the thrust on unit area.
@@ -117,3 +139,4 @@ The air around the earth is also a fluid. The weight of the air above us presses
 - For the same force, a smaller area gives a larger pressure and a larger area gives a smaller pressure.
 - Liquids and gases are fluids, and they exert pressure on the base and walls of their container.
 - Pressure applied to a confined fluid is transmitted undiminished in all directions.
+- The pressure at depth $h$ in a liquid of density $\rho$ is $P = h \rho g$; it increases with depth and does not depend on the shape of the container.

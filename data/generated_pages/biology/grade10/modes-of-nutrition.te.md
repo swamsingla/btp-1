@@ -106,7 +106,7 @@
 
 కిరణజన్య సంయోగక్రియ కోసం రసాయన సమీకరణం:
 $$
-6 \mathrm{CO} _ {2} + 1 2 \mathrm{H} _ {2} \mathrm{O} \xrightarrow [ \text{Sunlight} ]{\text{Chlorophyll}} \mathrm{C} _ {6} \mathrm{H} _ {1 2} \mathrm{O} _ {6} + 6 \mathrm{O} _ {2} + 6 \mathrm{H} _ {2} \mathrm{O} (\text{Glucose})
+6 \mathrm{CO} _ {2} + 1 2 \mathrm{H} _ {2} \mathrm{O} \xrightarrow [ \text{సూర్యరశ్మి} ]{\text{క్లోరోఫిల్}} \mathrm{C} _ {6} \mathrm{H} _ {1 2} \mathrm{O} _ {6} + 6 \mathrm{O} _ {2} + 6 \mathrm{H} _ {2} \mathrm{O} (\text{గ్లూకోజ్})
 $$
 
 కిరణజన్య సంయోగక్రియ ప్రక్రియలో వాస్తవానికి ఏమి జరుగుతుందో ఇప్పుడు చూద్దాం. ఈ ప్రక్రియలో కింది సంఘటనలు జరుగుతాయి:

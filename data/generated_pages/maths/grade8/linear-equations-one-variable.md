@@ -106,11 +106,25 @@ The easiest way to move a term from one side of the equation to the other is by 
 
 ## Solving the Equation
 
-Once all the unknown terms are on one side, we simply isolate the variable. If the variable has a number multiplied by it, we divide both sides by that number. If the variable has a number added to it, we subtract that number from both sides. Let us look at an example. Consider the equation $11y + (-5) = 61$. To retain only the unknown term $11y$ on one side, we need to remove the term $-5$. We can do this by adding $5$ to both sides. The equation becomes $11y = 66$. We can directly find the value of $y$ by dividing both sides by $11$, which gives $y = 6$.
+Once all the unknown terms are on one side, we simply isolate the variable. If the variable has a number multiplied by it, we divide both sides by that number. If the variable has a number added to it, we subtract that number from both sides. Let us look at an example with the unknown on both sides. Consider the equation $9a - 7 = 4a + 18$. First we move the term $4a$ to the Left Hand Side by subtracting $4a$ from both sides, which gives $5a - 7 = 18$. Next we move the number $-7$ to the Right Hand Side by adding $7$ to both sides, which gives $5a = 25$. Finally we divide both sides by $5$, which gives $a = 5$.
 
 ## Checking Your Solution
 
-After finding the value of the unknown, it is always a good practice to check your answer. You do this by substituting the value back into the original equation. If the Left Hand Side equals the Right Hand Side, your answer is correct. Let us check the previous example. We substitute $y = 6$ back into the original equation: $11(6) + (-5) = 66 - 5 = 61$, which is the same as the Right Hand Side. This confirms that $y = 6$ is the correct solution.
+After finding the value of the unknown, it is always a good practice to check your answer. You do this by substituting the value back into the original equation. If the Left Hand Side equals the Right Hand Side, your answer is correct. Let us check the previous example. We substitute $a = 5$ back into the original equation: the Left Hand Side is $9(5) - 7 = 45 - 7 = 38$ and the Right Hand Side is $4(5) + 18 = 20 + 18 = 38$. Both sides are equal, which confirms that $a = 5$ is the correct solution.
+
+## Equations with Brackets and Fractions
+
+Many equations do not look linear at first, but they become linear once we remove the brackets or the fractions. To remove brackets, we multiply each term inside the bracket by the number outside. Consider $3(x + 4) = 2(x + 9)$. Multiplying out gives $3x + 12 = 2x + 18$. Subtracting $2x$ from both sides gives $x + 12 = 18$, and subtracting $12$ from both sides gives $x = 6$. Check: $3(6 + 4) = 30$ and $2(6 + 9) = 30$.
+
+To remove fractions, we multiply both sides by the least common multiple (LCM) of all the denominators. Consider $\frac{x}{3} + 2 = \frac{x}{2} - 1$. The LCM of $3$ and $2$ is $6$, so we multiply every term by $6$: $2x + 12 = 3x - 6$. Moving the terms gives $12 + 6 = 3x - 2x$, so $x = 18$. Check: $\frac{18}{3} + 2 = 8$ and $\frac{18}{2} - 1 = 8$.
+
+## Forming Equations from Word Problems
+
+Linear equations are most useful when a problem is given in words. The steps are to choose a letter for the unknown, write the facts of the problem as an equation, solve it, and check the answer against the words of the problem.
+
+Example 1: the sum of three consecutive numbers is $87$. Find the numbers. Let the smallest number be $n$. The three numbers are $n$, $n + 1$ and $n + 2$, so $n + (n + 1) + (n + 2) = 87$. This gives $3n + 3 = 87$, so $3n = 84$ and $n = 28$. The numbers are $28$, $29$ and $30$, and their sum is $87$.
+
+Example 2: Ravi is $4$ years older than twice Meena's age, and the sum of their ages is $31$ years. Let Meena's age be $m$ years. Then Ravi's age is $(2m + 4)$ years, so $m + (2m + 4) = 31$. This gives $3m = 27$ and $m = 9$. Meena is $9$ years old and Ravi is $2(9) + 4 = 22$ years old. Check: $9 + 22 = 31$.
 
 ## Worked example
 
@@ -122,4 +136,6 @@ Let us apply the systematic method to solve the equation $5x + 12 = 3x + 20$. To
 *   When an equation has variables on both sides, bring all unknown terms to one side before isolating the variable.
 *   The rule of transposition allows us to move a term across the equals sign by changing its sign.
 *   The solution of a linear equation is not affected when the same number is added to or subtracted from both sides, or when both sides are multiplied or divided by the same non-zero number.
+*   Equations with brackets are solved by multiplying out the brackets first; equations with fractions are solved by multiplying both sides by the LCM of the denominators.
+*   To solve a word problem, choose a letter for the unknown, write an equation from the facts, solve it, and check the answer against the problem.
 *   Always check your solution by substituting the value back into the original equation to ensure the LHS equals the RHS.

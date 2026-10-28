@@ -117,9 +117,29 @@ To observe the tiny structures inside a cell, scientists use microscopes. A stan
 
 Cells differ in size, shape, and structure. Plant and animal cells also have some differences. Understanding these differences helps us learn how these organisms function differently. For example, plant cells have a cell wall and chloroplasts, which allow them to make their own food through photosynthesis. Animal cells do not have chloroplasts, so they must obtain food from other sources.
 
+## How Big Is a Cell?
+
+Most cells are too small to see without a microscope, so their size is measured in micrometres. One micrometre ($1\ \mu\text{m}$) is one-millionth of a metre, that is, $1\ \mu\text{m} = 10^{-6}\ \text{m}$, so there are $1000\ \mu\text{m}$ in one millimetre. A bacterium is only about $1$ to $5\ \mu\text{m}$ long, a human red blood cell is about $7\ \mu\text{m}$ across, and a typical plant or animal cell measures $10$ to $100\ \mu\text{m}$. Some cells are much larger: a nerve cell can be more than a metre long, although it is very thin, and the egg of an ostrich is the largest single cell known.
+
+Cell size is limited by how fast materials can enter and leave. Food and oxygen come in, and wastes go out, through the surface of the cell, while the whole volume of the cell needs them. Imagine a cube-shaped cell of side $1$ unit. Its surface area is $6 \times 1^2 = 6$ and its volume is $1^3 = 1$, so the surface area per unit volume is $6$. If the side doubles to $2$ units, the surface area is $6 \times 2^2 = 24$ and the volume is $2^3 = 8$, so the surface area per unit volume falls to $3$. A bigger cell therefore has less surface for each part of its volume, which is why most cells stay small.
+
+## Prokaryotic and Eukaryotic Cells
+
+Cells fall into two broad types. Prokaryotic cells, such as bacteria, have no true nucleus: their genetic material lies in an open region called the nucleoid, and they have no membrane-bound organelles. They are small, usually $1$ to $10\ \mu\text{m}$. Eukaryotic cells, found in plants, animals, fungi and protists, have a true nucleus enclosed by a nuclear membrane, and they have membrane-bound organelles such as mitochondria. They are larger, usually $10$ to $100\ \mu\text{m}$. Both types have a cell membrane, cytoplasm and ribosomes.
+
 ## Worked Example
 
 Let us apply the idea of cell specialisation to a real-world situation. Imagine a multicellular organism, like a human, trying to digest a piece of bread. The digestive system is made up of different types of cells. Muscle cells in the food pipe are thin, flexible, and spindle-shaped. They contract and relax in a wave-like manner, pushing the food down to the stomach. Other cells in the stomach produce digestive juices and acid to break down the food. All these cells work together to make digestion possible. If one type of cell stopped working, digestion would be disturbed.
+
+## A Second Worked Example: Magnification
+
+The magnification of a drawing or a micrograph is the size of the image divided by the actual size of the cell:
+
+$$
+\text{Magnification} = \frac{\text{size of the image}}{\text{actual size}}
+$$
+
+Suppose a plant cell of actual diameter $25\ \mu\text{m}$ is drawn with a diameter of $5\ \text{mm}$. First we put both lengths in the same unit: $5\ \text{mm} = 5000\ \mu\text{m}$. Then the magnification is $\frac{5000}{25} = 200$, so the drawing is magnified $200$ times. In the same way, a bacterium that is $2\ \mu\text{m}$ long and appears $4\ \text{mm}$ long in a photograph is magnified $\frac{4000}{2} = 2000$ times.
 
 ## Key points
 - All living beings, including microorganisms, are made up of one or more cells.
@@ -130,3 +150,6 @@ Let us apply the idea of cell specialisation to a real-world situation. Imagine 
 - An electron microscope magnifies the cell about 10,00,000 times (1 million times) to see subcellular components.
 - Bacteria have a nucleoid instead of a well-defined nucleus and nuclear membrane.
 - Robert Hooke first saw and named cells in cork in 1665; Virchow added that every cell arises from a pre-existing cell.
+- Cells are measured in micrometres ($1\ \mu\text{m} = 10^{-6}\ \text{m}$); most are between $1$ and $100\ \mu\text{m}$, and a larger cell has less surface area for each unit of volume.
+- Prokaryotic cells have a nucleoid and no membrane-bound organelles; eukaryotic cells have a true nucleus and membrane-bound organelles.
+- Magnification is the size of the image divided by the actual size, both in the same unit.

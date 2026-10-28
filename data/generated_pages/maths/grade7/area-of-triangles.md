@@ -77,7 +77,7 @@ Area tells us how much flat space a shape covers. We measure this space in squar
 
 ## From Rectangles to Triangles
 
-The area of a rectangle is found by multiplying its length by its width. You multiply its length by its width. A triangle is closely related to a rectangle. If you draw a diagonal across a rectangle, you create two triangles. Each of these triangles covers exactly half of the rectangle.
+The area of a rectangle is found by multiplying its length by its width. A triangle is closely related to a rectangle. If you draw a diagonal across a rectangle, you create two triangles. Each of these triangles covers exactly half of the rectangle.
 
 ## The Triangle Area Rule
 

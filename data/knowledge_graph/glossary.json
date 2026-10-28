@@ -12,6 +12,8 @@
       "od": "ପ୍ରତିସରଣ କୋଣ"
     },
     "co-prime": {
+      "hi": "सह-अभाज्य",
+      "te": "సహ-అభాజ్య",
       "od": "ସହ-ମୌଳିକ"
     },
     "critical angle": {
@@ -25,7 +27,9 @@
       "od": "କ୍ରାଉନ୍ କାଚ"
     },
     "denominator": {
-      "hi": "हर"
+      "hi": "हर",
+      "te": "హారం",
+      "od": "ହର"
     },
     "denser medium": {
       "hi": "सघन माध्यम",
@@ -54,6 +58,7 @@
     },
     "even": {
       "hi": "सम",
+      "te": "సరి",
       "od": "ଯୁଗ୍ମ"
     },
     "even number": {
@@ -73,7 +78,8 @@
     },
     "fractions": {
       "hi": "भिन्न",
-      "te": "భిన్నాలు"
+      "te": "భిన్నాలు",
+      "od": "ଭଗ୍ନାଂଶ"
     },
     "frequency": {
       "hi": "आवृत्ति",
@@ -120,7 +126,9 @@
       "od": "ଅଭିଲମ୍ବ"
     },
     "numerator": {
-      "hi": "अंश"
+      "hi": "अंश",
+      "te": "లవం",
+      "od": "ଲବ"
     },
     "optical density": {
       "hi": "प्रकाशीय घनत्व",
@@ -154,7 +162,9 @@
       "od": "ସ୍ଥାନୀୟ ମାନ"
     },
     "product": {
-      "hi": "गुणनफल"
+      "hi": "गुणनफल",
+      "te": "లబ్ధం",
+      "od": "ଗୁଣଫଳ"
     },
     "rarer medium": {
       "hi": "विरल माध्यम",
@@ -218,7 +228,9 @@
       "od": "ସମ୍ପୂର୍ଣ୍ଣ ଆଭ୍ୟନ୍ତରୀଣ ପ୍ରତିଫଳନ"
     },
     "unit": {
-      "hi": "इकाई"
+      "hi": "इकाई",
+      "te": "ప్రమాణం",
+      "od": "ଏକକ"
     },
     "units digit": {
       "hi": "इकाई का अंक",
@@ -235,6 +247,125 @@
       "te": "తరంగదైర్ఘ్యం",
       "od": "ତରଙ୍ଗଦୈର୍ଘ୍ୟ"
     },
+    "fractional unit": {"hi": "भिन्नात्मक इकाई", "te": "భిన్న ప్రమాణం", "od": "ଭଗ୍ନାଂଶ ଏକକ"},
+    "equivalent fractions": {"hi": "समतुल्य भिन्न", "te": "సమాన భిన్నాలు", "od": "ସମାନ ଭଗ୍ନାଂଶ"},
+    "common denominator": {"hi": "समान हर", "te": "సామాన్య హారం", "od": "ସାଧାରଣ ହର"},
+    "common multiple": {"hi": "उभयनिष्ठ गुणज", "te": "సామాన్య గుణిజం", "od": "ସାଧାରଣ ଗୁଣିତକ"},
+    "common factor": {"hi": "उभयनिष्ठ गुणनखंड", "te": "సామాన్య కారణాంకం", "od": "ସାଧାରଣ ଗୁଣନୀୟକ"},
+    "least common multiple": {"hi": "लघुत्तम समापवर्त्य", "te": "కనిష్ఠ సామాన్య గుణిజం", "od": "ସର୍ବନିମ୍ନ ସାଧାରଣ ଗୁଣିତକ"},
+    "highest common factor": {"hi": "महत्तम समापवर्तक", "te": "గరిష్ఠ సామాన్య కారణాంకం", "od": "ସର୍ବୋଚ୍ଚ ସାଧାରଣ ଗୁଣନୀୟକ"},
+    "lowest terms": {"hi": "लघुतम रूप", "te": "అత్యల్ప రూపం", "od": "ସର୍ବନିମ୍ନ ରୂପ"},
+    "proper fraction": {"hi": "उचित भिन्न", "te": "క్రమ భిన్నం", "od": "ପ୍ରକୃତ ଭଗ୍ନାଂଶ"},
+    "improper fraction": {"hi": "विषम भिन्न", "te": "అపక్రమ భిన్నం", "od": "ଅପ୍ରକୃତ ଭଗ୍ନାଂଶ"},
+    "mixed fraction": {"hi": "मिश्रित भिन्न", "te": "మిశ్రమ భిన్నం", "od": "ମିଶ୍ର ଭଗ୍ନାଂଶ"},
+    "unit fraction": {"hi": "इकाई भिन्न", "te": "ఏకక భిన్నం", "od": "ଏକକ ଭଗ୍ନାଂଶ"},
+    "composite number": {"hi": "भाज्य संख्या", "te": "సంయుక్త సంఖ్య", "od": "ଯୌଗିକ ସଂଖ୍ୟା"},
+    "prime number": {"hi": "अभाज्य संख्या", "te": "ప్రధాన సంఖ్య", "od": "ମୌଳିକ ସଂଖ୍ୟା"},
+    "prime factorisation": {"hi": "अभाज्य गुणनखंडन", "te": "ప్రధాన కారణాంకీకరణ", "od": "ମୌଳିକ ଗୁଣନୀୟକୀକରଣ"},
+    "whole number": {"hi": "पूर्ण संख्या", "te": "పూర్ణ సంఖ్య", "od": "ପୂର୍ଣ୍ଣ ସଂଖ୍ୟା"},
+    "integer": {"hi": "पूर्णांक", "te": "పూర్ణాంకం", "od": "ପୂର୍ଣ୍ଣସଂଖ୍ୟା"},
+    "natural number": {"hi": "प्राकृतिक संख्या", "te": "సహజ సంఖ్య", "od": "ପ୍ରାକୃତିକ ସଂଖ୍ୟା"},
+    "odd number": {"hi": "विषम संख्या", "te": "బేసి సంఖ్య", "od": "ଅଯୁଗ୍ମ ସଂଖ୍ୟା"},
+    "square number": {"hi": "वर्ग संख्या", "te": "వర్గ సంఖ్య", "od": "ବର୍ଗ ସଂଖ୍ୟା"},
+    "sequence": {"hi": "अनुक्रम", "te": "అనుక్రమం", "od": "ଅନୁକ୍ରମ"},
+    "angle": {"hi": "कोण", "te": "కోణం", "od": "କୋଣ"},
+    "ray": {"hi": "किरण", "te": "కిరణం", "od": "ରଶ୍ମି"},
+    "vertex": {"hi": "शीर्ष", "te": "శీర్షం", "od": "ଶୀର୍ଷବିନ୍ଦୁ"},
+    "protractor": {"hi": "चाँदा", "te": "కోణమానిని", "od": "କୋଣମାପକ"},
+    "acute angle": {"hi": "न्यूनकोण", "te": "అల్ప కోణం", "od": "ସୂକ୍ଷ୍ମକୋଣ"},
+    "obtuse angle": {"hi": "अधिककोण", "te": "అధిక కోణం", "od": "ସ୍ଥୂଳକୋଣ"},
+    "right angle": {"hi": "समकोण", "te": "లంబ కోణం", "od": "ସମକୋଣ"},
+    "straight angle": {"hi": "सरल कोण", "te": "సరళ కోణం", "od": "ସରଳ କୋଣ"},
+    "reflex angle": {"hi": "प्रतिवर्ती कोण", "te": "పరావర్తన కోణం", "od": "ପ୍ରତିବର୍ତ୍ତୀ କୋଣ"},
+    "complementary angles": {"hi": "पूरक कोण", "te": "పరిపూరక కోణాలు", "od": "ପରିପୂରକ କୋଣ"},
+    "supplementary angles": {"hi": "संपूरक कोण", "te": "సంపూరక కోణాలు", "od": "ସଂପୂରକ କୋଣ"},
+    "degree": {"hi": "डिग्री", "te": "డిగ్రీ", "od": "ଡିଗ୍ରୀ"},
+    "area": {"hi": "क्षेत्रफल", "te": "వైశాల్యం", "od": "କ୍ଷେତ୍ରଫଳ"},
+    "perimeter": {"hi": "परिमाप", "te": "చుట్టుకొలత", "od": "ପରିସୀମା"},
+    "square": {"hi": "वर्ग", "te": "చతురస్రం", "od": "ବର୍ଗକ୍ଷେତ୍ର"},
+    "rectangle": {"hi": "आयत", "te": "దీర్ఘచతురస్రం", "od": "ଆୟତକ୍ଷେତ୍ର"},
+    "triangle": {"hi": "त्रिभुज", "te": "త్రిభుజం", "od": "ତ୍ରିଭୁଜ"},
+    "polygon": {"hi": "बहुभुज", "te": "బహుభుజి", "od": "ବହୁଭୁଜ"},
+    "diagonal": {"hi": "विकर्ण", "te": "కర్ణం", "od": "କର୍ଣ୍ଣ"},
+    "line segment": {"hi": "रेखाखंड", "te": "రేఖాఖండం", "od": "ସରଳରେଖାଖଣ୍ଡ"},
+    "shape": {"hi": "आकृति", "te": "ఆకృతి", "od": "ଆକୃତି"},
+    "opposite sides": {"hi": "विपरीत भुजाएँ", "te": "ఎదుటి భుజాలు", "od": "ବିପରୀତ ବାହୁ"},
+    "point of intersection": {"hi": "प्रतिच्छेदन बिंदु", "te": "ఖండన బిందువు", "od": "ଛେଦନ ବିନ୍ଦୁ"},
+    "two-dimensional": {"hi": "द्वि-आयामी", "te": "ద్విమితీయ", "od": "ଦ୍ୱି-ମାତ୍ରିକ"},
+    "symmetry": {"hi": "सममिति", "te": "సౌష్టవం", "od": "ସମମିତି"},
+    "line of symmetry": {"hi": "सममिति रेखा", "te": "సౌష్టవ రేఖ", "od": "ସମମିତି ରେଖା"},
+    "rotational symmetry": {"hi": "घूर्णी सममिति", "te": "భ్రమణ సౌష్టవం", "od": "ଘୂର୍ଣ୍ଣନ ସମମିତି"},
+    "number line": {"hi": "संख्या रेखा", "te": "సంఖ్యారేఖ", "od": "ସଂଖ୍ୟା ରେଖା"},
+    "table": {"hi": "सारणी", "te": "పట్టిక", "od": "ସାରଣୀ"},
+    "data": {"hi": "डेटा", "te": "డేటా", "od": "ତଥ୍ୟ"},
+    "raw data": {"hi": "कच्चा डेटा", "te": "ముడి డేటా", "od": "କଞ୍ଚା ତଥ୍ୟ"},
+    "tally marks": {"hi": "टैली मार्क", "te": "టాలీ మార్కులు", "od": "ଟାଲି ମାର୍କ"},
+    "vertical": {"hi": "ऊर्ध्वाधर", "te": "నిలువు", "od": "ଉଲ୍ଲମ୍ବ"},
+    "horizontal": {"hi": "क्षैतिज", "te": "క్షితిజ సమాంతర", "od": "ଭୂସମାନ୍ତର"},
+    "pictograph": {"hi": "पिक्टोग्राफ", "te": "పిక్టోగ్రాఫ్", "od": "ପିକ୍ଟୋଗ୍ରାଫ୍"},
+    "bar graph": {"hi": "बार ग्राफ", "te": "బార్ గ్రాఫ్", "od": "ବାର୍ ଗ୍ରାଫ୍"},
+    "pie chart": {"hi": "पाई चार्ट", "te": "పై చార్ట్", "od": "ପାଇ ଚାର୍ଟ"},
+    "compass": {"hi": "कंपास", "te": "కంపాస్", "od": "କମ୍ପାସ୍"},
+    "ruler": {"hi": "पटरी", "te": "స్కేలు", "od": "ସ୍କେଲ୍"},
+    "cross-multiplication": {"hi": "क्रॉस-गुणन", "te": "క్రాస్-గుణకారం", "od": "କ୍ରସ୍-ଗୁଣନ"},
+    "estimation": {"hi": "अनुमान", "te": "అంచనా", "od": "ଆକଳନ"},
+    "palindrome": {"hi": "पैलिंड्रोम", "te": "పాలిండ్రోమ్", "od": "ପାଲିଣ୍ଡ୍ରୋମ୍"},
+    "parity": {"hi": "समता", "te": "పారిటీ", "od": "ପାରିଟି"},
+    "revolution": {"hi": "परिक्रमण", "te": "పరిభ్రమణం", "od": "ପରିକ୍ରମଣ"},
+    "rotation": {"hi": "घूर्णन", "te": "భ్రమణం", "od": "ଘୂର୍ଣ୍ଣନ"},
+    "condensation": {"hi": "संघनन", "te": "సాంద్రీకరణం", "od": "ଘନୀଭବନ"},
+    "evaporation": {"hi": "वाष्पीकरण", "te": "బాష్పీభవనం", "od": "ବାଷ୍ପୀକରଣ"},
+    "precipitation": {"hi": "वर्षण", "te": "అవపాతం", "od": "ବୃଷ୍ଟିପାତ"},
+    "infiltration": {"hi": "अंतःस्रवण", "te": "ఇన్‌ఫిల్ట్రేషన్", "od": "ଅନ୍ତଃସ୍ରବଣ"},
+    "sieving": {"hi": "छानना", "te": "జల్లెడ పట్టడం", "od": "ଚାଲୁଣି"},
+    "filtration": {"hi": "निस्पंदन", "te": "వడపోత", "od": "ଛଣାଣ"},
+    "sedimentation": {"hi": "अवसादन", "te": "అవక్షేపణ", "od": "ପଙ୍କୀକରଣ"},
+    "decantation": {"hi": "निस्तारण", "te": "వంపడం", "od": "ଢାଳିବା"},
+    "stomata": {"hi": "रंध्र", "te": "స్టోమాటా", "od": "ଷ୍ଟୋମାଟା"},
+    "fins": {"hi": "पर", "te": "రెక్కలు", "od": "ପାଖନା"},
+    "streamlined": {"hi": "धारारेखित", "te": "ప్రవాహరేఖీయ", "od": "ଧାରାରେଖୀୟ"},
+    "fats": {"hi": "वसा", "te": "కొవ్వులు", "od": "ଚର୍ବି"},
+    "minerals": {"hi": "खनिज", "te": "ఖనిజాలు", "od": "ଖଣିଜ"},
+    "goitre": {"hi": "गलगंड", "te": "గాయిటర్", "od": "ଗଳଗଣ୍ଡ"},
+    "iodised salt": {"hi": "आयोडीन युक्त नमक", "te": "అయోడైజ్డ్ ఉప్పు", "od": "ଆୟୋଡିନ୍ଯୁକ୍ତ ଲୁଣ"},
+    "touch-me-not": {"hi": "छुईमुई", "te": "అత్తిపత్తి", "od": "ଲଜ୍ଜାବତୀ"},
+    "algae": {"hi": "शैवाल", "te": "శైవలాలు", "od": "ଶୈବାଳ"},
+    "habitat": {"hi": "आवास", "te": "ఆవాసం", "od": "ବାସସ୍ଥାନ"},
+    "environment": {"hi": "पर्यावरण", "te": "పర్యావరణం", "od": "ପରିବେଶ"},
+    "solute": {"hi": "विलेय", "te": "ద్రావితం", "od": "ଦ୍ରବ୍ୟ"},
+    "solvent": {"hi": "विलायक", "te": "ద్రావకం", "od": "ଦ୍ରବଣକାରୀ"},
+    "solution": {"hi": "विलयन", "te": "ద్రావణం", "od": "ଦ୍ରବଣ"},
+    "pendulum": {"hi": "लोलक", "te": "లోలకం", "od": "ଦୋଳକ"},
+    "bob": {"hi": "गोलक", "te": "బాబ్", "od": "ବବ୍"},
+    "oscillation": {"hi": "दोलन", "te": "డోలనం", "od": "ଦୋଳନ"},
+    "pole": {"hi": "ध्रुव", "te": "ధ్రువం", "od": "ମେରୁ"},
+    "stimulus": {"hi": "उद्दीपन", "te": "ఉద్దీపన", "od": "ଉଦ୍ଦୀପକ"},
+    "excretion": {"hi": "उत्सर्जन", "te": "విసర్జన", "od": "ନିଷ୍କାସନ"},
+    "respiration": {"hi": "श्वसन", "te": "శ్వాసక్రియ", "od": "ଶ୍ୱସନ"},
+    "astronomical unit": {"hi": "खगोलीय इकाई", "te": "ఖగోళ ప్రమాణం", "od": "ଜ୍ୟୋତିର୍ବିଜ୍ଞାନ ଏକକ"},
+    "international system of units": {"hi": "अंतर्राष्ट्रीय इकाई प्रणाली", "te": "అంతర్జాతీయ ప్రమాణ వ్యవస్థ", "od": "ଆନ୍ତର୍ଜାତୀୟ ଏକକ ପ୍ରଣାଳୀ"},
+    "cubic metre": {"hi": "घन मीटर", "te": "ఘన మీటర్", "od": "ଘନ ମିଟର"},
+    "full stop": {"hi": "पूर्ण विराम", "te": "పూర్ణ విరామ చిహ్నం", "od": "ପୂର୍ଣ୍ଣଚ୍ଛେଦ"},
+    "circumference": {"hi": "परिधि", "te": "పరిధి", "od": "ପରିଧି"},
+    "dividend": {"hi": "भाज्य", "te": "భాజ్యం", "od": "ଭାଜ୍ୟ"},
+    "divisor": {"hi": "भाजक", "te": "భాజకం", "od": "ଭାଜକ"},
+    "conduction": {"hi": "चालन", "te": "ప్రసరణ", "od": "ପରିବାହନ"},
+    "convection": {"hi": "संवहन", "te": "సంవహనం", "od": "ସଂବହନ"},
+    "radiation": {"hi": "विकिरण", "te": "వికిరణం", "od": "ବିକିରଣ"},
+    "constant": {"hi": "अचर", "te": "స్థిరాంకం", "od": "ସ୍ଥିରାଙ୍କ"},
+    "variable": {"hi": "चर", "te": "చరరాశి", "od": "ଚଳରାଶି"},
+    "unitary method": {"hi": "इकाई विधि", "te": "ఐకిక పద్ధతి", "od": "ଐକିକ ନିୟମ"},
+    "rule of three": {"hi": "तीन का नियम", "te": "త్రైరాశిక నియమం", "od": "ତିନିର ନିୟମ"},
+    "commutative property": {"hi": "विनिमेय गुण", "te": "వినిమయ ధర్మం", "od": "ବିନିମୟ ଧର୍ମ"},
+    "associative property": {"hi": "साहचर्य गुण", "te": "సహచర ధర్మం", "od": "ସଂଯୋଜକ ଧର୍ମ"},
+    "distributive property": {"hi": "वितरणात्मक गुण", "te": "వితరణ ధర్మం", "od": "ବିତରଣ ଧର୍ମ"},
+    "cost price": {"hi": "लागत मूल्य", "te": "కొనుగోలు ధర", "od": "କ୍ରୟ ମୂଲ୍ୟ"},
+    "selling price": {"hi": "विक्रय मूल्य", "te": "అమ్మకపు ధర", "od": "ବିକ୍ରୟ ମୂଲ୍ୟ"},
+    "marked price": {"hi": "अंकित मूल्य", "te": "ముద్రిత ధర", "od": "ମୁଦ୍ରିତ ମୂଲ୍ୟ"},
+    "perpendicular bisector": {"hi": "लंब समद्विभाजक", "te": "లంబ సమద్విఖండన రేఖ", "od": "ଲମ୍ବ ସମଦ୍ୱିଖଣ୍ଡକ"},
+    "reciprocal": {"hi": "व्युत्क्रम", "te": "విలోమం", "od": "ବ୍ୟୁତ୍କ୍ରମ"},
+    "absolute value": {"hi": "निरपेक्ष मान", "te": "పరమ విలువ", "od": "ପରମ ମୂଲ୍ୟ"},
+    "interior angle": {"hi": "आंतरिक कोण", "te": "అంతర కోణం", "od": "ଅନ୍ତଃସ୍ଥ କୋଣ"},
     "worked example": {
       "hi": "हल किया गया उदाहरण",
       "te": "సాధించిన ఉదాహరణ",
@@ -242,6 +373,34 @@
     }
   },
   "subjects": {
+    "circumference": ["maths"],
+    "constant": ["maths"], "variable": ["maths"], "unitary method": ["maths"], "rule of three": ["maths"],
+    "commutative property": ["maths"], "associative property": ["maths"], "distributive property": ["maths"],
+    "cost price": ["maths"], "selling price": ["maths"], "marked price": ["maths"], "perpendicular bisector": ["maths"],
+    "reciprocal": ["maths"], "absolute value": ["maths"], "interior angle": ["maths"],
+    "conduction": ["physics"], "convection": ["physics"], "radiation": ["physics"],
+    "stomata": ["biology"], "touch-me-not": ["biology"], "solute": ["chemistry"], "pendulum": ["physics"], "pole": ["physics"],
+    "stimulus": ["biology"], "excretion": ["biology"], "respiration": ["biology"], 
+
+
+
+    "highest common factor": ["maths"], 
+
+
+    "whole number": ["maths"], "natural number": ["maths"], "odd number": ["maths"],
+    "square number": ["maths"], "sequence": ["maths"], "angle": ["maths"], "ray": ["maths"],
+    "vertex": ["maths"], "protractor": ["maths"], "acute angle": ["maths"], "obtuse angle": ["maths"],
+    "right angle": ["maths"], "straight angle": ["maths"], "reflex angle": ["maths"],
+    "complementary angles": ["maths"], "supplementary angles": ["maths"], "degree": ["maths"],
+    "area": ["maths"], "perimeter": ["maths"], "rectangle": ["maths"],
+    "triangle": ["maths"], "polygon": ["maths"], "diagonal": ["maths"], "line segment": ["maths"],
+    "shape": ["maths"], "opposite sides": ["maths"], "point of intersection": ["maths"],
+    "two-dimensional": ["maths"], "symmetry": ["maths"], "line of symmetry": ["maths"],
+    "rotational symmetry": ["maths"], "table": ["maths"], "data": ["maths"],
+    "raw data": ["maths"], "tally marks": ["maths"], "vertical": ["maths"], 
+    "pictograph": ["maths"], "bar graph": ["maths"], "pie chart": ["maths"], 
+    "ruler": ["maths"], "estimation": ["maths"], "palindrome": ["maths"],
+    "parity": ["maths"],
     "absolute refractive index": [
       "physics"
     ],
@@ -379,7 +538,7 @@
       "maths"
     ],
     "compass": [
-      "physics"
+      "maths", "physics"
     ],
     "composite factors": [
       "maths"
@@ -626,7 +785,7 @@
       "biology"
     ],
     "horizontal": [
-      "physics"
+      "maths", "physics"
     ],
     "hour": [
       "physics"
