@@ -13,6 +13,32 @@
   }
 }
 
+/* ── Page background: soft tinted canvas in light mode so white cards stand out ── */
+.app-bg {
+  background-color: #f3f5fb;
+  background-image:
+    radial-gradient(60rem 30rem at 10% -10%, rgba(99,102,241,0.08), transparent 60%),
+    radial-gradient(50rem 30rem at 100% 0%, rgba(20,184,166,0.08), transparent 60%);
+  background-attachment: fixed;
+  color: #0f172a;
+}
+.dark .app-bg {
+  background-color: #0b1120;
+  background-image:
+    radial-gradient(60rem 30rem at 10% -10%, rgba(99,102,241,0.12), transparent 60%),
+    radial-gradient(50rem 30rem at 100% 0%, rgba(20,184,166,0.10), transparent 60%);
+  color: #f1f5f9;
+}
+/* Light-mode cards: crisp border + gentle lift instead of flat white-on-white */
+:root:not(.dark) .bg-white.border,
+:root:not(.dark) .bg-white.rounded-2xl,
+:root:not(.dark) .bg-white.rounded-xl {
+  border-color: #e3e8f2;
+  box-shadow: 0 1px 2px rgba(15,23,42,0.04), 0 4px 14px -6px rgba(30,41,90,0.10);
+}
+.focus-ring:focus-visible { outline: 2px solid #6366f1; outline-offset: 2px; }
+html { scroll-behavior: smooth; }
+
 /* ── Dark mode base overrides ── */
 .dark {
   color-scheme: dark;

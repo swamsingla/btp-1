@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { useState, useEffect, useRef } from 'react';
 import { useRouter } from 'next/navigation';
 import { useTheme } from './ThemeProvider';
+import Logo from './Logo';
 
 export default function Navbar() {
   const [searchOpen, setSearchOpen] = useState(false);
@@ -23,8 +24,13 @@ export default function Navbar() {
       }
       if (e.key === 'Escape') setSearchOpen(false);
     };
+    const open = () => setSearchOpen(true);
     window.addEventListener('keydown', handler);
-    return () => window.removeEventListener('keydown', handler);
+    window.addEventListener('open-search', open);
+    return () => {
+      window.removeEventListener('keydown', handler);
+      window.removeEventListener('open-search', open);
+    };
   }, []);
 
   useEffect(() => {
@@ -50,7 +56,7 @@ export default function Navbar() {
     setQuery('');
     // Navigate to the first grade available for this concept
     const grade = r.grades && r.grades.length > 0 ? r.grades[0] : 6;
-    router.push(`/maths/${grade}/${r.slug}`);
+    router.push(`/${r.subject || 'maths'}/${grade}/${r.slug}`);
   };
 
   const AREA_DOT_COLORS = {
@@ -67,15 +73,15 @@ export default function Navbar() {
 
   return (
     <>
-      <nav className="sticky top-0 z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-200 dark:border-gray-700">
+      <nav className="sticky top-0 z-50 bg-white/75 dark:bg-slate-950/75 backdrop-blur-xl border-b border-gray-200/80 dark:border-gray-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2 text-xl font-bold text-blue-600 dark:text-blue-400">
-            <span className="text-2xl">📚</span>
-            <span className="hidden sm:inline">GraphLearn</span>
+          <Link href="/" className="flex items-center gap-2 text-xl font-bold text-indigo-600 dark:text-indigo-400">
+            <Logo />
+            <span className="tracking-tight">Vidya<span className="text-teal-600 dark:text-teal-400">Setu</span></span>
           </Link>
           <div className="hidden md:flex items-center gap-1 ml-4">
             <Link href="/maths"
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-blue-50 dark:hover:bg-gray-800 hover:text-blue-600 transition-colors">
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-indigo-50 dark:hover:bg-gray-800 hover:text-indigo-600 transition-colors">
               <span>📐</span> Mathematics
             </Link>
             <Link href="/science"
@@ -138,8 +144,11 @@ export default function Navbar() {
                       <div className="w-3 h-3 rounded-full" style={{ backgroundColor: dotColor }} />
                     </div>
                     <div className="flex-1 min-w-0">
-                      <div className="font-medium text-sm text-gray-900 dark:text-gray-100">
+                      <div className="font-medium text-sm text-gray-900 dark:text-gray-100 flex items-center gap-2">
                         {r.name}
+                        <span className={`px-1.5 py-0.5 rounded text-[10px] font-semibold uppercase tracking-wide ${r.subject === 'science' ? 'bg-teal-100 text-teal-700' : 'bg-indigo-100 text-indigo-700'}`}>
+                          {r.subject === 'science' ? 'Science' : 'Maths'}
+                        </span>
                       </div>
                       <div className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
                         {r.area} · Grade{r.grades.length > 1 ? 's' : ''} {r.grades.join(', ')}
@@ -157,7 +166,7 @@ export default function Navbar() {
             </div>
             {query.length < 2 && (
               <div className="p-4 text-center text-xs text-gray-400 dark:text-gray-500 border-t dark:border-gray-700">
-                Type at least 2 characters to search across {324} concepts
+                Type at least 2 characters to search all concepts
               </div>
             )}
           </div>

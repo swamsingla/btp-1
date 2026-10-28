@@ -12,14 +12,14 @@ import ThemeProvider from "@/components/ThemeProvider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "GraphLearn — Knowledge Graph Platform",
-  description: "Navigate Mathematics and Science through interconnected knowledge graphs — Grades 6 to 12, concept-by-concept learning",
+  title: "VidyaSetu — Learn Maths & Science, Concept by Concept",
+  description: "Maths and Science for Grades 6–12 in English, Hindi, Telugu and Odia — every concept linked to what you need to know first",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${inter.className} h-full`} suppressHydrationWarning>
-      <body className="min-h-full flex flex-col bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100">
+      <body className="min-h-full flex flex-col app-bg">
         <ThemeProvider>
           <Navbar />
           <main className="flex-1">{children}</main>

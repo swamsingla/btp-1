@@ -21,7 +21,7 @@ export async function generateMetadata({ params }) {
   const concept = getConcept(slug);
   if (!concept) return { title: 'Not Found' };
   return {
-    title: `${concept.canonical_name} · Grade ${grade} Maths — GraphLearn`,
+    title: `${concept.canonical_name} · Grade ${grade} Maths — VidyaSetu`,
     description: concept.description,
   };
 }
@@ -109,14 +109,9 @@ export default async function ConceptPage({ params, searchParams }) {
           </div>
 
           {/* Title */}
-          <h1 className="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-gray-100 mb-3 leading-tight">
+          <h1 className="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-gray-100 mb-8 leading-tight">
             {concept.canonical_name}
           </h1>
-
-          {/* Description */}
-          <p className="text-gray-600 dark:text-gray-400 text-base md:text-lg leading-relaxed mb-8 max-w-3xl">
-            {concept.description}
-          </p>
 
           {/* ── Prerequisites ── */}
           {prereqs.length > 0 && (
@@ -164,12 +159,6 @@ export default async function ConceptPage({ params, searchParams }) {
                 <LanguageSwitcher available={languages} current={lang}
                   basePath={`/maths/${grade}/${slug}`} />
                 <ConceptContent html={renderMarkdown(page.body)} />
-                {page.meta?.source_grade && page.meta.source_grade !== grade && (
-                  <p className="mt-8 text-xs text-gray-400 dark:text-gray-500 border-t border-gray-100 dark:border-gray-700 pt-4">
-                    Written for Grade {grade} from Grade {page.meta.source_grade} material,
-                    because the Grade {grade} books do not cover this topic directly.
-                  </p>
-                )}
               </article>
             ) : (
               <div className={`rounded-2xl border-2 border-dashed ${c.border} bg-gradient-to-br ${c.bg} dark:bg-gray-800/50 p-10 text-center`}>
@@ -179,10 +168,6 @@ export default async function ConceptPage({ params, searchParams }) {
                   Detailed explanations, worked examples, and practice problems for{' '}
                   <strong>{concept.canonical_name}</strong> will appear here.
                 </p>
-                <div className="inline-flex items-center gap-2 px-4 py-2 bg-white dark:bg-gray-700 rounded-lg text-xs text-gray-500 dark:text-gray-400 shadow-sm">
-                  <span className="w-2 h-2 bg-yellow-400 rounded-full animate-pulse" />
-                  Content generation in progress
-                </div>
               </div>
             )}
           </section>
