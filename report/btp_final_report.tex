@@ -1,0 +1,540 @@
+\documentclass[12pt,a4paper]{article}
+
+%% ─── Packages ────────────────────────────────────────────────────────────────
+\usepackage[top=1in,bottom=1in,left=1.1in,right=1.1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc}
+\usepackage{setspace}
+\usepackage{parskip}
+\usepackage{titlesec}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{fancyhdr}
+
+%% ─── Spacing ─────────────────────────────────────────────────────────────────
+\onehalfspacing
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.65em}
+\setlength{\headheight}{15pt}
+
+%% ─── Colours ─────────────────────────────────────────────────────────────────
+\definecolor{mainblue}{RGB}{25,95,175}
+\definecolor{lightblue}{RGB}{218,232,252}
+\definecolor{darkgray}{RGB}{60,60,60}
+\definecolor{arrowgray}{RGB}{110,110,110}
+\definecolor{lightyellow}{RGB}{255,250,220}
+
+%% ─── Section headings ────────────────────────────────────────────────────────
+\titleformat{\section}
+  {\large\bfseries\color{mainblue}}
+  {\thesection.}{0.55em}{}
+  [\vspace{0.1em}{\color{mainblue!50}\rule{\linewidth}{0.6pt}}]
+
+\titleformat{\subsection}
+  {\normalsize\bfseries\color{darkgray}}
+  {\thesubsection}{0.6em}{}
+
+\titlespacing*{\section}{0pt}{1.2em}{0.5em}
+\titlespacing*{\subsection}{0pt}{0.8em}{0.2em}
+
+%% ─── Header / footer ─────────────────────────────────────────────────────────
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancyhead[L]{\footnotesize\color{darkgray} Knowledge-Graph-Driven Multilingual Educational Platform}
+\fancyhead[R]{\footnotesize\color{darkgray} BTP Report · IIIT Hyderabad}
+\fancyfoot[C]{\thepage}
+
+%% ═══════════════════════════════════════════════════════════════════════════
+\begin{document}
+\thispagestyle{empty}
+
+%% ─── Title Page ─────────────────────────────────────────────────────────────
+\begin{center}
+\vspace*{1.2cm}
+{\large\bfseries International Institute of Information Technology, Hyderabad}\\[1.4cm]
+
+{\color{mainblue}\rule{\linewidth}{1.8pt}}\\[0.8cm]
+
+{\LARGE\bfseries A Knowledge-Graph-Driven\\[0.45cm]
+Multilingual Educational Platform\\[0.45cm]
+for Indian School Curricula}\\[0.8cm]
+
+{\color{mainblue}\rule{\linewidth}{1.8pt}}\\[2.2cm]
+
+{\large B.Tech Project (BTP)}\\[0.35cm]
+
+\renewcommand{\arraystretch}{1.9}
+\begin{tabular}{c@{\qquad\qquad\quad}c}
+  \textbf{\large Saksham Chitkara} & \textbf{\large Swam Singla} \\
+  {\normalsize Roll No.\ 2023101021} & {\normalsize Roll No.\ 2023101134}
+\end{tabular}
+
+\vspace{1.2cm}
+{\normalsize Advisor: \textbf{Prof.\ Vasudeva Varma}}\\[0.3cm]
+{\normalsize IIIT Hyderabad}
+
+{\normalsize \textbf{Project Repository:}\enspace\setlength{\fboxsep}{3pt}\colorbox{lightyellow}{\url{https://github.com/swamsingla/btp-1/}}}\\[0.2cm]
+{\normalsize \textbf{Live Website:}\enspace\setlength{\fboxsep}{3pt}\colorbox{lightyellow}{\url{https://concept-compass-seven.vercel.app/}}}
+
+\vfill
+{\large December 2026}
+\end{center}
+
+\newpage
+\pagenumbering{roman}
+\thispagestyle{plain}
+
+%% ─── Abstract ────────────────────────────────────────────────────────────────
+\begin{abstract}
+\noindent
+India has over 250 million school students, the vast majority of whom learn in regional
+languages rather than English.
+Yet high-quality, curriculum-aligned educational content in Indic languages is almost
+entirely absent from digital platforms.
+This project builds a multilingual educational platform for school Mathematics and Science,
+covering Grades~6 through~12 across NCERT, ICSE, and several state boards.
+
+The system is built around a \emph{knowledge graph}:
+a directed network of canonical concepts linked by prerequisite relationships.
+Content is grounded in the original textbooks through Retrieval-Augmented Generation (RAG),
+and produced using Sarvam~AI models.
+A wrong rule or a wrong fact does real harm to a learner, so the generated text is not
+trusted as it comes.
+The generated content is reviewed, and the reviewed English pages are used to produce
+the Hindi, Telugu and Odia versions.
+
+The result is a web platform where any concept in the curriculum (from Whole Numbers in
+Grade~6 to Differential Equations in Grade~12) is one click away from everything the
+student needs to know before it and everything it enables next.
+\end{abstract}
+
+\newpage
+{\setstretch{1.15}
+\tableofcontents
+}
+\newpage
+\pagenumbering{arabic}
+
+%% ═══════════════════════════════════════════════════════════════════════════
+\section{Introduction}
+
+India runs one of the largest school education systems in the world,
+with hundreds of millions of students across thousands of schools.
+Yet the digital resources available to those students are almost entirely in English,
+and high-quality regional language content for school Mathematics and Science is largely absent.
+
+The existing digital landscape for school education presents a consistent set of limitations:
+
+\begin{itemize}[leftmargin=2em, itemsep=0.3em]
+  \item Most free content available online is in English. Regional language material,
+    where it exists, is typically a literal translation of English source text, with
+    technical terms that change from one place to another.
+  \item Official digital platforms that put textbooks online retain the same linear,
+    chapter-based organisation as the printed book. There is no concept navigation,
+    no links between related topics across chapters, and no way for a student to identify
+    which foundational idea they are missing.
+  \item Paid platforms are typically designed for competitive examination preparation.
+    They are expensive, examination-focused rather than concept-focused,
+    and regional language support beyond Hindi is limited.
+  \item Free international platforms offer better concept structure and prerequisite maps,
+    but are built around foreign curricula and are not well aligned with Indian boards.
+\end{itemize}
+
+The gap this project fills is specific: a free, multi-board educational platform covering
+Mathematics and Science for Grades~6 through~12, structured around the actual relationships
+between concepts, with content that a student can read in their own language and that
+genuinely builds from what they already know toward what they are trying to learn.
+
+This report describes the complete development of that platform and the system that resulted.
+
+%% ═══════════════════════════════════════════════════════════════════════════
+\section{The Core Insight}
+
+A textbook chapter is designed to organize a printed book rather than map out how knowledge itself is structured. Topics are often grouped together to create a smooth reading flow, even if they come from different areas of the subject.
+
+So we take the \emph{concept} as the basic unit instead.
+``Quadratic Equations'' is more than a section in a Grade~10 textbook.
+It is a topic in mathematics. There are things a student must know before it, whichever
+textbook teaches it, and it leads to topics that come up years later.
+Each page therefore knows what the student has already learnt (its prerequisites) and can
+build on it.
+Moving around also becomes easy, because every concept links to what it needs and what it
+leads to.
+
+%% ═══════════════════════════════════════════════════════════════════════════
+\section{Preparing the Textbooks}
+
+\subsection{Extracting Text from the PDFs}
+
+The source material is the NCERT Mathematics and Science textbooks for Grades~6 to~12. We use \textbf{MinerU},
+run locally, to convert every chapter into Markdown with formulas written in \LaTeX{}.
+Keeping the formulas intact matters, because a broken equation in the source would carry
+straight into the generated page. It also keeps the section headings and tables of each chapter. The headings tell us where one section ends and the next begins, which we use to split the chapter into smaller parts.
+
+\subsection{Dividing the Text into Searchable Passages}
+
+The Markdown is cleaned and divided into 8,377 passages, each recording its grade, subject,
+chapter, section and page number. The passages are indexed for \emph{hybrid search}, which
+combines keyword ranking (BM25) with sentence embeddings (\texttt{bge-small}): the first
+finds exact terms, and the second finds an idea described in different words.
+
+%% ═══════════════════════════════════════════════════════════════════════════
+\section{The Knowledge Graph}
+
+\subsection{Gathering Topics Across Boards}
+
+The first task was assembling a complete, multi-board topic inventory
+for each grade and subject.
+NCERT headings provided the ground-truth baseline,
+but topics exclusive to ICSE, Karnataka, Maharashtra, or Andhra Pradesh/Telangana
+state boards needed to be identified and included so students from any board
+would find their curriculum represented.
+
+Meta's LLaMA~3.1~8B model handled this stage.
+Its breadth of world knowledge made it well suited for curriculum analysis tasks.
+
+The model processed NCERT headings alongside ICSE syllabi and state board course descriptions.
+It identified topics common across all boards and topics unique to specific boards.
+It also resolved naming inconsistencies: the same concept appearing under different names
+in different boards was identified and merged under a single canonical name.
+Fuzzy string matching caught near-matches automatically,
+and the model resolved ambiguous cases.
+
+This produced a comprehensive raw topic inventory for each grade and subject:
+a complete picture of what students across all major Indian boards are expected to learn.
+
+\subsection{Constructing Canonical Concepts}
+
+Raw topic lists from textbooks contain topics at inconsistent levels of granularity.
+A chapter heading might cover a broad area; a sub-section heading might name a
+narrow technique within it.
+Mixing both in the same graph produces nodes at very different scales,
+making navigation incoherent.
+
+The goal was to identify canonical concepts at a uniform level of granularity,
+similar to the level at which a Wikipedia article would exist.
+``Fractions'' is a canonical concept; ``adding fractions with unlike denominators''
+is a technique within it.
+``Integration'' is a canonical concept; ``integration by substitution'' is an approach
+within it, but it also warrants its own concept page because students search for it
+and it has its own prerequisites.
+
+The LLM processed raw topic lists and proposed canonical concept names, groupings,
+and which of a set of defined mathematical or scientific areas each concept belongs to.
+These proposals were carefully reviewed and refined.
+The review was a substantial effort, and the model's suggestions
+needed correction in a number of places.
+
+\subsection{Building Prerequisite Edges}
+
+With canonical concepts established, the next step was defining the prerequisite
+relationships: for each concept, which other concepts must a student already understand?
+
+The LLM was prompted with a concept and the full candidate concept list,
+and asked to identify necessary prerequisites.
+These suggestions were reviewed and corrected.
+Getting edges right matters.
+A missing edge fails to flag a real dependency and leaves a student confused without
+knowing why.
+A spurious edge implies unnecessary review and disrupts natural learning flow.
+
+The resulting graph is a \emph{directed acyclic graph (DAG)}, a network of directed
+arrows representing ``must understand before'' relationships, with no cycles.
+A cycle would imply that concept~A requires concept~B which requires concept~A,
+a logical impossibility.
+The graph was validated computationally using a graph analysis library after every addition.
+Any cycle detected indicated an error in the prerequisite assignments, which was
+traced and corrected.
+Every edge was also verified to point to an existing concept, catching naming errors immediately.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  every node/.style={draw=mainblue!70, fill=lightblue, rounded corners=2pt,
+    font=\footnotesize, align=center, minimum width=2.55cm, minimum height=0.95cm},
+  edge/.style={-{Stealth[length=2mm]}, color=arrowgray, thick}
+]
+\node (nat)  at (0,0)     {Natural Nos.\\[-2pt]{\scriptsize Grade 6}};
+\node (who)  at (3.5,0)   {Whole Nos.\\[-2pt]{\scriptsize Grade 6}};
+\node (fra)  at (7,0)     {Fractions\\[-2pt]{\scriptsize Grade 6}};
+\node (int)  at (0,-1.7)  {Integers\\[-2pt]{\scriptsize Grade 6}};
+\node (pv)   at (3.5,-1.7){Place Value\\[-2pt]{\scriptsize Grade 6}};
+\node (dec)  at (7,-1.7)  {Decimals\\[-2pt]{\scriptsize Grade 7}};
+\node (rat)  at (3.5,-3.4){Rational Nos.\\[-2pt]{\scriptsize Grade 8}};
+\node (real) at (7,-3.4)  {Real Numbers\\[-2pt]{\scriptsize Grade 9}};
+\draw[edge] (nat) -- (who);
+\draw[edge] (who) -- (fra);
+\draw[edge] (who) -- (pv);
+\draw[edge] (who) -- (int);
+\draw[edge] (pv) -- (dec);
+\draw[edge] (fra) -- (dec);
+\draw[edge] (int) -- (rat);
+\draw[edge] (fra) -- (rat);
+\draw[edge] (dec) -- (rat);
+\draw[edge] (rat) -- (real);
+\end{tikzpicture}
+\caption{A portion of the Number Systems subgraph. Each arrow means ``must understand
+before.'' Concepts span multiple grade levels and the graph spans from Grade~6 through
+Grade~12.}
+\end{figure}
+
+\subsection{Manual Expert Curation}
+
+A substantial part of the graph was built through manual curation rather than automated
+generation alone.
+Each concept was defined explicitly: its canonical name, the grades it covers,
+which area it belongs to, its prerequisites, and a description of what the concept is.
+The graph was rebuilt and re-validated computationally with every addition.
+Prerequisite relationships can appear obvious but be wrong in subtle ways that would
+mislead students; the manual curation pass ensured the graph is educationally sound throughout.
+
+The Mathematics graph spans Grades~6 through~12 across eighteen areas including Number Systems,
+Algebra, Geometry, Trigonometry, Calculus, Statistics, and Probability, with cross-area
+prerequisite links wherever concepts from different areas genuinely depend on each other.
+The Science graph covers Physics, Chemistry, and Biology across the same grade range.
+Together, the two graphs cover the school curriculum from Grades~6 through~12.
+
+\subsection{Connecting Concepts to the Textbooks}
+
+Each concept and grade pair is searched in the passage index, and gets a page
+\textbf{only when that grade's own textbook teaches the concept}, so that a higher-grade
+page does not merely repeat a lower-grade one.
+
+\begin{table}[H]
+\centering
+\renewcommand{\arraystretch}{1.05}
+\small
+\begin{tabular}{lccccccc|c}
+\toprule
+\textbf{Subject} & \textbf{G6} & \textbf{G7} & \textbf{G8} & \textbf{G9} & \textbf{G10} &
+\textbf{G11} & \textbf{G12} & \textbf{Total} \\
+\midrule
+Mathematics & 34 & 23 & 37 & 27 & 29 & 38 & 40 & 228 \\
+Science     & 21 & 23 & 28 & 37 & 40 & 40 & 40 & 229 \\
+\bottomrule
+\end{tabular}
+\caption{Concept pages per grade (413 concepts, 560 prerequisite edges).}
+\end{table}
+
+%% ═══════════════════════════════════════════════════════════════════════════
+\section{Content Generation}
+
+\subsection{Grounding Generation in the Knowledge Graph}
+
+Generating educational content purely from a language model's parametric knowledge
+is unreliable for a curriculum-aligned system.
+Models produce explanations that sound authoritative but contain subtle errors:
+wrong formula applications, imprecise definitions, and reasoning steps
+that deviate from the curriculum.
+The solution is Retrieval-Augmented Generation (RAG): assembling a rich context for every concept
+before any content is generated, drawing from two complementary sources.
+
+The first source is the knowledge graph itself.
+For every concept and grade, the graph is traversed to extract the names of prerequisite
+concepts (what the student must already understand) and of the later-grade concepts that
+build on this one.
+This structural context tells the generator exactly what prior knowledge it can build on,
+what it does not need to re-explain, and what it should leave for a later class.
+
+The second source is the original NCERT textbooks.
+Textbook content is stored as passages and matched to each concept by hybrid search.
+The best-matching textbook sections are included in the generation context,
+giving the model access to the actual textbook language rather than relying on
+its internal knowledge alone.
+Both sources are assembled into a single structured context before any API call is made,
+ensuring that every generated page is grounded simultaneously in the curriculum structure
+and the textbook content.
+
+\subsection{Generating Content with the Sarvam APIs}
+
+For each concept and grade, content is first generated in English through the Sarvam~AI API
+using the \texttt{sarvam-105b} model. Sarvam~AI trains its models with a special focus on
+Indian languages. We saw this clearly in our work: the model was very good at converting
+English into Hindi, Telugu or Odia, but much weaker at mathematics and factual knowledge.
+It made mistakes even in ordinary arithmetic, and it stated wrong scientific facts with full
+confidence.
+
+Each generation call receives the full structured context:
+the concept's name, grade, and description;
+the prerequisite concepts, so the model knows what the student already understands and need
+not be re-explained;
+the later-grade concepts that must not be introduced;
+the matched textbook sections, which the model is asked to cite;
+and a grade-calibrated depth instruction that sets the appropriate level of rigour and detail.
+Mathematical notation is embedded directly in the generated content by the model itself,
+in \LaTeX{}.
+
+%% ═══════════════════════════════════════════════════════════════════════════
+\section{Problems in the Generated Content}
+
+Retrieval did not make the pages correct. The strength of \texttt{sarvam-105b} is in Indian
+languages, and its limits show most in mathematics and in scientific detail.
+
+\subsection{Mistakes in Mathematics and Science}
+
+The mistakes we found in the generated pages were of the following kinds.
+
+\begin{itemize}[leftmargin=2em, itemsep=0.1em, topsep=0.2em]
+  \item \textbf{Calculation errors.} The model made mistakes in basic arithmetic, for example
+    writing $750-75=725$.
+  \item \textbf{Wrong rules and formulas.} Some rules were stated incorrectly, such as the LCM
+    being the product of all distinct prime factors.
+  \item \textbf{Faulty worked examples.} Some examples did not agree with their own question,
+    or stopped before reaching the answer.
+  \item \textbf{Wrong scientific facts.} Facts were stated incorrectly, such as chlorophyll
+    being placed in chromoplasts.
+\end{itemize}
+
+A student would have no way of telling these apart from the correct parts.
+
+\subsection{Trying to Catch Mistakes Automatically}
+
+\textbf{A model as checker.} Our first idea was to let the model check its own work. Each
+finished page was sent back in a fresh request, and the model was asked to work out every
+number again and to see whether any part of the page contradicted another.
+
+We tried this in two ways: the model either only passed or failed the page, or corrected it
+and returned it. Neither worked. It missed many real mistakes, sometimes rejected pages that
+were correct, and often returned a faulty page unchanged.
+
+\textbf{MiniCheck.} Next we used MiniCheck, a small open-source model from a research paper
+at EMNLP~2024, built on Google's Flan-T5. It is not a chat model. It is trained for a single
+task: given a document and a sentence, it says whether the document supports the sentence.
+
+Each sentence taken from a textbook carries a source label, so we gave MiniCheck every such
+sentence along with the section it pointed to. This was not enough. It could not check the
+worked examples and explanations that carry no label, or notice an error in the textbook
+text itself.
+
+\textbf{Checking calculations in code.} Since the model could not be trusted with
+arithmetic, we wrote a Python program to do the checking without any model. It picks out the
+calculations on a page, works each one out using exact fractions, and also looks for broken
+formulas and sums that were never finished.
+
+This did not work well enough either. It can follow a sum written as an equation, but much
+of the reasoning on a page is written in words. It also does little for science, where the
+mistakes are mostly wrong facts.
+
+None of these could decide whether a page was fit for a student.
+
+%% ═══════════════════════════════════════════════════════════════════════════
+\section{Reviewing and Correcting the Content}
+
+\subsection{Reading the Pages Ourselves}
+
+The content is the most important part of this project: a student who learns a wrong rule
+from our page is worse off than one who finds no page at all. The two of us therefore read about 50 to 60 generated pages line by line,
+corrected them by hand, and noted every kind of mistake the model made. We also found textbook leftovers such as ``see the figure'',
+missing key points, broken formulas and methods that belong to a later class.
+
+\subsection{Auditing Every Page with a Claude Skill}
+
+Reading thousands of pages ourselves was not possible, so we turned what we had learnt into a
+\emph{Claude skill}, a set of written instructions that Claude follows when auditing pages.
+Broadly, it asks Claude to read each page fully, check that it is correct and agrees with the
+textbook, look out for the kinds of mistakes we had found, and fix them. All pages were
+audited this way, and the mistakes found were corrected.
+
+%% ═══════════════════════════════════════════════════════════════════════════
+\section{Creating the Hindi, Telugu and Odia Pages}
+
+\subsection{Starting from the Corrected English Page}
+
+The corrected English page is the single source: the same Sarvam model writes it again in each
+language, with the same sections, facts and numbers, and nothing added or left out.
+
+\subsection{Why a Language Model instead of a Translation Model}
+
+A translation model takes some text and gives back its translation, and we cannot tell it how
+the job should be done. The Sarvam model accepts instructions, which helped in four ways.
+
+\begin{itemize}[leftmargin=2em, itemsep=0.25em, topsep=0.2em]
+  \item \textbf{One word for one term.} The translation models we tried could translate the
+    same technical word differently on one page. We ask the Sarvam model to pick one word
+    and use it everywhere.
+  \item \textbf{Right word for the subject.} One English word can need different words in
+    Hindi. A ``base'' in chemistry is \emph{kshaarak}, but the base of a triangle is
+    \emph{aadhaar}. The model reads the whole page, so it picks the right one.
+  \item \textbf{Unchanged formulas.} We ask it to copy formulas and numbers exactly, so they
+    do not get broken during translation.
+  \item \textbf{Natural sentences.} It can change the order of words so that a sentence
+    sounds right in that language, while the meaning stays the same.
+\end{itemize}
+
+\subsection{Keeping Technical Terms Consistent}
+
+Each page is a separate request, so the model could use one word on one page and another word
+on the next. To avoid this, we asked it to list the technical words at the end of every
+English page. While generating that page in Hindi, Telugu or Odia, we asked it to give its
+translation of each of these words along with the English word. A script read these pairs and
+saved them in a dictionary for each language. The updated dictionary was then given in the
+next prompts, so that the same word was used again.
+
+\subsection{Checking the Translated Pages}
+
+We checked about 50 to 60 pages by hand against the English and found no skipped lines: every
+explanation and every step of every calculation was carried over correctly. We still used the
+Claude skill to double-check all the language pages.
+
+%% ═══════════════════════════════════════════════════════════════════════════
+\section{The Web Platform}
+
+The platform, \emph{Concept Compass}, is a Next.js web application hosted on Vercel,
+with concept pages stored as Markdown files and the knowledge graph as a JSON file.
+Its design takes inspiration from the learning pages of iREL's learning middleware project
+at IIIT Hyderabad.
+Pages are rendered on the server, with mathematical notation typeset by KaTeX.
+The platform is live at \url{https://concept-compass-seven.vercel.app/}.
+
+Navigation follows the structure of the knowledge graph.
+Students begin at a subject hub (Mathematics or Science) which displays the areas the subject
+is divided into and links to grade-level views.
+From a grade view, all concepts taught at that grade are shown grouped by area.
+On any concept page, the student sees the concept's area and grade context,
+the list of prerequisites (each linking directly to its own page),
+the full generated explanation with properly typeset mathematical notation,
+and the list of concepts this one unlocks.
+A student can follow prerequisite links backwards to find exactly where a gap in their
+understanding lies, or follow successor links forward to see what a mastered concept enables.
+
+Every concept page is available in English, Hindi, Telugu, and Odia.
+A language selector switches the explanation to the chosen language.
+Mathematical notation is identical across all language versions because formulas are copied
+unchanged from the English page.
+
+A global search bar finds concepts across all grades and subjects.
+Concepts with no prerequisites at a given grade are highlighted as natural entry points,
+guiding students who are beginning a new grade toward where to start.
+
+%% ═══════════════════════════════════════════════════════════════════════════
+
+%% ═══════════════════════════════════════════════════════════════════════════
+\section{Conclusion}
+
+This project built a multilingual educational platform for Indian school students
+that does not exist elsewhere in free form: concept-structured, multi-board,
+covering Mathematics and Science for Grades~6 through~12,
+with content available in English, Hindi, Telugu, and Odia.
+
+The knowledge graph is the core artifact of the project, and every page is built around it.
+The other lesson is that generating text is the easier part: a careful reading of every page
+is what makes the content usable.
+
+The platform gives a student a map of what they are trying to learn.
+Every concept they encounter has a page that shows them what they need to know before it
+and where it leads afterward.
+They can follow that map in any direction, in their own language,
+with explanations grounded in the textbooks their curriculum uses.
+
+The result is a tool that treats learning as the interconnected, direction-having
+activity it actually is, rather than as a flat sequence of chapters to be completed
+in order.
+
+\end{document}
