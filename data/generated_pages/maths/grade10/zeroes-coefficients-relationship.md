@@ -83,7 +83,7 @@
 
 # Relationship Between Zeroes and Coefficients
 
-The zero of a linear polynomial is directly related to its coefficients. This chapter takes that idea a step further by exploring whether a similar connection exists for quadratic and cubic polynomials. Understanding this relationship allows you to find the zeroes of a polynomial without fully solving it, or even to construct a polynomial when you know its zeroes.
+The zero of a linear polynomial is directly related to its coefficients. This page takes that idea a step further by exploring whether a similar connection exists for quadratic and cubic polynomials. Understanding this relationship allows you to find the zeroes of a polynomial without fully solving it, or even to construct a polynomial when you know its zeroes.
 
 ## Quadratic Polynomials
 

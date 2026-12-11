@@ -72,7 +72,7 @@
 
 # Sum and Difference Formulas
 
-In Grade 11 mathematics, you are introduced to a powerful set of tools called trigonometric identities. These identities allow you to break down complex angles into simpler ones, making it easier to evaluate exact values or simplify expressions. Understanding these formulas is essential because they form the foundation for solving advanced problems in trigonometry, calculus, and physics, bridging the gap between basic angle measures and real-world wave mechanics.
+Trigonometric identities are a powerful set of tools. These identities allow you to break down complex angles into simpler ones, making it easier to evaluate exact values or simplify expressions. Understanding these formulas is essential because they form the foundation for solving advanced problems in trigonometry, calculus, and physics, bridging the gap between basic angle measures and real-world wave mechanics.
 
 ## Cosine of a Sum and Difference
 

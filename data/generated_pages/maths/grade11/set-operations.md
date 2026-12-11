@@ -84,7 +84,7 @@
 
 # Set Operations and Venn Diagrams
 
-In Grade 11, you will move beyond simply listing the elements of a set to actively combining, comparing, and subtracting them. Set operations are the fundamental tools for describing how groups of objects overlap or differ. Venn diagrams provide a powerful visual language for these operations, turning abstract rules into shaded regions that you can see and reason about. This page explains how to find the union, intersection, difference, and complement of sets, and how to apply these concepts using the laws discovered by De Morgan.
+Beyond simply listing the elements of a set, we can combine, compare, and subtract sets. Set operations are the fundamental tools for describing how groups of objects overlap or differ. Venn diagrams provide a powerful visual language for these operations, turning abstract rules into shaded regions that you can see and reason about. This page explains how to find the union, intersection, difference, and complement of sets, and how to apply these concepts using the laws discovered by De Morgan.
 
 ## Venn Diagrams
 

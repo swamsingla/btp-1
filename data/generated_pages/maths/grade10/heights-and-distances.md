@@ -77,7 +77,7 @@
 
 # Heights and Distances
 
-Trigonometry is not just an abstract set of ratios; it is a powerful tool for measuring the world around you. You can use trigonometric ratios to find the height of a tower or the distance to the opposite bank of a river without ever touching a measuring tape. This chapter shows you how to apply these mathematical concepts to real-world problems involving heights and distances, using angles of elevation and depression.
+Trigonometry is not just an abstract set of ratios; it is a powerful tool for measuring the world around you. You can use trigonometric ratios to find the height of a tower or the distance to the opposite bank of a river without ever touching a measuring tape. This page shows you how to apply these mathematical concepts to real-world problems involving heights and distances, using angles of elevation and depression.
 
 ## The Line of Sight and Angles
 

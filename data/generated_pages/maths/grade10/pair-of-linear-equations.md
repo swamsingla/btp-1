@@ -79,7 +79,7 @@
 
 # Pair of Linear Equations in Two Variables
 
-A single linear equation in two variables can be graphed on the Cartesian Coordinate System to draw a straight line. A pair of linear equations in two variables means you are working with two such equations simultaneously. The solution to the pair is the point where the two lines intersect. This is a fundamental concept in Grade 10 maths because it allows us to solve real-world problems involving two unknown quantities, such as finding the cost of two different items or determining two people's ages based on past and future conditions.
+A single linear equation in two variables can be graphed on the Cartesian Coordinate System to draw a straight line. A pair of linear equations in two variables means you are working with two such equations simultaneously. The solution to the pair is the point where the two lines intersect. This is a fundamental concept in algebra because it allows us to solve real-world problems involving two unknown quantities, such as finding the cost of two different items or determining two people's ages based on past and future conditions.
 
 ## The Graphical Method and Its Limitations
 

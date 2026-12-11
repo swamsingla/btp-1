@@ -121,7 +121,7 @@ For suitable values of the domain, similar results hold for the remaining trigon
 
 ## Derivatives of Inverse Trigonometric Functions
 
-In calculus, the derivatives of inverse trigonometric functions are extremely important. These derivatives are derived using the chain rule and the fundamental identities discussed previously. The derivatives are defined within the principal value branches of the corresponding inverse trigonometric functions, wherever they are defined.
+In calculus, the derivatives of inverse trigonometric functions are extremely important. These derivatives are derived using the chain rule and the fundamental identities of inverse trigonometric functions. The derivatives are defined within the principal value branches of the corresponding inverse trigonometric functions, wherever they are defined.
 
 Let us consider the derivative of $f(x) = \sin^{-1}x$. Assuming the derivative exists, we let $y = \sin^{-1}x$, which implies $x = \sin y$. Differentiating both sides with respect to $x$, we get:
 $$

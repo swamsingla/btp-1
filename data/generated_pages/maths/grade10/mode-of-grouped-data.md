@@ -83,7 +83,7 @@ The mode of ungrouped data is the value that occurs most often. The mode is simp
 
 ## The Modal Class
 
-When data is grouped, we look at the frequency of each class interval. The interval with the highest frequency is called the modal class. For example, imagine a survey of 20 households in a locality. The data might show the number of family members in each household, grouped into intervals like 1-3, 3-5, 5-7, 7-9, and 9-11. If the highest number of families falls into the 3-5 interval, then the modal class is 3-5. It is important to note that grouped data can sometimes have more than one modal class. In such cases, the data is called multimodal. However, for the purpose of this chapter, we will only look at problems that have a single mode.
+When data is grouped, we look at the frequency of each class interval. The interval with the highest frequency is called the modal class. For example, imagine a survey of 20 households in a locality. The data might show the number of family members in each household, grouped into intervals like 1-3, 3-5, 5-7, 7-9, and 9-11. If the highest number of families falls into the 3-5 interval, then the modal class is 3-5. It is important to note that grouped data can sometimes have more than one modal class. In such cases, the data is called multimodal. However, here we will only look at problems that have a single mode.
 
 ## The Interpolation Formula
 

@@ -83,7 +83,7 @@ The zeroes of the quadratic polynomial $x^{2} - 3x - 4$ are precisely the $x$-co
 
 ## Cases for Quadratic Polynomials
 
-From our observation earlier about the shape of the graph of $y = ax^{2} + bx + c$, the following three cases can happen.
+The graph of $y = ax^{2} + bx + c$ is a parabola, so the following three cases can happen.
 
 Case (i): Here, the graph cuts the $x$-axis at two distinct points. The $x$-coordinates of these points are the two zeroes of the quadratic polynomial.
 

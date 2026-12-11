@@ -82,7 +82,7 @@ Theoretical probability works best when we assume that all possible outcomes of 
 
 For another example, suppose we throw a die once. We always assume it is a fair die. The possible outcomes are the numbers 1, 2, 3, 4, 5, and 6. Each number has the exact same possibility of showing up on top. Therefore, these outcomes are equally likely.
 
-However, it is important to remember that not every experiment in the real world has equally likely outcomes. For instance, suppose a bag contains 4 red balls and 1 blue ball, and you draw a ball without looking. The possible outcomes are a red ball or a blue ball. Are these outcomes equally likely? Since there are 4 red balls and only one blue ball, you are more likely to get a red ball than a blue ball. So, a red ball and a blue ball are not equally likely outcomes. However, the outcome of drawing a ball of any colour from the bag is equally likely. Because of this, in this chapter, we will assume that all the experiments we study have equally likely outcomes.
+However, it is important to remember that not every experiment in the real world has equally likely outcomes. For instance, suppose a bag contains 4 red balls and 1 blue ball, and you draw a ball without looking. The possible outcomes are a red ball or a blue ball. Are these outcomes equally likely? Since there are 4 red balls and only one blue ball, you are more likely to get a red ball than a blue ball. So, a red ball and a blue ball are not equally likely outcomes. However, the outcome of drawing a ball of any colour from the bag is equally likely. Because of this, here we will assume that all the experiments we study have equally likely outcomes.
 
 ## The Formula
 

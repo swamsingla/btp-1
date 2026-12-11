@@ -126,7 +126,7 @@
 
 # Graphical Method for LPP
 
-The graphical method is a visual way to solve linear programming problems (LPP). You have already studied how to graph systems of linear inequalities in two variables. Now, you will use that skill to find the best possible outcome when you need to maximise profit or minimise cost. In a business, you might want to know the maximum profit you can make or the minimum cost to run a factory, given certain limits like budget and storage space. The graphical method helps you turn these real-life limits into lines on a graph so you can find the best solution.
+The graphical method is a visual way to solve linear programming problems (LPP). It works by graphing a system of linear inequalities in two variables and then using that graph to find the best possible outcome when you need to maximise profit or minimise cost. In a business, you might want to know the maximum profit you can make or the minimum cost to run a factory, given certain limits like budget and storage space. The graphical method helps you turn these real-life limits into lines on a graph so you can find the best solution.
 
 ## Plotting Constraints and Finding the Feasible Region
 
@@ -136,7 +136,7 @@ The area where all these shaded regions overlap is called the feasible region. E
 
 ## The Corner Point Theorem
 
-When you have a feasible region, you might wonder how to find the exact point that gives you the maximum profit. The extracts provide two fundamental theorems to help you. Theorem 1 states that if the objective function $Z = ax + by$ has an optimal value, that value must occur at a corner point, or vertex, of the feasible region. Theorem 2 adds that if the feasible region is bounded, the objective function will definitely have both a maximum and a minimum value, and each will occur at a corner point. 
+When you have a feasible region, you might wonder how to find the exact point that gives you the maximum profit. Two fundamental theorems help here. Theorem 1 states that if the objective function $Z = ax + by$ has an optimal value, that value must occur at a corner point, or vertex, of the feasible region. Theorem 2 adds that if the feasible region is bounded, the objective function will definitely have both a maximum and a minimum value, and each will occur at a corner point. 
 
 If your feasible region is unbounded, it might not have a maximum or minimum value at all. However, if an optimal value does exist in an unbounded region, it must still occur at a corner point. Because of this, you do not need to test every single point in the shaded region. You only need to find the corner points.
 

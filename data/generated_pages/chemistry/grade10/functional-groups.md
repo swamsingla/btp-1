@@ -85,7 +85,7 @@ In a hydrocarbon chain, one or more hydrogen atoms can be swapped out. The new e
 
 ## Common Functional Groups
 
-There are several important functional groups that you will meet in Grade 10. They are defined by the heteroatom they contain. For example, if an oxygen atom is part of the group, it can form an alcohol, an aldehyde, a ketone, or a carboxylic acid. If a halogen like chlorine or bromine is present, it forms a haloalkane. The formula for the alcohol functional group is —OH. The aldehyde, ketone, and carboxylic acid groups also contain oxygen, but they arrange the atoms differently. Each specific arrangement creates a unique set of chemical rules.
+There are several important functional groups in carbon compounds. They are defined by the heteroatom they contain. For example, if an oxygen atom is part of the group, it can form an alcohol, an aldehyde, a ketone, or a carboxylic acid. If a halogen like chlorine or bromine is present, it forms a haloalkane. The formula for the alcohol functional group is —OH. The aldehyde, ketone, and carboxylic acid groups also contain oxygen, but they arrange the atoms differently. Each specific arrangement creates a unique set of chemical rules.
 
 ## Homologous Series
 

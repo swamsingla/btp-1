@@ -134,7 +134,7 @@ Thus, $R$ is an equivalence relation in $Z$.
 
 ## Equivalence Classes and Partitions
 
-In Example 5, note that all even integers are related to zero, as $(0, \pm 2)$, $(0, \pm 4)$ etc., lie in $R$ and no odd integer is related to 0, as $(0, \pm 1)$, $(0, \pm 3)$ etc., do not lie in $R$. 
+In the relation "2 divides $a - b$" on the integers above, note that all even integers are related to zero, as $(0, \pm 2)$, $(0, \pm 4)$ etc., lie in $R$ and no odd integer is related to 0, as $(0, \pm 1)$, $(0, \pm 3)$ etc., do not lie in $R$. 
 
 Therefore, the set $E$ of all even integers and the set $O$ of all odd integers are subsets of $Z$ satisfying the following conditions: 
 (i) All elements of $E$ are related to each other and all elements of $O$ are related to each other.
@@ -157,7 +157,7 @@ $A_1 = \{x \in Z: x \text{ is a multiple of } 3\} = \{\dots , -6, -3, 0, 3, 6, \
 $A_2 = \{x \in Z: x - 1 \text{ is a multiple of } 3\} = \{\dots , -5, -2, 1, 4, 7, \dots\}$,
 $A_3 = \{x \in Z: x - 2 \text{ is a multiple of } 3\} = \{\dots , -4, -1, 2, 5, 8, \dots\}$.
 
-Define a relation $R$ in $Z$ given by $R = \{(a, b) : 3 \text{ divides } a - b\}$. Following the arguments similar to those used in Example 5, we can show that $R$ is an equivalence relation. 
+Define a relation $R$ in $Z$ given by $R = \{(a, b) : 3 \text{ divides } a - b\}$. Following the arguments similar to those used for "2 divides $a - b$" above, we can show that $R$ is an equivalence relation. 
 
 Also, $A_1$ coincides with the set of all integers in $Z$ which are related to zero, $A_2$ coincides with the set of all integers which are related to 1 and $A_3$ coincides with the set of all integers in $Z$ which are related to 2. Thus, $A_1 = [0]$, $A_2 = [1]$ and $A_3 = [2]$. In fact, $A_1 = [3r]$, $A_2 = [3r + 1]$ and $A_3 = [3r + 2]$, for all $r \in Z$.
 

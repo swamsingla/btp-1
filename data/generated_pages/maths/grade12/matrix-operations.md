@@ -79,7 +79,7 @@
 
 # Operations on Matrices
 
-Matrices are powerful tools used to organize and manipulate data in a structured way. In Grade 12 mathematics, understanding how to perform operations on matrices is essential for solving complex problems in linear algebra, statistics, and computer science. By learning these operations, you can efficiently manage large sets of numbers, solve systems of equations, and model real-world scenarios. This page covers the fundamental operations you need to master.
+Matrices are powerful tools used to organize and manipulate data in a structured way. Understanding how to perform operations on matrices is essential for solving complex problems in linear algebra, statistics, and computer science. By learning these operations, you can efficiently manage large sets of numbers, solve systems of equations, and model real-world scenarios. This page covers the fundamental operations you need to master.
 
 ## Addition of Matrices
 

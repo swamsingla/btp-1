@@ -60,7 +60,7 @@
 
 # Algebraic Identities
 
-An algebraic identity is a special algebraic equation that remains true for every possible value of the variables it contains. These identities can be used to multiply expressions quickly or to break down complex algebraic expressions into simpler factors. In this chapter, we will explore how these standard formulas can be used to simplify our calculations and solve problems much faster.
+An algebraic identity is a special algebraic equation that remains true for every possible value of the variables it contains. These identities can be used to multiply expressions quickly or to break down complex algebraic expressions into simpler factors. Here, we will explore how these standard formulas can be used to simplify our calculations and solve problems much faster.
 
 ## The Four Standard Identities
 

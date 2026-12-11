@@ -76,7 +76,7 @@ The surface area of a cylinder or a cube can be found using simple formulas. In 
 
 ## Understanding the Cone
 
-A right circular cone is a solid with a circular base and a pointed top. The pointed top is called the vertex. The distance from the vertex straight down to the center of the base is called the height, and it is denoted by $h$. The distance from the center of the base to the edge is called the radius, denoted by $r$. The distance from the vertex down to the edge of the base is called the slant height, denoted by $l$. In this chapter, whenever we say the word "cone," we mean a right circular cone.
+A right circular cone is a solid with a circular base and a pointed top. The pointed top is called the vertex. The distance from the vertex straight down to the center of the base is called the height, and it is denoted by $h$. The distance from the center of the base to the edge is called the radius, denoted by $r$. The distance from the vertex down to the edge of the base is called the slant height, denoted by $l$. On this page, whenever we say the word "cone," we mean a right circular cone.
 
 ## The Curved Surface Area
 

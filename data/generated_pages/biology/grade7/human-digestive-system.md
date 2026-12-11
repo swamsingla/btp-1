@@ -92,7 +92,7 @@ After the stomach, the food moves into the small intestine. The small intestine 
 
 ## Worked example
 
-The extracts explain that different cells in the digestive system have different shapes and structures that help them perform their specific functions. For example, muscle cells in the oesophagus are thin, flexible, and spindle-shaped. This shape allows them to contract and relax easily to push food down.
+Different cells in the digestive system have different shapes and structures that help them perform their specific functions. For example, muscle cells in the oesophagus are thin, flexible, and spindle-shaped. This shape allows them to contract and relax easily to push food down.
 
 If a muscle cell in the oesophagus were round and rigid, it could not change its shape. It would be unable to push the food forward. The spindle shape is essential for this wave-like movement. This shows how the unique shape of a cell relates to its function.
 

@@ -84,7 +84,7 @@
 
 # Quadratic Equations
 
-Quadratic equations are a fundamental concept in algebra that allow us to model and solve a wide variety of real-world problems. You will encounter them when calculating the area of a rectangular garden, determining the trajectory of a thrown ball, or figuring out the dimensions of a building. In Grade 10, understanding how to identify these equations and solve them is a crucial step in your mathematical journey, laying the groundwork for more advanced topics you will study in higher grades.
+Quadratic equations are a fundamental concept in algebra that allow us to model and solve a wide variety of real-world problems. You will encounter them when calculating the area of a rectangular garden, determining the trajectory of a thrown ball, or figuring out the dimensions of a building. Understanding how to identify these equations and solve them is a crucial step in your mathematical journey, laying the groundwork for more advanced topics.
 
 ## Standard Form
 

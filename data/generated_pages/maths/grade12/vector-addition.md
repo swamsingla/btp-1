@@ -89,7 +89,7 @@
 
 # Addition of Vectors
 
-Vectors are mathematical objects that describe quantities having both magnitude and direction. In Grade 12 mathematics, understanding how to combine these quantities is fundamental. When a girl moves from point A to point B and then from point B to point C, the net displacement made by the girl from point A to point C is given by the vector $\overline{AC}$, expressed as $\overrightarrow {\mathrm{AC}} = \overrightarrow {\mathrm{AB}} + \overrightarrow {\mathrm{BC}}$. This concept of combining displacements is the foundation of vector addition, which is crucial for solving problems in physics, such as determining the resultant velocity of a boat in a river.
+Vectors are mathematical objects that describe quantities having both magnitude and direction. Understanding how to combine these quantities is fundamental. When a girl moves from point A to point B and then from point B to point C, the net displacement made by the girl from point A to point C is given by the vector $\overline{AC}$, expressed as $\overrightarrow {\mathrm{AC}} = \overrightarrow {\mathrm{AB}} + \overrightarrow {\mathrm{BC}}$. This concept of combining displacements is the foundation of vector addition, which is crucial for solving problems in physics, such as determining the resultant velocity of a boat in a river.
 
 ## Triangle Law of Vector Addition
 

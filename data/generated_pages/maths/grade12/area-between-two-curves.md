@@ -82,7 +82,7 @@
 
 # Area Between Two Curves
 
-In Grade 12 mathematics, you already know how to calculate the area under a single curve using definite integrals. However, many real-world problems require finding the space enclosed between two different functions. For instance, a civil engineer might need to know the area between a parabolic arch and a straight road to calculate the volume of earth to be moved. This page explains how to use integral calculus to find the exact area between two curves, $y = f(x)$ and $y = g(x)$, over a specific interval.
+A definite integral gives the area under a single curve. However, many real-world problems require finding the space enclosed between two different functions. For instance, a civil engineer might need to know the area between a parabolic arch and a straight road to calculate the volume of earth to be moved. This page explains how to use integral calculus to find the exact area between two curves, $y = f(x)$ and $y = g(x)$, over a specific interval.
 
 ## The Basic Idea
 

@@ -82,7 +82,7 @@ Square roots are the inverse operation of squaring a number. If you know the are
 
 A square root of a number is a value that, when multiplied by itself, gives the original number. For example, the area of a square is 49 sq. cm. The length of its side is 7 cm because $7 \times 7 = 49$. We call 7 the square root of 49. In general, if $y = x^{2}$, then $x$ is the square root of $y$.
 
-Every perfect square has two integer square roots. One is positive and the other is negative. For example, $8^{2} = 64$ and $(-8)^{2} = 64$. The square root of a number is denoted by the symbol $\sqrt{}$. Thus, $\sqrt{64} = \pm 8$ and $\sqrt{100} = \pm 10$. Note that $\sqrt{8^2} = \pm 8$ and $\sqrt{10^2} = \pm 10$. In general, $\sqrt{n^2} = \pm n$. In this chapter, we shall only consider the positive square root.
+Every perfect square has two integer square roots. One is positive and the other is negative. For example, $8^{2} = 64$ and $(-8)^{2} = 64$. The square root of a number is denoted by the symbol $\sqrt{}$. Thus, $\sqrt{64} = \pm 8$ and $\sqrt{100} = \pm 10$. Note that $\sqrt{8^2} = \pm 8$ and $\sqrt{10^2} = \pm 10$. In general, $\sqrt{n^2} = \pm n$. Here, we shall only consider the positive square root.
 
 ## Finding Square Roots by Prime Factorisation
 

@@ -152,7 +152,7 @@
 
 # Bernoulli Trials
 
-Repeated independent trials with two outcomes form the foundation of many real-world probability models. In this chapter, we shall discuss the important concept of conditional probability of an event given that another event has occurred, which will be helpful in understanding the Bayes' theorem, multiplication rule of probability and independence of events. We shall also learn an important concept of random variable and its probability distribution and also the mean and variance of a probability distribution. In the last section of the chapter, we shall study an important discrete probability distribution called Binomial distribution. Throughout this chapter, we shall take up the experiments having equally likely outcomes, unless stated otherwise.
+Repeated independent trials with two outcomes form the foundation of many real-world probability models. Think of tossing a coin several times, or of checking a batch of items one by one for defects. Each time there are only two outcomes, and one attempt does not affect the next. Such repeated attempts are called Bernoulli trials, and they lead to an important discrete probability distribution called the binomial distribution, with its own mean and variance.
 
 ## Defining the Terms
 

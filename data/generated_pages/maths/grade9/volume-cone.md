@@ -79,7 +79,7 @@ The volume of a cuboid or a cylinder can be found using simple formulas. A cone 
 
 ## What is a Right Circular Cone?
 
-A right circular cone is a solid shape that has a flat, round base and a single pointed top, which is called the vertex. If you imagine spinning a right-angled triangle around one of the two sides that meet at the right angle, you will get a right circular cone. The height of the cone is the straight distance from the vertex down to the very centre of the round base. The base radius is the distance from the centre of the base to the edge of the round base. The slant height is the distance measured along the curved side of the cone, from the edge of the base up to the vertex. In this chapter, whenever the word "cone" is used, it always refers to a right circular cone.
+A right circular cone is a solid shape that has a flat, round base and a single pointed top, which is called the vertex. If you imagine spinning a right-angled triangle around one of the two sides that meet at the right angle, you will get a right circular cone. The height of the cone is the straight distance from the vertex down to the very centre of the round base. The base radius is the distance from the centre of the base to the edge of the round base. The slant height is the distance measured along the curved side of the cone, from the edge of the base up to the vertex. On this page, whenever the word "cone" is used, it always refers to a right circular cone.
 
 ## The Relationship Between a Cone and a Cylinder
 
