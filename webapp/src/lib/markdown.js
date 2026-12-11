@@ -44,7 +44,9 @@ const stripDollars = (s) => s.trim().replace(/^\$\$/, '').replace(/\$\$$/, '');
 
 function tex(expr, displayMode) {
   try {
-    return katex.renderToString(expr.trim(), {
+    // KaTeX cannot put a superscript straight on a spacing command ("100\,^\circ"), though
+    // LaTeX can, so the superscript is given an empty base to sit on.
+    return katex.renderToString(expr.trim().replace(/(\\[,;:!])\s*\^/g, '$1{}^'), {
       displayMode,
       throwOnError: false,
       strict: false,
@@ -68,22 +70,56 @@ const HEADING_CLASS = {
 /**
  * Bold, italic and inline maths. Anything heavier belongs in the generator, not here.
  *
- * The text is split on `$…$` first so that each part is handled by the right rule: prose
- * is escaped and marked up, a formula is typeset. Escaping the whole line first would turn
- * a backslash-heavy expression into entities before KaTeX ever saw it, and running the
- * bold rule over a formula would eat the asterisks in something like $2 * 3$.
+ * Each `$…$` is set aside behind a placeholder first, so that the prose around it is escaped
+ * and marked up and the formula is typeset untouched. Escaping the whole line would turn a
+ * backslash-heavy expression into entities before KaTeX ever saw it, and running the bold
+ * rule over a formula would eat the asterisks in something like $2 * 3$. The placeholders
+ * (rather than splitting the line) let bold text contain a formula.
  */
 function inline(text) {
-  const markup = (s) => escapeHtml(s)
+  const formulas = [];
+  const prose = text.replace(/\$([^$\n]+)\$/g, (_, expr) => `\u0000${formulas.push(expr) - 1}\u0000`);
+  return escapeHtml(prose)
     .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-    .replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+    .replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>')
+    .replace(/\u0000(\d+)\u0000/g, (_, i) => tex(formulas[i], false));
+}
 
-  const parts = text.split(/(\$[^$\n]+\$)/g);
-  return parts
-    .map((part) => (part.startsWith('$') && part.endsWith('$') && part.length > 2
-      ? tex(part.slice(1, -1), false)
-      : markup(part)))
-    .join('');
+/** Cells of one `| a | b |` row. A `|` inside a formula ($|x|$) does not end a cell. */
+function splitCells(row) {
+  const cells = [''];
+  let inMath = false;
+  const body = row.trim().replace(/^\|/, '').replace(/\|$/, '');
+  for (let i = 0; i < body.length; i++) {
+    const ch = body[i];
+    if (ch === '\\') { cells[cells.length - 1] += ch + (body[++i] ?? ''); continue; }
+    if (ch === '$') inMath = !inMath;
+    if (ch === '|' && !inMath) cells.push('');
+    else cells[cells.length - 1] += ch;
+  }
+  return cells.map((c) => c.trim());
+}
+
+const TABLE_SEPARATOR = /^\s*\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?\s*$/;
+
+/** Wrap rows of ready-made cell HTML; wide tables scroll inside their own box. */
+const tableHtml = (head, rows) =>
+  `<div class="table-wrap my-6 overflow-x-auto"><table>` +
+  (head ? `<thead><tr>${head}</tr></thead>` : '') +
+  `<tbody>${rows.map((r) => `<tr>${r}</tr>`).join('')}</tbody></table></div>`;
+
+/**
+ * A table the extractor left as one line of HTML. It is rebuilt rather than passed through:
+ * only rows, cells and numeric colspan/rowspan survive, and cell text is escaped.
+ */
+function htmlTable(source) {
+  const rows = [...source.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)].map(([, row]) =>
+    [...row.matchAll(/<t[dh]([^>]*)>([\s\S]*?)<\/t[dh]>/g)].map(([, attrs, cell]) => {
+      const spans = [...attrs.matchAll(/(colspan|rowspan)="(\d+)"/g)]
+        .map(([, name, n]) => ` ${name}="${n}"`).join('');
+      return `<td${spans}>${inline(cell.trim())}</td>`;
+    }).join(''));
+  return tableHtml(null, rows);
 }
 
 export function renderMarkdown(markdown, { skipFirstHeading = true } = {}) {
@@ -100,6 +136,8 @@ export function renderMarkdown(markdown, { skipFirstHeading = true } = {}) {
   // trailing prose be an ordinary paragraph.
   const normalised = markdown
     .replace(/\r\n/g, '\n')
+    // A closing `$$` followed by the sentence's full stop would not be seen as closing.
+    .replace(/^([ \t]*)\$\$[ \t]*[.,;।][ \t]*$/gm, '$1$$$$')
     .replace(/(\$\$[^\n$](?:[^\n$]|\$(?!\$))*\$\$)/g, '\n$1\n');
   const lines = normalised.split('\n');
   const html = [];
@@ -127,8 +165,8 @@ export function renderMarkdown(markdown, { skipFirstHeading = true } = {}) {
   };
   const flush = () => { flushPara(); flushList(); };
 
-  for (const raw of lines) {
-    const line = raw.trimEnd();
+  for (let n = 0; n < lines.length; n++) {
+    const line = lines[n].trimEnd();
 
     // Display maths spans several lines and must be kept whole, delimiters included.
     if (math !== null) {
@@ -162,6 +200,24 @@ export function renderMarkdown(markdown, { skipFirstHeading = true } = {}) {
     }
 
     if (!line.trim()) { flush(); continue; }
+
+    // A pipe table: a header row, a |---| row, then the body rows.
+    if (line.trim().startsWith('|') && TABLE_SEPARATOR.test(lines[n + 1] ?? '')) {
+      flush();
+      const cellsHtml = (row, tag) => splitCells(row).map((c) => `<${tag}>${inline(c)}</${tag}>`).join('');
+      const head = cellsHtml(line, 'th');
+      const rows = [];
+      for (n += 2; n < lines.length && lines[n].trim().startsWith('|'); n++) rows.push(cellsHtml(lines[n], 'td'));
+      n--;
+      html.push(tableHtml(head, rows));
+      continue;
+    }
+
+    if (/^<table>[\s\S]*<\/table>$/.test(line.trim())) {
+      flush();
+      html.push(htmlTable(line.trim()));
+      continue;
+    }
 
     const heading = line.match(HEADING);
     if (heading) {

@@ -7,24 +7,21 @@ import "./globals.css";
 import "katex/dist/katex.min.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import ThemeProvider from "@/components/ThemeProvider";
 
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "VidyaSetu — Learn Maths & Science, Concept by Concept",
+  title: "Concept Compass — Learn Maths & Science, Concept by Concept",
   description: "Maths and Science for Grades 6–12 in English, Hindi, Telugu and Odia — every concept linked to what you need to know first",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${inter.className} h-full`} suppressHydrationWarning>
-      <body className="min-h-full flex flex-col app-bg">
-        <ThemeProvider>
-          <Navbar />
-          <main className="flex-1">{children}</main>
-          <Footer />
-        </ThemeProvider>
+    <html lang="en" className={`${inter.className} h-full`} data-scroll-behavior="smooth">
+      <body className="flex min-h-full flex-col">
+        <Navbar />
+        <main className="flex-1">{children}</main>
+        <Footer />
       </body>
     </html>
   );

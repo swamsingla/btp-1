@@ -13,10 +13,8 @@ export default function LanguageSwitcher({ available, current, basePath }) {
   if (!available || available.length < 2) return null;
 
   return (
-    <div className="flex items-center gap-2 flex-wrap mb-6">
-      <span className="text-xs text-gray-400 dark:text-gray-500 uppercase tracking-wider mr-1">
-        Read in
-      </span>
+    <div className="warm-card mb-6 flex flex-wrap items-center gap-2 rounded-3xl p-3">
+      <span className="px-2 text-sm text-muted">Read in</span>
       {available.map((code) => {
         const isCurrent = code === current;
         // English is the default, so it needs no query parameter.
@@ -27,11 +25,8 @@ export default function LanguageSwitcher({ available, current, basePath }) {
             href={href}
             lang={code === 'od' ? 'or' : code}
             aria-current={isCurrent ? 'page' : undefined}
-            className={`px-3 py-1.5 rounded-lg border text-sm transition-all ${
-              isCurrent
-                ? 'bg-blue-600 text-white border-blue-600 shadow-sm'
-                : 'bg-white dark:bg-gray-800 border-gray-200 dark:border-gray-700 ' +
-                  'text-gray-600 dark:text-gray-300 hover:border-blue-300 hover:text-blue-600'
+            className={`rounded-2xl px-4 py-2 text-sm font-semibold transition-colors ${
+              isCurrent ? 'bg-peach text-ink shadow-md shadow-peach/30' : 'text-muted hover:text-ink'
             }`}
           >
             {LANGUAGES[code]?.native ?? code}
